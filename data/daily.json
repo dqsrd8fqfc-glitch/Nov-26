@@ -1,133 +1,137 @@
 {
- "date": "2026-11-28",
- "generated": "2026-11-28T06:06:11Z",
+ "date": "2026-11-29",
+ "generated": "2026-11-29T06:07:02Z",
  "today3": [
   {
-   "title": "Book a seat for Rothwell's brass band Christmas concert",
-   "why": "Rothwell Temperance Band plays Blackburn Hall on Fri 4 Dec at 7:30pm (£10, under-16s free). A cheap, very local night out to put in the diary before it fills up.",
+   "title": "Visit the Leeds Christmas Markets this afternoon",
+   "why": "Showers around midday should clear by mid-afternoon, with a dry evening at about 6–8°C. Stalls are open until 7pm today; it gets dark at 3:51pm, when the lights look best.",
    "agent": "weather"
   },
   {
-   "title": "Pin your key Teams chats",
-   "why": "Microsoft is still dealing with the fallout of its 24-hour outage. Pinning the chats you rely on takes a minute and makes them quicker to find when things are busy.",
+   "title": "Move your Microsoft sign-in off text-message codes",
+   "why": "Microsoft is reported to be ending SMS codes for personal and work accounts. Adding the Authenticator app or a passkey now takes five minutes and avoids being locked out later.",
    "agent": "m365"
   },
   {
-   "title": "Budget for January's energy cap rise",
-   "why": "Ofgem's cap goes from £1,723 to £2,166 a year for a typical home on 1 January (+26%). Check your Direct Debit and plan for higher winter bills now.",
+   "title": "Plan for January's 26% energy cap rise",
+   "why": "Ofgem has confirmed the typical bill goes from £1,723 to £2,166 a year from 1 January. Note a meter reading on 31 Dec or 1 Jan so December's use is billed at the lower rate.",
    "agent": "money"
   }
  ],
  "lesson": {
-  "topic": "AI",
-  "title": "Why AI chatbots sometimes make things up",
+  "topic": "Marketing",
+  "title": "Social proof: why 'bestseller' and star ratings work",
   "body": [
-   "AI chatbots don't look facts up by default. They predict the most likely next words based on patterns in their training data. Most of the time that produces a sensible answer, but sometimes it produces something that sounds right and isn't.",
-   "These confident mistakes are called 'hallucinations'. They are most common with specific details: dates, figures, quotes, names, links and references to sources.",
-   "Tools that search the web or read your documents first reduce the problem, because the answer is based on text they've just read. They don't remove it: the tool can still misread or misquote the source."
+   "When we're unsure what to choose, we look at what other people did. Marketers call this social proof. Labels like 'bestseller', 'most popular', '10,000 sold' and star ratings all tell you that others have already made this choice.",
+   "It works because it saves effort: if lots of people bought it and liked it, it's probably a safe bet. That's why reviews often sit right next to the 'Add to basket' button, and why a 'most popular' badge on the middle option nudges people towards it.",
+   "It can mislead. Ratings can be padded with fake or incentivised reviews, and 'bestseller' may only mean best-selling in one small category this week. In the UK, fake reviews are now banned under consumer law, but they still slip through."
   ],
-  "takeaway": "Use AI for drafts and ideas, but check any figure, date, quote or link against the original source before you rely on it.",
+  "takeaway": "Treat ratings as a clue, not proof. Read a few of the most recent low-star reviews and check how many reviews there are before you trust the score.",
   "link": null
  },
  "m365": {
-  "title": "Pin your most-used chats to the top in Teams",
-  "what": "Pinned chats stay at the top of your chat list, so the people and groups you message most are always one click away.",
+  "title": "Add the Authenticator app or a passkey before SMS codes stop",
+  "what": "The Windows Club reports Microsoft will stop sending text-message sign-in codes for personal and work accounts. An app or passkey is more secure and won't leave you stuck if your number changes.",
   "try": [
-   "Open Microsoft Teams and select Chat.",
-   "Hover over a chat you use often and select More options (…).",
-   "Select Pin. The chat moves to the Pinned section at the top of the list.",
-   "Repeat for other key chats. To remove one, select More options (…) again and choose Unpin."
+   "Personal account: go to account.microsoft.com, sign in and select Security.",
+   "Choose 'Manage how I sign in' (Advanced security options), then 'Add a new way to sign in or verify'.",
+   "Pick 'Use an app' to set up Microsoft Authenticator, or 'Use your face, fingerprint, PIN or security key' to create a passkey, and follow the prompts.",
+   "Work or school account: go to mysignins.microsoft.com/security-info, select 'Add sign-in method' and choose Microsoft Authenticator (or as your IT team allows).",
+   "Test it by signing out and back in, then keep your phone number as a backup only."
   ],
-  "link": null
+  "link": {
+   "title": "Microsoft to stop sending SMS codes (The Windows Club)",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNnptRWstZVdqTXJwZURPWTFBQ3VVUnEwV3BzUWxSb096My1rbGxnY1QwWVI1aWQ2dlp6bWRudHZSS0lTdFh3Rm1fUDdIVXZJcF85ZmhlMFhNWXZMNURkLTFpeDJqRVBtZUREcXBwczJRWUV2V0RFNWpoWDk4YW9kbw?oc=5"
+  }
  },
  "ai": {
-  "summary": "The AI race is becoming a fight over distribution and the courts: who gets their assistant onto your devices, and who owns the technology behind it.",
+  "summary": "AI is showing up on both sides of security and in everyday apps: Microsoft warns attackers are using it at scale, while phone makers add AI editing and assistants take on calendars.",
   "items": [
    {
-    "title": "OpenAI countersues Apple over alleged trade secret theft",
-    "why": "The Times and 9to5Mac report OpenAI's counterclaim, which Apple has responded to. A long legal fight could affect how AI features reach iPhones.",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdkFxUUZOYm1oekRBNjNiMkM1UjAwYzdvNmJHMHprUndRTVBJMnpPZUh4QzExU3JFTWxnZXZoWkdxRjk2Q2FhYkpKa1BKSDNHMURIeTVWdU1tcGVlMmdyMXB0SnpXcWtRVWZuYjlKaGZFR2JVRTBNRVFfeEdHMFpGd0lka1BBelpVSDBDc25B?oc=5"
+    "title": "Microsoft warns of AI-powered 'attack factories'",
+    "why": "Ynetnews reports vulnerability reports have surged ninefold. Expect more convincing scams and faster attacks: keep devices updated and use app-based sign-in.",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmaUV5ZEFsamJIM3BDeXVCQXJ4OXp1cXhmWXRnLXMtN3NMYUFlSEdXaTMya1l4THdfZDNpNk9scGRBQXJFVk91dW1IcUZSOFhhekNPWEZfSk4wa3lXU1VmWW13UWpCWi15ZnlGS0Rn?oc=5"
    },
    {
-    "title": "ChatGPT preloaded on new Windows 11 PCs",
-    "why": "Windows Latest reports the world's biggest PC maker now preinstals ChatGPT. Expect more AI apps on new laptops; you can remove ones you don't use.",
-    "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNaE92ZGZ2OEx3LXl1ZnBmZ2pJRHdMMlpzejBSbjRxenBFQ3JtUlhPSUxhcml2ak5hVm01VVYxWVYzVlJCQzdxOEw3Q3RiYzdsaVFxTWxUY1RSaU5BOUxIRThtYWhZTGxmaXFLLVdQZ2tfeng3VlhiUmxBMkZuSDhKV2cwblJPdk85MXFlelJJenduTEVJaWp3enI2S1Rjb1FpVkg0ZmEtTTNKWUdoZ2l2M3lrOC0ydHlLX0w0NzhLTkxCVVRvSVpqQ2s4RmV2czFNalYtMGpoV1RpQ3BkeC1SODBySmJQNUlEZkhkSWxOZ1hQdlFUdHQwMmRnb3JZel9pZDkzWmd1VDkwZEF3VDhWMHpPYw?oc=5"
+    "title": "Anthropic denies Claude is 'trained to sabotage work'",
+    "why": "TechCrunch covers Anthropic's response to claims about its model, citing over-caution instead. Trust in how assistants behave is becoming a selling point.",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5"
    },
    {
-    "title": "Microsoft offers firms $7,500 in credits to use Copilot",
-    "why": "The Observer reports the offer from Satya Nadella. A sign Microsoft is pushing hard to turn Copilot interest into everyday use at work.",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOTF6ZEZOb3RieDktaTh0WE42Qy1TSl9aQUljeERsS0hwRnp5RjVpcmdEOFd1MGlOY19kVlVZZ2FhT1Q3TzZRamFqbDlqOGN5RUtXczVxNzZDQTR4clhNODhqVnJydHhJNnBjVUt4ckY2WHA5ajE2WGlHR29qT0QwY0JtU1VObVU?oc=5"
+    "title": "Samsung tests AI that changes the angle of photos already taken",
+    "why": "The Verge reports the camera feature. Handy for fixing shots, but another sign that photos are getting easier to alter after the fact.",
+    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
    },
    {
-    "title": "Early data on whether ChatGPT ads work",
-    "why": "Forbes looks at the first results from ads in ChatGPT. Relevant for marketers weighing a new channel; treat early figures with caution.",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbUtWMkI3aFJyWUJEb2xuUlJ0SGVVdjRaR2lKNkhYa3FpT0czX0pqbkZrbXNraUJyOXAwcTF1eEVjWkh3TWNYX0QtbEhwY2pyeDE4SjhMWVdKR3Z3T0QtalFzR3RiS0xLRmJ0QV9LSVFzVmtJZEd1YUFhaFpRdnBqQXBtUlluQUpEZDZ6OWtPaXVHaDE2c1JSQlA2NHFmVXdzVUUzbnJ6X3c5QzVXdm96UUtn?oc=5"
+    "title": "Letting Gemini run a Google Calendar",
+    "why": "Android Police found it useful for routine scheduling but wouldn't trust it with everything. A fair rule for any AI assistant: let it draft, you confirm.",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45VVdJTHFvUkVPMXVFRkVJYzF4TDhveVoyY0hOTFI1aTQzbHVrU0JLUXkyTVFJOWw2TU9qVHN1VTA3UHU3aEVXUUo0RGM4RTB2bmFCNjVEdHNGR1BnMnBQUmxPVEE1M3p1LVRKRmhjeUw?oc=5"
    }
   ]
  },
  "explainer": {
-  "story": "Microsoft's 'Code Red' after its 24-hour Microsoft 365 outage",
-  "url": "https://www.newsweek.com/microsoft-outage-outlook-update-code-red-12763963",
+  "story": "Energy price cap to rise 26% from 1 January",
+  "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5141Ea:0-reg-ofgem-energy-price-cap-to-rise-by-26-from-january-2027/",
   "bullets": [
-   "On 12–13 November a roughly 24-hour outage hit Exchange Online, Outlook, Teams, SharePoint and Microsoft 365 Copilot worldwide, disrupting governments, trading firms and airlines.",
-   "Microsoft said it was not a cyberattack. Reported causes differ: a network capacity change (BleepingComputer) or a Windows scalability defect introduced in July (Newsweek, citing internal memos). Satya Nadella apologised.",
-   "Internal 'Code Red' memos reported by Reuters freeze unrelated engineering work. Plans include load shedding, splitting traffic by region and faster recovery, with a goal of fixing worldwide incidents within an hour."
+   "Ofgem confirmed on 25 November that the cap for 1 January–31 March 2027 will rise 26%: a typical dual-fuel Direct Debit home goes from £1,723 to £2,166 a year.",
+   "Ofgem puts the rise down to higher wholesale gas prices driven by continued conflict in the Middle East.",
+   "The government plans a £100 payment to around 20 million households from January to soften the blow."
   ],
-  "why": "Many businesses run email, chat and files on Microsoft 365. How quickly Microsoft can contain the next failure matters to anyone who depends on it at work."
+  "why": "It lands in the coldest, highest-use months, so the cash impact on winter bills is bigger than the annual figure suggests. Groups such as Citizens Advice Scotland are already warning about the impact."
  },
  "term": {
-  "term": "Load shedding",
-  "meaning": "Deliberately turning away or delaying some work when a system is overloaded, so the most important services keep running instead of everything failing at once.",
-  "example": "Microsoft's post-outage plan includes load shedding, so a surge in demand slows some features rather than taking down Outlook and Teams worldwide."
+  "term": "Loss leader",
+  "meaning": "A product sold cheaply, sometimes below cost, to get shoppers in, in the hope they buy other full-price items too.",
+  "example": "A heavily discounted TV in the Black Friday and Cyber Monday sales can be a loss leader: the shop makes its money on the cables, warranty and extras."
  },
  "money": {
-  "summary": "Bank Rate is 4% and CPI inflation 3.6%. Ofgem has confirmed the energy cap rises 26% to £2,166 a year from 1 January. Next rate decision is 17 December.",
+  "summary": "Bank Rate is 4% and CPI inflation 3.6%. Ofgem has confirmed the energy cap rises 26% to £2,166 a year on 1 January. Next rate decision: Thu 17 Dec.",
   "figures": [
    {
     "label": "Bank Rate",
     "value": "4.00%",
     "asOf": "Raised from 3.75% on 5 Nov 2026",
-    "source": "Bank of England",
-    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    "source": "Forex Fundamentals (BoE calendar)",
+    "url": "https://forexfundamentals.com/economic-calendar/boe/2026-12-17"
    },
    {
     "label": "CPI inflation",
     "value": "3.6%",
-    "asOf": "October 2026 (released 18 Nov); next figure 16 Dec",
-    "source": "ONS",
-    "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukoctober2026"
+    "asOf": "Year to October 2026",
+    "source": "City AM",
+    "url": "https://www.cityam.com/?p=2479542"
    },
    {
     "label": "Energy price cap now",
     "value": "£1,723 / yr",
     "asOf": "Until 31 Dec 2026, typical dual fuel, Direct Debit",
-    "source": "City AM",
-    "url": "https://www.cityam.com/?p=2479542"
+    "source": "Ofgem via Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5141Ea:0-reg-ofgem-energy-price-cap-to-rise-by-26-from-january-2027/"
    },
    {
     "label": "Cap from 1 Jan",
     "value": "£2,166 / yr (+26%)",
-    "asOf": "1 Jan–31 Mar 2027, confirmed by Ofgem",
-    "source": "Uswitch",
-    "url": "https://www.uswitch.com/gas-electricity/news/energy-price-cap-increase-by-twenty-six-percent/"
+    "asOf": "1 Jan–31 Mar 2027, confirmed 25 Nov",
+    "source": "Ofgem via Reuters",
+    "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5141Ea:0-reg-ofgem-energy-price-cap-to-rise-by-26-from-january-2027/"
    },
    {
     "label": "Next rate decision",
-    "value": "Thu 17 Dec",
+    "value": "Thu 17 Dec, 12 noon",
     "asOf": "Bank of England MPC",
-    "source": "Bank of England",
-    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    "source": "Forex Fundamentals",
+    "url": "https://forexfundamentals.com/economic-calendar/boe/2026-12-17"
    }
   ],
-  "tip": "Black Friday deals run all weekend. Before buying, check the item's price history on a comparison site: a 'was' price is only a saving if the item actually sold at that price recently."
+  "tip": "The cap limits unit rates and standing charges, not your total bill. Take a dated meter photo on 31 Dec or 1 Jan (or check your smart meter sends readings) so December's use is billed at the lower rate."
  },
  "releases": {
-  "summary": "Nothing to install today. iOS 27.2.1 is still the latest public iPhone update; iOS 27.3 is in developer beta and there's no new iPhone Duo software.",
+  "summary": "Nothing new to install. iOS 27.2.1 is still the latest public iPhone update; iOS 27.3 is in developer beta and there's no new iPhone Duo software. If you're behind, update now: Telegram has warned users on older iOS versions.",
   "items": [
    {
     "name": "iOS 27.2.1",
     "version": "24B91034",
-    "note": "Latest public release (9 Nov). If you haven't got it: Settings > General > Software Update.",
+    "note": "Latest public release (9 Nov). Check: Settings > General > Software Update.",
     "url": "https://developer.apple.com/news/releases/?id=11092026a"
    },
    {
@@ -137,86 +141,72 @@
     "url": "https://developer.apple.com/news/releases/?id=11192026a"
    },
    {
-    "name": "WhatsApp",
-    "version": "App update",
-    "note": "9to5Mac reports travel eSIMs, plus tests of view-once texts and a cleaner design. Arrives via the App Store, nothing to do now.",
-    "url": "https://9to5mac.com/2026/11/27/whatsapp-announces-travel-esims-tests-view-once-texts-and-a-cleaner-interface/"
+    "name": "Telegram security warning",
+    "version": "Older iOS",
+    "note": "9to5Mac reports Telegram has warned iPhone users on older iOS versions. Another reason to stay current.",
+    "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/"
    },
    {
-    "name": "MacWhisper",
-    "version": "App update",
-    "note": "The Mac transcription app now remembers speakers' voices across recordings (9to5Mac).",
-    "url": "https://9to5mac.com/2026/11/27/macwhisper-now-remembers-speakers-voices-across-recordings/"
+    "name": "CardPointers",
+    "version": "iOS 27 update",
+    "note": "Adds Siri AI support and automatic offer syncing (9to5Mac). Arrives via the App Store.",
+    "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/"
    }
   ]
  },
  "local": {
-  "summary": "A washout Saturday with Leeds United at home and Bill Bailey at the arena, then the Christmas markets, Tingley's trails and a Rothwell brass band concert next Friday.",
+  "summary": "The Christmas markets run all week in the city centre, then the weather turns: wet and mild Mon–Wed, frosty from Thursday.",
   "events": [
-   {
-    "title": "Leeds United v Coventry City",
-    "when": "Today 3pm",
-    "where": "Elland Road, Leeds",
-    "note": "Premier League home game. Expect busy roads around Elland Road and the M621.",
-    "url": "https://www.leedsunited.com/en/news/ticket-information-for-coventry-clash"
-   },
-   {
-    "title": "Bill Bailey: Vaudevillean",
-    "when": "Tonight 8pm",
-    "where": "First Direct Bank Arena, Leeds",
-    "note": "Comedy and music. Ticketed.",
-    "url": "https://www.firstdirectbankarena.com/events/detail/bill-bailey-2026"
-   },
    {
     "title": "Leeds Christmas Markets",
     "when": "Until 23 Dec",
     "where": "City Square, Millennium Square and Victoria Gardens, Leeds",
-    "note": "Free entry. Stalls 10:30am–7pm Sun–Thu, until 8pm Fri–Sat. Ice rink is paid.",
+    "note": "Stalls 10:30am–7pm Sun–Thu, until 8pm Fri–Sat. Ice Cube rink, Big Wheel and carousel are extra.",
     "url": "https://www.yorkshireeveningpost.co.uk/whats-on/leeds-christmas-markets-2026-dates-opening-times-vendors-city-square-9322840"
    },
    {
-    "title": "Tingley Garden Centre Light Trail",
-    "when": "Open now",
-    "where": "Tingley",
-    "note": "Pre-book timed slots. From £9.95 adults, £4.95 children 3–12. Santa's trail on selected dates from today to 23 Dec. Free parking.",
-    "url": "https://www.yorkshireeveningpost.co.uk/whats-on/tingley-garden-centre-christmas-light-trail-leeds-opening-9349129"
-   },
-   {
-    "title": "Blossoms",
-    "when": "Thu 3 Dec",
-    "where": "First Direct Bank Arena, Leeds",
-    "note": "With The Royston Club and Arkayla. Ticketed.",
-    "url": "https://www.firstdirectbankarena.com/events/detail/blossoms-leeds"
+    "title": "Leeds United v Fulham: ticket ballots",
+    "when": "Mon 30 Nov & Wed 2 Dec",
+    "where": "Online (match Sat 19 Dec, 3pm, Elland Road)",
+    "note": "Tracker ballot opens Mon 10am–midnight; General Members ballot Wed 10am–midnight. Members only.",
+    "url": "https://www.leedsunited.com/en/news/ticket-information-for-fulham-home-fixture"
    },
    {
     "title": "Rothwell Temperance Band Christmas Concert",
     "when": "Fri 4 Dec 7:30pm",
     "where": "Blackburn Hall, Rothwell",
-    "note": "£10 adults, under-16s free.",
-    "url": "https://rtb.org.uk/events/christmas-concert-blackburn-hall-2026"
+    "note": "Now sold out. Carols and seasonal music.",
+    "url": "https://rtb.org.uk/events"
+   },
+   {
+    "title": "Rothwell Temperance Band at Wakefield Cathedral",
+    "when": "Sat 5 Dec 7pm",
+    "where": "Wakefield Cathedral",
+    "note": "If you missed out on Blackburn Hall. Tickets via the band's site.",
+    "url": "https://rtb.org.uk/events"
    }
   ],
-  "tip": "Today is wet all day (rain near-certain, about 9°C), so keep it indoors. Sunday is the better day out (about 50% chance of showers, 9°C): try the city centre markets in the afternoon and Tingley's light trail after the 3:51pm sunset. Thursday looks dry if you're heading to Blossoms."
+  "tip": "Today is the best day this week for the markets: showers clear by mid-afternoon and the evening stays dry. Mon–Wed look wet; if you're going out late in the week, wrap up, it'll be clear but well below freezing at night."
  },
  "review": {
-  "week": "16–22 November",
+  "week": "23–29 November",
   "changed": [
-   "UK inflation rose to 3.6% in October, a 12-month high and the fourth monthly rise in a row (ONS, 18 Nov).",
-   "Microsoft blamed its 12–13 Nov global outage on a bug that went unnoticed for months, and added capacity and safeguards.",
-   "Tech stocks sold off. The latest quotes show the S&P 500 down about 3.7% and the Nasdaq 100 about 5.6%, with Anthropic shares sliding.",
-   "GTA 6 launched and took $3.8bn in a single day, the biggest entertainment launch ever (BBC).",
-   "The UK and EU agreed a cost-cutting deal. Andy Burnham says the UK will explore even closer ties (BBC).",
-   "Apple released a second iOS 27.3 developer beta. No new public iPhone update."
+   "Ofgem confirmed the energy cap will rise 26% to £2,166 a year from 1 January, blamed on Middle East gas prices; a £100 payment to about 20 million households is planned.",
+   "Black Friday weekend ran, with many deals still live into Cyber Monday (The Verge).",
+   "The DWP confirmed a cyber attack forced pension and benefits systems offline (BBC).",
+   "US stocks rebounded on Friday: S&P 500 up 1.6% and Nasdaq 100 up 2.6%; the FTSE 100 closed at 10,698.81.",
+   "Longstaff scored twice on Saturday as Leeds stayed in the hunt for Europe (BBC).",
+   "Morley switched on its Christmas lights on Saturday 28 Nov."
   ],
   "coming": [
-   "Wed 25 Nov: Ofgem announces the energy price cap for 1 Jan–31 Mar 2027.",
-   "Fri 27 Nov: Black Friday. Check prices on comparison sites before buying.",
-   "Mon 23 and Thu 26 Nov: Christmas lights switch-ons in Belle Isle and Beeston.",
-   "Sat 28 Nov: Leeds United v Coventry at Elland Road (3pm), and the last brown bin collections of the year.",
-   "Bank of England's next rate decision is on 17 December."
+   "Mon 30 Nov: Cyber Monday. Check price history before buying.",
+   "Mon 30 Nov & Wed 2 Dec: Leeds United v Fulham members' ticket ballots.",
+   "Tue 1–Wed 2 Dec: wet and unusually mild (up to 14°C), then frost from Thursday.",
+   "Fri 4 Dec: Rothwell Temperance Band at Blackburn Hall (sold out); Sat 5 Dec at Wakefield Cathedral.",
+   "Thu 17 Dec: next Bank of England rate decision."
   ]
  },
  "trends": {
-  "note": "Big tech's week was about trust and reach: Microsoft repairing the damage from its outage while AI firms fight over devices, customers and in court."
+  "note": "Security and cost dominated the week: AI-driven attacks, the DWP cyber attack and the end of SMS codes on one side, and the 26% energy cap rise squeezing winter budgets on the other."
  }
 }

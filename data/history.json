@@ -6,7 +6,8 @@
   "The price cap limits rates, not your bill",
   "Leaked email, safe password: what a data breach means for you",
   "Triggers and actions: how every Power Automate flow works",
-  "Why AI chatbots sometimes make things up"
+  "Why AI chatbots sometimes make things up",
+  "Social proof: why 'bestseller' and star ratings work"
  ],
  "terms": [
   "Cascading failure",
@@ -15,7 +16,8 @@
   "Service level agreement (SLA)",
   "Administration",
   "Hyperscaler",
-  "Load shedding"
+  "Load shedding",
+  "Loss leader"
  ],
  "m365": [
   "Keep important files on your device with OneDrive",
@@ -24,6 +26,7 @@
   "Restore an older version of a file with Version history",
   "Assign a task with an @mention in a Word comment",
   "Show flagged Outlook emails as tasks in Microsoft To Do",
-  "Pin your most-used chats to the top in Teams"
+  "Pin your most-used chats to the top in Teams",
+  "Add the Authenticator app or a passkey before SMS codes stop"
  ]
 }
