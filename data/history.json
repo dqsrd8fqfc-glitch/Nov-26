@@ -7,7 +7,8 @@
   "Leaked email, safe password: what a data breach means for you",
   "Triggers and actions: how every Power Automate flow works",
   "Why AI chatbots sometimes make things up",
-  "Social proof: why 'bestseller' and star ratings work"
+  "Social proof: why 'bestseller' and star ratings work",
+  "AI marking AI: why 'LLM judges' can be fooled by style"
  ],
  "terms": [
   "Cascading failure",
@@ -17,7 +18,8 @@
   "Administration",
   "Hyperscaler",
   "Load shedding",
-  "Loss leader"
+  "Loss leader",
+  "Fixed tariff"
  ],
  "m365": [
   "Keep important files on your device with OneDrive",
@@ -27,6 +29,7 @@
   "Assign a task with an @mention in a Word comment",
   "Show flagged Outlook emails as tasks in Microsoft To Do",
   "Pin your most-used chats to the top in Teams",
-  "Add the Authenticator app or a passkey before SMS codes stop"
+  "Add the Authenticator app or a passkey before SMS codes stop",
+  "Check Microsoft 365 service status when things stop working"
  ]
 }

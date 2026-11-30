@@ -1,138 +1,141 @@
 {
- "date": "2026-11-29",
- "generated": "2026-11-29T06:07:02Z",
+ "date": "2026-11-30",
+ "generated": "2026-11-30T06:08:58Z",
  "today3": [
   {
-   "title": "Visit the Leeds Christmas Markets this afternoon",
-   "why": "Showers around midday should clear by mid-afternoon, with a dry evening at about 6–8°C. Stalls are open until 7pm today; it gets dark at 3:51pm, when the lights look best.",
+   "title": "Decide whether a fixed energy deal suits you before January",
+   "why": "The Chancellor is set to write to households urging them to fix before the cap rises 26% to £2,166 a year on 1 January. Compare a fix's unit rates, standing charge and exit fees against the cap before signing up.",
+   "agent": "money"
+  },
+  {
+   "title": "Book a Middleton Railway Santa Special for this weekend",
+   "why": "Steam trains from Moor Road on Sat 5 and Sun 6 Dec. Online booking for each train closes at 2am on the Thursday before, and Saturday looks cold but mostly dry.",
    "agent": "weather"
   },
   {
-   "title": "Move your Microsoft sign-in off text-message codes",
-   "why": "Microsoft is reported to be ending SMS codes for personal and work accounts. Adding the Authenticator app or a passkey now takes five minutes and avoids being locked out later.",
+   "title": "Bookmark Microsoft 365's status page",
+   "why": "After last week's global Microsoft 365 outage, knowing where to check status saves time deciding whether a problem is you or Microsoft.",
    "agent": "m365"
-  },
-  {
-   "title": "Plan for January's 26% energy cap rise",
-   "why": "Ofgem has confirmed the typical bill goes from £1,723 to £2,166 a year from 1 January. Note a meter reading on 31 Dec or 1 Jan so December's use is billed at the lower rate.",
-   "agent": "money"
   }
  ],
  "lesson": {
-  "topic": "Marketing",
-  "title": "Social proof: why 'bestseller' and star ratings work",
+  "topic": "AI",
+  "title": "AI marking AI: why 'LLM judges' can be fooled by style",
   "body": [
-   "When we're unsure what to choose, we look at what other people did. Marketers call this social proof. Labels like 'bestseller', 'most popular', '10,000 sold' and star ratings all tell you that others have already made this choice.",
-   "It works because it saves effort: if lots of people bought it and liked it, it's probably a safe bet. That's why reviews often sit right next to the 'Add to basket' button, and why a 'most popular' badge on the middle option nudges people towards it.",
-   "It can mislead. Ratings can be padded with fake or incentivised reviews, and 'bestseller' may only mean best-selling in one small category this week. In the UK, fake reviews are now banned under consumer law, but they still slip through."
+   "Companies increasingly use one AI model to score another's answers, because it is far cheaper and faster than paying people to read thousands of responses. This is often called 'LLM-as-a-judge'.",
+   "The catch: a judge model can reward how an answer looks rather than whether it is right. Longer answers, confident wording, neat headings and bullet points can all win points even when the facts are wrong. A Microsoft paper reported today found judges swayed by style over substance.",
+   "This matters beyond the lab. Leaderboards, product comparisons and 'our model scored 90%' claims often rest on automated judging. If the judge is biased, the scores are too."
   ],
-  "takeaway": "Treat ratings as a clue, not proof. Read a few of the most recent low-star reviews and check how many reviews there are before you trust the score.",
-  "link": null
+  "takeaway": "Treat AI benchmark scores as a rough guide. When you test a tool yourself, check whether its answer is correct, not just whether it sounds polished.",
+  "link": {
+   "title": "Microsoft paper finds LLM judges swayed by style over substance (Crypto Briefing)",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tcGc3THZzWGx1VVE1bGVzRThNdGtYb3RCSnBDbFc5TnVKWVhoVG0tcXpNSXM2ZEdEbk1XVmUxamdBc1hDbEktQnFzX2o0bTA2b0ZZeWxMZzFvYXZXX0VSUHZCaW9kRG5NUDJqNXBLZzJnbzg?oc=5"
+  }
  },
  "m365": {
-  "title": "Add the Authenticator app or a passkey before SMS codes stop",
-  "what": "The Windows Club reports Microsoft will stop sending text-message sign-in codes for personal and work accounts. An app or passkey is more secure and won't leave you stuck if your number changes.",
+  "title": "Check Microsoft 365 service status when things stop working",
+  "what": "Microsoft has blamed a software flaw, a traffic surge and reduced capacity for its recent global Microsoft 365 outage. Knowing where to look helps you tell a Microsoft problem from a local one.",
   "try": [
-   "Personal account: go to account.microsoft.com, sign in and select Security.",
-   "Choose 'Manage how I sign in' (Advanced security options), then 'Add a new way to sign in or verify'.",
-   "Pick 'Use an app' to set up Microsoft Authenticator, or 'Use your face, fingerprint, PIN or security key' to create a passkey, and follow the prompts.",
-   "Work or school account: go to mysignins.microsoft.com/security-info, select 'Add sign-in method' and choose Microsoft Authenticator (or as your IT team allows).",
-   "Test it by signing out and back in, then keep your phone number as a backup only."
+   "Bookmark status.cloud.microsoft, Microsoft's public status page for widespread Microsoft 365 incidents.",
+   "To check if it's just you, open the web version (outlook.office.com or teams.microsoft.com) in a private browser window; if that works, the problem is likely your app or device.",
+   "If you're a Microsoft 365 admin, go to admin.microsoft.com, then Health > Service health to see incidents and advisories affecting your organisation.",
+   "Admins can turn on email alerts from Service health (via Customize/Preferences) so incidents reach you without checking.",
+   "During an outage, Outlook desktop still shows mail already synced to your device; messages you send queue in the Outbox until service returns."
   ],
   "link": {
-   "title": "Microsoft to stop sending SMS codes (The Windows Club)",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNnptRWstZVdqTXJwZURPWTFBQ3VVUnEwV3BzUWxSb096My1rbGxnY1QwWVI1aWQ2dlp6bWRudHZSS0lTdFh3Rm1fUDdIVXZJcF85ZmhlMFhNWXZMNURkLTFpeDJqRVBtZUREcXBwczJRWUV2V0RFNWpoWDk4YW9kbw?oc=5"
+   "title": "Microsoft blames software flaw for global Microsoft 365 outage (INDIA New England News)",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcS1sNFBXcmFTZ0dmYWNSMkxScnJqOTZjWUNoejRLVV92YnFnX245ZWJ6RmJ4eU9SR3dVTlkxajRMUmU0LTRHeFIwVjJkTDN3b2I3YmRmMWNrSlh4Y0drN205di1JQVBTTHlabkUxbzFHN0RxYXV2M0lSRW9ndXhjWVNzMVE5MzFTcThuZmhtUEQydE5RazhaQWhySVpJZWl4VFA1X3hCZXBzTTVpRkY1SkMyNjdTTERkVDRmdC1YRGNWbkRU?oc=5"
   }
  },
  "ai": {
-  "summary": "AI is showing up on both sides of security and in everyday apps: Microsoft warns attackers are using it at scale, while phone makers add AI editing and assistants take on calendars.",
+  "summary": "Assistants are moving deeper into phones, cars and team work, while new research questions how AI quality is measured.",
   "items": [
    {
-    "title": "Microsoft warns of AI-powered 'attack factories'",
-    "why": "Ynetnews reports vulnerability reports have surged ninefold. Expect more convincing scams and faster attacks: keep devices updated and use app-based sign-in.",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmaUV5ZEFsamJIM3BDeXVCQXJ4OXp1cXhmWXRnLXMtN3NMYUFlSEdXaTMya1l4THdfZDNpNk9scGRBQXJFVk91dW1IcUZSOFhhekNPWEZfSk4wa3lXU1VmWW13UWpCWi15ZnlGS0Rn?oc=5"
+    "title": "Microsoft introduces Copilot Workspaces",
+    "why": "Billed as 'multiplayer' for people and agents: shared spaces where a team and AI agents work on the same task. Expect more of Copilot to become team-wide rather than one-to-one.",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5heWFaaGxESzlHWk1HbThuZWE5Um5Ib1V2RzlxOGg4YlBSUEhrR19YR3NGdXpKd1AyUVhfRzh0cTJhV3VB?oc=5"
    },
    {
-    "title": "Anthropic denies Claude is 'trained to sabotage work'",
-    "why": "TechCrunch covers Anthropic's response to claims about its model, citing over-caution instead. Trust in how assistants behave is becoming a selling point.",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5"
+    "title": "Microsoft paper: LLM judges swayed by style over substance",
+    "why": "AI-graded benchmarks may reward polish over accuracy, so headline scores deserve some scepticism.",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tcGc3THZzWGx1VVE1bGVzRThNdGtYb3RCSnBDbFc5TnVKWVhoVG0tcXpNSXM2ZEdEbk1XVmUxamdBc1hDbEktQnFzX2o0bTA2b0ZZeWxMZzFvYXZXX0VSUHZCaW9kRG5NUDJqNXBLZzJnbzg?oc=5"
    },
    {
-    "title": "Samsung tests AI that changes the angle of photos already taken",
-    "why": "The Verge reports the camera feature. Handy for fixing shots, but another sign that photos are getting easier to alter after the fact.",
-    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    "title": "ChatGPT Android update may bring calls, texts and agents",
+    "why": "BusinessLine reports a possible deeper phone integration. Useful if it lands, but check what permissions you grant.",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWdsM1pvV2hJVDMydWlybFJ0UVdKWk5TODdGTXBmUTRSMkhocUlxM24xeWNFQW1NWS1qclc3TFBzUndCNHVLd0ZoZHdyeWNuUGVvVkNFTlN6REpyRlFma0FsRS1DellNZ1U3aDIxMUlSb2VFZEJwb09QSGJOVFpXTFktLXd2cllTNERMckxFVWE5cjY1RGctUzJ1SmtkejZGWHdnLU9fejJlSDZINnBkMnEycUNkWHNWZHBYOUVoSkxoQTA5ZzNHR3pBWDVsek1kV1HSAdgBQVVfeXFMTkdWYlliOHdCd1YxXzFjU1J0YVptb0xna1JJZVRkbWFDbmZvb1B3WkhXYjNwcnRkdW82OUQ3bmtWUFF5RHZxdjFEOExPNEZyYkNCeDRjTENMWW1TYUt5MnQxNHFzUG52b1g0WW1oSGFmVmN4aE1RcmNXTm1NTEFrLXlUMzg5WHgxOFpyOUxBRDQwTlV5UlJ3RjdvXzBmRTVlMkVhakEybFI0NVpTWVMyY2xrZy1EU2ZjM1h6M0FmazVFYTdXcWMwR1hZZUlhWVQ5emZnUDZ6YkZm?oc=5"
    },
    {
-    "title": "Letting Gemini run a Google Calendar",
-    "why": "Android Police found it useful for routine scheduling but wouldn't trust it with everything. A fair rule for any AI assistant: let it draft, you confirm.",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45VVdJTHFvUkVPMXVFRkVJYzF4TDhveVoyY0hOTFI1aTQzbHVrU0JLUXkyTVFJOWw2TU9qVHN1VTA3UHU3aEVXUUo0RGM4RTB2bmFCNjVEdHNGR1BnMnBQUmxPVEE1M3p1LVRKRmhjeUw?oc=5"
+    "title": "Google adds Gemini to CarPlay",
+    "why": "Gemini arrives on iPhone car screens via its app and a Maps button, putting Google's assistant alongside Siri in the car.",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaEFXeklCSUNBT3R5MUVKUVB5Xzg5Q2dZazVhOGl0Z1FNTXBMS3V5MEdZd1VjcFJoTXQzNExWMHg2SU1LVlVIS3NVZGpsdEFfRjhfOHZ0UXRLc3BrY01hR3lvQVdidFdPQ3pMcGw1VzhkaFFtSUJsemhXWFdla1FJcnE3WUs?oc=5"
    }
   ]
  },
  "explainer": {
-  "story": "Energy price cap to rise 26% from 1 January",
-  "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5141Ea:0-reg-ofgem-energy-price-cap-to-rise-by-26-from-january-2027/",
+  "story": "Chancellor to urge households to fix energy prices before January rise",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
   "bullets": [
-   "Ofgem confirmed on 25 November that the cap for 1 January–31 March 2027 will rise 26%: a typical dual-fuel Direct Debit home goes from £1,723 to £2,166 a year.",
-   "Ofgem puts the rise down to higher wholesale gas prices driven by continued conflict in the Middle East.",
-   "The government plans a £100 payment to around 20 million households from January to soften the blow."
+   "The Chancellor is set to write to millions of UK households telling them to fix their energy tariff before January (LBC, BBC).",
+   "From 1 January the price cap rises 26%, taking a typical household to £2,166 a year.",
+   "Bank of England Governor Andrew Bailey sees a lower peak for inflation if energy prices stay where they are (WSJ); the Bank had expected inflation to peak just shy of 5% next spring (ITV)."
   ],
-  "why": "It lands in the coldest, highest-use months, so the cash impact on winter bills is bigger than the annual figure suggests. Groups such as Citizens Advice Scotland are already warning about the impact."
+  "why": "The rise lands in the coldest, highest-use months, and energy is a big driver of inflation and so of interest rates. A fix can protect against further rises, but only helps if its rates beat the cap over the deal's length."
  },
  "term": {
-  "term": "Loss leader",
-  "meaning": "A product sold cheaply, sometimes below cost, to get shoppers in, in the hope they buy other full-price items too.",
-  "example": "A heavily discounted TV in the Black Friday and Cyber Monday sales can be a loss leader: the shop makes its money on the cables, warranty and extras."
+  "term": "Fixed tariff",
+  "meaning": "An energy deal where your unit rates (and usually standing charges) are locked for a set period, regardless of changes to the price cap. Your bill still goes up or down with how much you use.",
+  "example": "With the cap rising 26% in January, a 12-month fix priced below the new cap level could save money, but if wholesale prices fall later, you could end up paying more, plus exit fees to leave early."
  },
  "money": {
-  "summary": "Bank Rate is 4% and CPI inflation 3.6%. Ofgem has confirmed the energy cap rises 26% to £2,166 a year on 1 January. Next rate decision: Thu 17 Dec.",
+  "summary": "Bank Rate is 4% and CPI inflation 3.6%. The energy cap rises 26% to £2,166 a year on 1 January. Next dates: CPI on Wed 16 Dec, rate decision Thu 17 Dec.",
   "figures": [
    {
     "label": "Bank Rate",
     "value": "4.00%",
     "asOf": "Raised from 3.75% on 5 Nov 2026",
-    "source": "Forex Fundamentals (BoE calendar)",
-    "url": "https://forexfundamentals.com/economic-calendar/boe/2026-12-17"
+    "source": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
    },
    {
     "label": "CPI inflation",
     "value": "3.6%",
-    "asOf": "Year to October 2026",
-    "source": "City AM",
-    "url": "https://www.cityam.com/?p=2479542"
+    "asOf": "Year to October 2026 (published 18 Nov)",
+    "source": "Moneyfacts (ONS data)",
+    "url": "https://moneyfactscompare.co.uk/news/money/uk-inflation-october-2026/"
    },
    {
-    "label": "Energy price cap now",
-    "value": "£1,723 / yr",
-    "asOf": "Until 31 Dec 2026, typical dual fuel, Direct Debit",
-    "source": "Ofgem via Reuters",
-    "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5141Ea:0-reg-ofgem-energy-price-cap-to-rise-by-26-from-january-2027/"
-   },
-   {
-    "label": "Cap from 1 Jan",
+    "label": "Energy price cap from 1 Jan",
     "value": "£2,166 / yr (+26%)",
-    "asOf": "1 Jan–31 Mar 2027, confirmed 25 Nov",
-    "source": "Ofgem via Reuters",
-    "url": "https://www.tradingview.com/news/reuters.com,2026-11-25:newsml_RSY5141Ea:0-reg-ofgem-energy-price-cap-to-rise-by-26-from-january-2027/"
+    "asOf": "Typical household, Jan–Mar 2027",
+    "source": "BBN Times",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZVJKM0M2MUdnNmlscVVaMXpfVElydHdkbTVDWHI5MTJ3RXYwN181bzhqN3N0RjVISndTVC02RnlpRldzT2V5TmtHZWxfZmduNGtfaDNIbXhfMXNmQVJrNnpLNHV4WE83U3R1MDVFTzA1WWgyNC1oZWJ3Mm9POXFIRVJfNXZPcDRKcl9vR3FLSnZUNWg4OXU1SHpQN05uenVSUlNoVHpMR2ZjS1J3SVIxOF9wU25LMkNK?oc=5"
+   },
+   {
+    "label": "Next CPI release",
+    "value": "Wed 16 Dec",
+    "asOf": "November 2026 figures",
+    "source": "ONS",
+    "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukoctober2026"
    },
    {
     "label": "Next rate decision",
-    "value": "Thu 17 Dec, 12 noon",
+    "value": "Thu 17 Dec",
     "asOf": "Bank of England MPC",
-    "source": "Forex Fundamentals",
-    "url": "https://forexfundamentals.com/economic-calendar/boe/2026-12-17"
+    "source": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
    }
   ],
-  "tip": "The cap limits unit rates and standing charges, not your total bill. Take a dated meter photo on 31 Dec or 1 Jan (or check your smart meter sends readings) so December's use is billed at the lower rate."
+  "tip": "A fixed energy deal isn't automatically cheaper. Compare its unit rates and standing charge with the cap rates from 1 January, check exit fees, and note the cap limits rates, not your total bill."
  },
  "releases": {
-  "summary": "Nothing new to install. iOS 27.2.1 is still the latest public iPhone update; iOS 27.3 is in developer beta and there's no new iPhone Duo software. If you're behind, update now: Telegram has warned users on older iOS versions.",
+  "summary": "Nothing new to install. iOS 27.2.1 is still the latest public iPhone update and there's no new iPhone Duo software; iOS 27.3 is developer beta only. If you're behind, update: Telegram has warned users on older iOS versions.",
   "items": [
    {
     "name": "iOS 27.2.1",
-    "version": "24B91034",
+    "version": "24B156",
     "note": "Latest public release (9 Nov). Check: Settings > General > Software Update.",
-    "url": "https://developer.apple.com/news/releases/?id=11092026a"
+    "url": "https://developer.apple.com/news/releases/?id=11092026b"
    },
    {
     "name": "iOS 27.3 beta 2 v2",
@@ -143,50 +146,58 @@
    {
     "name": "Telegram security warning",
     "version": "Older iOS",
-    "note": "9to5Mac reports Telegram has warned iPhone users on older iOS versions. Another reason to stay current.",
+    "note": "9to5Mac reports Telegram has warned iPhone users running older iOS versions to update.",
     "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/"
-   },
-   {
-    "name": "CardPointers",
-    "version": "iOS 27 update",
-    "note": "Adds Siri AI support and automatic offer syncing (9to5Mac). Arrives via the App Store.",
-    "url": "https://9to5mac.com/2026/11/28/cardpointers-updated-for-ios-27-with-siri-ai-automatic-offer-syncing-and-much-more/"
    }
   ]
  },
  "local": {
-  "summary": "The Christmas markets run all week in the city centre, then the weather turns: wet and mild Mon–Wed, frosty from Thursday.",
+  "summary": "No Rothwell listings found this week; nearby Middleton switches on its lights tonight, and the city centre Christmas Market runs all week. Wet and mild to Wednesday, then frosty.",
   "events": [
    {
-    "title": "Leeds Christmas Markets",
+    "title": "Middleton Christmas Lights switch-on",
+    "when": "Tonight, from 5pm",
+    "where": "Middleton Park Circus, LS10",
+    "note": "Market from 5pm, family event 6:30–7:30pm. Expect rain.",
+    "url": "https://southleedslife.com/whats-on-roundup-28-november-4-december-2026/"
+   },
+   {
+    "title": "Christmas wreath making",
+    "when": "Thu 3 Dec",
+    "where": "Skelton Grange Environment Centre, Stourton",
+    "note": "10am–12:30pm or 1:15–3:15pm, £25 including materials.",
+    "url": "https://southleedslife.com/whats-on-roundup-28-november-4-december-2026/"
+   },
+   {
+    "title": "Leeds United v Ipswich Town",
+    "when": "Sat 5 Dec 3pm",
+    "where": "Elland Road",
+    "note": "Only home game this week. Fulham at home is Sat 19 Dec.",
+    "url": "https://www.leedsunited.com/en/matches/mens/fixtures/premier-league"
+   },
+   {
+    "title": "Middleton Railway Santa Specials",
+    "when": "Sat 5 & Sun 6 Dec",
+    "where": "Moor Road, Hunslet",
+    "note": "Trains 9:45am–3:30pm; adults £14.50, present for under-11s. Book online; closes 2am the Thursday before.",
+    "url": "https://middletonrailway.org.uk/?p=32033"
+   },
+   {
+    "title": "Leeds Christmas Market",
     "when": "Until 23 Dec",
-    "where": "City Square, Millennium Square and Victoria Gardens, Leeds",
-    "note": "Stalls 10:30am–7pm Sun–Thu, until 8pm Fri–Sat. Ice Cube rink, Big Wheel and carousel are extra.",
-    "url": "https://www.yorkshireeveningpost.co.uk/whats-on/leeds-christmas-markets-2026-dates-opening-times-vendors-city-square-9322840"
+    "where": "City Square, Millennium Square and Victoria Gardens",
+    "note": "Stalls 10:30am–7pm Sun–Thu, until 8pm Fri–Sat.",
+    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
    },
    {
-    "title": "Leeds United v Fulham: ticket ballots",
-    "when": "Mon 30 Nov & Wed 2 Dec",
-    "where": "Online (match Sat 19 Dec, 3pm, Elland Road)",
-    "note": "Tracker ballot opens Mon 10am–midnight; General Members ballot Wed 10am–midnight. Members only.",
-    "url": "https://www.leedsunited.com/en/news/ticket-information-for-fulham-home-fixture"
-   },
-   {
-    "title": "Rothwell Temperance Band Christmas Concert",
-    "when": "Fri 4 Dec 7:30pm",
-    "where": "Blackburn Hall, Rothwell",
-    "note": "Now sold out. Carols and seasonal music.",
-    "url": "https://rtb.org.uk/events"
-   },
-   {
-    "title": "Rothwell Temperance Band at Wakefield Cathedral",
-    "when": "Sat 5 Dec 7pm",
-    "where": "Wakefield Cathedral",
-    "note": "If you missed out on Blackburn Hall. Tickets via the band's site.",
-    "url": "https://rtb.org.uk/events"
+    "title": "Santa's Light Trail, Tingley Garden Centre",
+    "when": "Selected dates until 23 Dec",
+    "where": "Thorpe Lane, Tingley",
+    "note": "Light trail from £9.95 adults, £4.95 children; timed slots, book online.",
+    "url": "https://www.yorkshireeveningpost.co.uk/whats-on/tingley-garden-centre-christmas-light-trail-leeds-opening-9349129"
    }
   ],
-  "tip": "Today is the best day this week for the markets: showers clear by mid-afternoon and the evening stays dry. Mon–Wed look wet; if you're going out late in the week, wrap up, it'll be clear but well below freezing at night."
+  "tip": "Saturday looks the best day: cold (around 6°C, below freezing first thing) with only a small chance of drizzle. Try a morning Santa Special at Middleton Railway, then the Christmas Market in the afternoon; it's dark by 3:46pm, when the lights look best."
  },
  "review": {
   "week": "23–29 November",
@@ -207,6 +218,6 @@
   ]
  },
  "trends": {
-  "note": "Security and cost dominated the week: AI-driven attacks, the DWP cyber attack and the end of SMS codes on one side, and the 26% energy cap rise squeezing winter budgets on the other."
+  "note": "Energy costs dominate: the 26% January cap rise is now driving government advice, inflation forecasts and household budgeting, while AI news centres on assistants spreading into everyday devices."
  }
 }
