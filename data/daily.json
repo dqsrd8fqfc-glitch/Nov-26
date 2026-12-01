@@ -1,115 +1,119 @@
 {
- "date": "2026-11-30",
- "generated": "2026-11-30T06:08:58Z",
+ "date": "2026-12-01",
+ "generated": "2026-12-01T06:07:13Z",
  "today3": [
   {
-   "title": "Decide whether a fixed energy deal suits you before January",
-   "why": "The Chancellor is set to write to households urging them to fix before the cap rises 26% to £2,166 a year on 1 January. Compare a fix's unit rates, standing charge and exit fees against the cap before signing up.",
-   "agent": "money"
-  },
-  {
-   "title": "Book a Middleton Railway Santa Special for this weekend",
-   "why": "Steam trains from Moor Road on Sat 5 and Sun 6 Dec. Online booking for each train closes at 2am on the Thursday before, and Saturday looks cold but mostly dry.",
+   "title": "Plan a dry Thursday or Saturday outing",
+   "why": "Today and Wednesday are wet and unusually mild (up to 15°C). Thursday turns clear and cold (about 6°C), Saturday stays mostly dry. Rothwell Temperance Band play Wakefield Cathedral on Sat 5 Dec at 7pm, with tickets still on sale.",
    "agent": "weather"
   },
   {
-   "title": "Bookmark Microsoft 365's status page",
-   "why": "After last week's global Microsoft 365 outage, knowing where to check status saves time deciding whether a problem is you or Microsoft.",
+   "title": "Schedule your Christmas out-of-office now",
+   "why": "Outlook can switch your automatic reply on and off by itself on set dates, so you won't forget on your last day.",
    "agent": "m365"
+  },
+  {
+   "title": "Follow the Nvidia hearings this week",
+   "why": "Jensen Huang faces closed-door questioning today and a public Senate hearing on Thursday over chip export controls. The outcome could shape AI chip rules and tech share prices.",
+   "agent": "explainer"
   }
  ],
  "lesson": {
-  "topic": "AI",
-  "title": "AI marking AI: why 'LLM judges' can be fooled by style",
+  "topic": "Marketing",
+  "title": "Why Replay and Wrapped are marketing: shareable data",
   "body": [
-   "Companies increasingly use one AI model to score another's answers, because it is far cheaper and faster than paying people to read thousands of responses. This is often called 'LLM-as-a-judge'.",
-   "The catch: a judge model can reward how an answer looks rather than whether it is right. Longer answers, confident wording, neat headings and bullet points can all win points even when the facts are wrong. A Microsoft paper reported today found judges swayed by style over substance.",
-   "This matters beyond the lab. Leaderboards, product comparisons and 'our model scored 90%' claims often rest on automated judging. If the judge is biased, the scores are too."
+   "Apple Music Replay 2026 arrived yesterday, with a highlight reel of your listening. Year-end recaps like this look like a gift to users, but they are also one of the most effective marketing tools around.",
+   "The trick is that the content is about you. People share things that say something about themselves, so a neat card showing your top artist becomes a free advert on social media, seen by friends who may use a rival service.",
+   "It also builds habit and lock-in. A recap rewards a year of listening and quietly reminds you how much history you'd lose by switching. The same idea appears in fitness 'year in review' summaries, banking spending round-ups and loyalty schemes."
   ],
-  "takeaway": "Treat AI benchmark scores as a rough guide. When you test a tool yourself, check whether its answer is correct, not just whether it sounds polished.",
+  "takeaway": "When a brand hands you something personal and easy to share, it's usually asking you to do its advertising. Enjoy it, but notice the switching cost it's building.",
   "link": {
-   "title": "Microsoft paper finds LLM judges swayed by style over substance (Crypto Briefing)",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tcGc3THZzWGx1VVE1bGVzRThNdGtYb3RCSnBDbFc5TnVKWVhoVG0tcXpNSXM2ZEdEbk1XVmUxamdBc1hDbEktQnFzX2o0bTA2b0ZZeWxMZzFvYXZXX0VSUHZCaW9kRG5NUDJqNXBLZzJnbzg?oc=5"
+   "title": "Apple Music Replay 2026 now available (9to5Mac)",
+   "url": "https://9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel/"
   }
  },
  "m365": {
-  "title": "Check Microsoft 365 service status when things stop working",
-  "what": "Microsoft has blamed a software flaw, a traffic surge and reduced capacity for its recent global Microsoft 365 outage. Knowing where to look helps you tell a Microsoft problem from a local one.",
+  "title": "Schedule your Christmas out-of-office in Outlook",
+  "what": "Set your automatic reply now with start and end dates. Outlook turns it on and off for you, so it's done even if your last day is hectic.",
   "try": [
-   "Bookmark status.cloud.microsoft, Microsoft's public status page for widespread Microsoft 365 incidents.",
-   "To check if it's just you, open the web version (outlook.office.com or teams.microsoft.com) in a private browser window; if that works, the problem is likely your app or device.",
-   "If you're a Microsoft 365 admin, go to admin.microsoft.com, then Health > Service health to see incidents and advisories affecting your organisation.",
-   "Admins can turn on email alerts from Service health (via Customize/Preferences) so incidents reach you without checking.",
-   "During an outage, Outlook desktop still shows mail already synced to your device; messages you send queue in the Outbox until service returns."
+   "New Outlook or Outlook on the web: Settings (gear icon) > Accounts > Automatic replies.",
+   "Turn on automatic replies, then tick 'Send replies only during a time period' and set the start and end dates and times.",
+   "Write your message: when you're back and who to contact meanwhile. Add a separate reply for people outside your organisation if you want.",
+   "Classic Outlook for Windows: File > Automatic Replies > 'Only send during this time range'.",
+   "Optional: tick the options to block your calendar and decline new invitations during that period, then Save."
   ],
-  "link": {
-   "title": "Microsoft blames software flaw for global Microsoft 365 outage (INDIA New England News)",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcS1sNFBXcmFTZ0dmYWNSMkxScnJqOTZjWUNoejRLVV92YnFnX245ZWJ6RmJ4eU9SR3dVTlkxajRMUmU0LTRHeFIwVjJkTDN3b2I3YmRmMWNrSlh4Y0drN205di1JQVBTTHlabkUxbzFHN0RxYXV2M0lSRW9ndXhjWVNzMVE5MzFTcThuZmhtUEQydE5RazhaQWhySVpJZWl4VFA1X3hCZXBzTTVpRkY1SkMyNjdTTERkVDRmdC1YRGNWbkRU?oc=5"
-  }
+  "link": null
  },
  "ai": {
-  "summary": "Assistants are moving deeper into phones, cars and team work, while new research questions how AI quality is measured.",
+  "summary": "AI is spreading into office apps and assistants, while chips and safety draw political attention.",
   "items": [
    {
-    "title": "Microsoft introduces Copilot Workspaces",
-    "why": "Billed as 'multiplayer' for people and agents: shared spaces where a team and AI agents work on the same task. Expect more of Copilot to become team-wide rather than one-to-one.",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5heWFaaGxESzlHWk1HbThuZWE5Um5Ib1V2RzlxOGg4YlBSUEhrR19YR3NGdXpKd1AyUVhfRzh0cTJhV3VB?oc=5"
+    "title": "Amazon launches Docs, Sheets and Slides rivals",
+    "why": "AWS is pitching AI-powered office apps against Microsoft 365 and Google Workspace as its cloud conference begins. More competition may push prices and AI features along.",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYWZmRDd5SmdIS2xMVGlNb19VcTRSeVlNeVJwam1KWThfZ1Fqd1BrRF9mM0ExZ29sSUVuRGVYYjAxakpPdnd5SzRVQW9ib3hPWi03YWluZHFOWVlKTnJtV2pYOGlvbFNhVFFsRi1CTDNBb3pBdzliQnRhV0pHNTFscWVobXFmYWZBZzJoT3hVNlM5ZDNGRmRwUGhzd1ZnUFdGRVNqVlEzd1NDWDBi?oc=5"
    },
    {
-    "title": "Microsoft paper: LLM judges swayed by style over substance",
-    "why": "AI-graded benchmarks may reward polish over accuracy, so headline scores deserve some scepticism.",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tcGc3THZzWGx1VVE1bGVzRThNdGtYb3RCSnBDbFc5TnVKWVhoVG0tcXpNSXM2ZEdEbk1XVmUxamdBc1hDbEktQnFzX2o0bTA2b0ZZeWxMZzFvYXZXX0VSUHZCaW9kRG5NUDJqNXBLZzJnbzg?oc=5"
+    "title": "Siri to draw on licensed news",
+    "why": "Apple has struck deals with several news publishers to improve Siri's AI answers about news, aiming for more reliable, sourced replies.",
+    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
    },
    {
-    "title": "ChatGPT Android update may bring calls, texts and agents",
-    "why": "BusinessLine reports a possible deeper phone integration. Useful if it lands, but check what permissions you grant.",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWdsM1pvV2hJVDMydWlybFJ0UVdKWk5TODdGTXBmUTRSMkhocUlxM24xeWNFQW1NWS1qclc3TFBzUndCNHVLd0ZoZHdyeWNuUGVvVkNFTlN6REpyRlFma0FsRS1DellNZ1U3aDIxMUlSb2VFZEJwb09QSGJOVFpXTFktLXd2cllTNERMckxFVWE5cjY1RGctUzJ1SmtkejZGWHdnLU9fejJlSDZINnBkMnEycUNkWHNWZHBYOUVoSkxoQTA5ZzNHR3pBWDVsek1kV1HSAdgBQVVfeXFMTkdWYlliOHdCd1YxXzFjU1J0YVptb0xna1JJZVRkbWFDbmZvb1B3WkhXYjNwcnRkdW82OUQ3bmtWUFF5RHZxdjFEOExPNEZyYkNCeDRjTENMWW1TYUt5MnQxNHFzUG52b1g0WW1oSGFmVmN4aE1RcmNXTm1NTEFrLXlUMzg5WHgxOFpyOUxBRDQwTlV5UlJ3RjdvXzBmRTVlMkVhakEybFI0NVpTWVMyY2xrZy1EU2ZjM1h6M0FmazVFYTdXcWMwR1hZZUlhWVQ5emZnUDZ6YkZm?oc=5"
+    "title": "ChatGPT Chat and Work merger draws complaints",
+    "why": "Some early users dislike OpenAI combining its chat and work modes. Worth knowing if your workflow relies on one of them.",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeThlS0JBd2gxX096Vjh1LXBhb2FELVJRWXBDRjI0cE9BN2xPRERMSV9NZTcxN19lVExaQU5qa0xybTZGa3J0REUxcXBFdUpSb0NKenYzWEY0OG9jbFBuY2JQOURGSDdTckNvZURxWU04elo5RjJiT0ZWcDl6ZG0tLTBJdw?oc=5"
    },
    {
-    "title": "Google adds Gemini to CarPlay",
-    "why": "Gemini arrives on iPhone car screens via its app and a Maps button, putting Google's assistant alongside Siri in the car.",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaEFXeklCSUNBT3R5MUVKUVB5Xzg5Q2dZazVhOGl0Z1FNTXBMS3V5MEdZd1VjcFJoTXQzNExWMHg2SU1LVlVIS3NVZGpsdEFfRjhfOHZ0UXRLc3BrY01hR3lvQVdidFdPQ3pMcGw1VzhkaFFtSUJsemhXWFdla1FJcnE3WUs?oc=5"
+    "title": "Anthropic's CEO repeats call to slow AI",
+    "why": "Dario Amodei is again urging someone to put the brakes on AI development, a sign safety debates are far from settled.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
    }
   ]
  },
  "explainer": {
-  "story": "Chancellor to urge households to fix energy prices before January rise",
-  "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+  "story": "Nvidia's Jensen Huang faces Congress over export controls",
+  "url": "https://www.news4jax.com/business/2026/12/01/nvidias-jensen-huang-to-appear-for-questioning-on-capitol-hill-as-probes-begin/",
   "bullets": [
-   "The Chancellor is set to write to millions of UK households telling them to fix their energy tariff before January (LBC, BBC).",
-   "From 1 January the price cap rises 26%, taking a typical household to £2,166 a year.",
-   "Bank of England Governor Andrew Bailey sees a lower peak for inflation if energy prices stay where they are (WSJ); the Bank had expected inflation to peak just shy of 5% next spring (ITV)."
+   "Huang resigned as Nvidia CEO in mid-November, then was reinstated last week after President Trump intervened, drawing criticism from both parties (AP).",
+   "He gives a closed-door interview to House committees today, Nvidia's general counsel meets them Wednesday, and Huang has a public Senate Banking Committee hearing on Thursday 3 Dec.",
+   "On Monday Nvidia announced tighter export-control measures, including a new chief compliance officer and tracking tools to verify where its data-centre chips are."
   ],
-  "why": "The rise lands in the coldest, highest-use months, and energy is a big driver of inflation and so of interest rates. A fix can protect against further rises, but only helps if its rates beat the cap over the deal's length."
+  "why": "Nvidia makes most of the chips that power AI. Lawmakers are weighing tighter limits on AI chip sales, which could affect AI costs, US–China relations and the large tech shares in many pension funds."
  },
  "term": {
-  "term": "Fixed tariff",
-  "meaning": "An energy deal where your unit rates (and usually standing charges) are locked for a set period, regardless of changes to the price cap. Your bill still goes up or down with how much you use.",
-  "example": "With the cap rising 26% in January, a 12-month fix priced below the new cap level could save money, but if wholesale prices fall later, you could end up paying more, plus exit fees to leave early."
+  "term": "Export controls",
+  "meaning": "Government rules that restrict selling certain goods or technology to other countries, usually for national security. Firms need a licence or are banned outright.",
+  "example": "US export controls limit which advanced Nvidia AI chips can be sold to China, and this week's hearings examine whether those rules are being followed."
  },
  "money": {
-  "summary": "Bank Rate is 4% and CPI inflation 3.6%. The energy cap rises 26% to £2,166 a year on 1 January. Next dates: CPI on Wed 16 Dec, rate decision Thu 17 Dec.",
+  "summary": "Bank Rate is 4% and CPI inflation 3.6%. The energy cap is £1,723 a year until 31 Dec, then rises 26%. Next dates: CPI Wed 16 Dec, rate decision Thu 17 Dec.",
   "figures": [
    {
     "label": "Bank Rate",
     "value": "4.00%",
     "asOf": "Raised from 3.75% on 5 Nov 2026",
     "source": "Bank of England",
-    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
    },
    {
     "label": "CPI inflation",
     "value": "3.6%",
     "asOf": "Year to October 2026 (published 18 Nov)",
-    "source": "Moneyfacts (ONS data)",
-    "url": "https://moneyfactscompare.co.uk/news/money/uk-inflation-october-2026/"
+    "source": "ITV News (ONS data)",
+    "url": "https://www.itv.com/news/2026-11-18/uk-inflation-rises-to-36-and-britain-faces-another-squeeze-on-living-standard"
+   },
+   {
+    "label": "Energy price cap now",
+    "value": "£1,723 / yr",
+    "asOf": "Typical household, Direct Debit, 1 Oct–31 Dec 2026",
+    "source": "Ofgem",
+    "url": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges"
    },
    {
     "label": "Energy price cap from 1 Jan",
     "value": "£2,166 / yr (+26%)",
     "asOf": "Typical household, Jan–Mar 2027",
-    "source": "BBN Times",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZVJKM0M2MUdnNmlscVVaMXpfVElydHdkbTVDWHI5MTJ3RXYwN181bzhqN3N0RjVISndTVC02RnlpRldzT2V5TmtHZWxfZmduNGtfaDNIbXhfMXNmQVJrNnpLNHV4WE83U3R1MDVFTzA1WWgyNC1oZWJ3Mm9POXFIRVJfNXZPcDRKcl9vR3FLSnZUNWg4OXU1SHpQN05uenVSUlNoVHpMR2ZjS1J3SVIxOF9wU25LMkNK?oc=5"
+    "source": "Uswitch",
+    "url": "https://www.uswitch.com/gas-electricity/news/energy-price-cap-january-2027-latest-predictions-and-news/"
    },
    {
     "label": "Next CPI release",
@@ -123,13 +127,20 @@
     "value": "Thu 17 Dec",
     "asOf": "Bank of England MPC",
     "source": "Bank of England",
-    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+   },
+   {
+    "label": "Next cap announcement",
+    "value": "By 23 Feb 2027",
+    "asOf": "For April–June 2027",
+    "source": "Uswitch",
+    "url": "https://www.uswitch.com/gas-electricity/news/energy-price-cap-january-2027-latest-predictions-and-news/"
    }
   ],
-  "tip": "A fixed energy deal isn't automatically cheaper. Compare its unit rates and standing charge with the cap rates from 1 January, check exit fees, and note the cap limits rates, not your total bill."
+  "tip": "Take gas and electricity meter readings on 31 December or 1 January and submit them to your supplier, so energy used before the rise isn't estimated and billed at the higher January rates."
  },
  "releases": {
-  "summary": "Nothing new to install. iOS 27.2.1 is still the latest public iPhone update and there's no new iPhone Duo software; iOS 27.3 is developer beta only. If you're behind, update: Telegram has warned users on older iOS versions.",
+  "summary": "Nothing new to install. iOS 27.2.1 is still the latest public iPhone update and there's no new iPhone Duo software; iOS 27.3 is developer beta only. Apple Music Replay 2026 is live in the Music app with no update needed.",
   "items": [
    {
     "name": "iOS 27.2.1",
@@ -144,22 +155,29 @@
     "url": "https://developer.apple.com/news/releases/?id=11192026a"
    },
    {
-    "name": "Telegram security warning",
-    "version": "Older iOS",
-    "note": "9to5Mac reports Telegram has warned iPhone users running older iOS versions to update.",
-    "url": "https://9to5mac.com/2026/11/28/telegram-issues-security-warning-to-iphone-users-running-older-ios-versions/"
+    "name": "Apple Music Replay 2026",
+    "version": "Service",
+    "note": "Year-in-music recap with a highlight reel. No install needed.",
+    "url": "https://9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel/"
    }
   ]
  },
  "local": {
-  "summary": "No Rothwell listings found this week; nearby Middleton switches on its lights tonight, and the city centre Christmas Market runs all week. Wet and mild to Wednesday, then frosty.",
+  "summary": "Rothwell Temperance Band's home Christmas concert is Friday (sold out); wreath making in Stourton Thursday, and the city centre market and ice rink run all month.",
   "events": [
    {
-    "title": "Middleton Christmas Lights switch-on",
-    "when": "Tonight, from 5pm",
-    "where": "Middleton Park Circus, LS10",
-    "note": "Market from 5pm, family event 6:30–7:30pm. Expect rain.",
-    "url": "https://southleedslife.com/whats-on-roundup-28-november-4-december-2026/"
+    "title": "Rothwell Temperance Band Christmas Concert",
+    "when": "Fri 4 Dec 7:30pm",
+    "where": "Blackburn Hall, Rothwell",
+    "note": "Sold out. Their free Rothwell Carol Service is Sun 20 Dec at Holy Trinity Church.",
+    "url": "https://rtb.org.uk/events/christmas-concert-blackburn-hall-2026"
+   },
+   {
+    "title": "Rothwell Temperance Band at Wakefield Cathedral",
+    "when": "Sat 5 Dec 7pm",
+    "where": "Wakefield Cathedral",
+    "note": "Tickets still on sale.",
+    "url": "https://rtb.org.uk/events/wakefield-cathedral-concert"
    },
    {
     "title": "Christmas wreath making",
@@ -169,35 +187,28 @@
     "url": "https://southleedslife.com/whats-on-roundup-28-november-4-december-2026/"
    },
    {
-    "title": "Leeds United v Ipswich Town",
-    "when": "Sat 5 Dec 3pm",
-    "where": "Elland Road",
-    "note": "Only home game this week. Fulham at home is Sat 19 Dec.",
-    "url": "https://www.leedsunited.com/en/matches/mens/fixtures/premier-league"
-   },
-   {
-    "title": "Middleton Railway Santa Specials",
-    "when": "Sat 5 & Sun 6 Dec",
-    "where": "Moor Road, Hunslet",
-    "note": "Trains 9:45am–3:30pm; adults £14.50, present for under-11s. Book online; closes 2am the Thursday before.",
-    "url": "https://middletonrailway.org.uk/?p=32033"
+    "title": "Christmas Tree Trail and Elf Academy",
+    "when": "From Sat 5 Dec",
+    "where": "Temple Newsam",
+    "note": "Tree trail 5–19 Dec, Elf Academy 5–23 Dec; booking needed.",
+    "url": "https://onlyleeds.co.uk/events"
    },
    {
     "title": "Leeds Christmas Market",
     "when": "Until 23 Dec",
-    "where": "City Square, Millennium Square and Victoria Gardens",
-    "note": "Stalls 10:30am–7pm Sun–Thu, until 8pm Fri–Sat.",
-    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
+    "where": "City Square, Leeds",
+    "note": "Open daily, 60+ traders and a festive bar.",
+    "url": "https://onlyleeds.co.uk/events"
    },
    {
-    "title": "Santa's Light Trail, Tingley Garden Centre",
-    "when": "Selected dates until 23 Dec",
-    "where": "Thorpe Lane, Tingley",
-    "note": "Light trail from £9.95 adults, £4.95 children; timed slots, book online.",
-    "url": "https://www.yorkshireeveningpost.co.uk/whats-on/tingley-garden-centre-christmas-light-trail-leeds-opening-9349129"
+    "title": "Ice Cube at Christmas",
+    "when": "Until 31 Dec",
+    "where": "Millennium Square, Leeds",
+    "note": "Outdoor ice rink for the festive season.",
+    "url": "https://www.leedsinspired.co.uk/events/ice-cube-christmas"
    }
   ],
-  "tip": "Saturday looks the best day: cold (around 6°C, below freezing first thing) with only a small chance of drizzle. Try a morning Santa Special at Middleton Railway, then the Christmas Market in the afternoon; it's dark by 3:46pm, when the lights look best."
+  "tip": "Thursday is the clear, frosty day (about 6°C, little chance of rain), good for the Stourton wreath session. Saturday is mild-ish and mostly dry: Temple Newsam's tree trail by day, then the band at Wakefield Cathedral at 7pm. Sunset is about 3:46pm. Christmas bin days change from 20 Dec; check leeds.gov.uk/xmasbins."
  },
  "review": {
   "week": "23–29 November",
@@ -218,6 +229,6 @@
   ]
  },
  "trends": {
-  "note": "Energy costs dominate: the 26% January cap rise is now driving government advice, inflation forecasts and household budgeting, while AI news centres on assistants spreading into everyday devices."
+  "note": "Power and control over AI dominate: chip export rules, Big Tech office-app rivalry and a suspected AI-assisted cyber attack on the DWP, alongside the looming January energy rise."
  }
 }

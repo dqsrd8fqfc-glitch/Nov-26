@@ -8,7 +8,8 @@
   "Triggers and actions: how every Power Automate flow works",
   "Why AI chatbots sometimes make things up",
   "Social proof: why 'bestseller' and star ratings work",
-  "AI marking AI: why 'LLM judges' can be fooled by style"
+  "AI marking AI: why 'LLM judges' can be fooled by style",
+  "Why Replay and Wrapped are marketing: shareable data"
  ],
  "terms": [
   "Cascading failure",
@@ -19,7 +20,8 @@
   "Hyperscaler",
   "Load shedding",
   "Loss leader",
-  "Fixed tariff"
+  "Fixed tariff",
+  "Export controls"
  ],
  "m365": [
   "Keep important files on your device with OneDrive",
@@ -30,6 +32,7 @@
   "Show flagged Outlook emails as tasks in Microsoft To Do",
   "Pin your most-used chats to the top in Teams",
   "Add the Authenticator app or a passkey before SMS codes stop",
-  "Check Microsoft 365 service status when things stop working"
+  "Check Microsoft 365 service status when things stop working",
+  "Schedule your Christmas out-of-office in Outlook"
  ]
 }
