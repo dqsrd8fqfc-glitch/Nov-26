@@ -9,7 +9,8 @@
   "Why AI chatbots sometimes make things up",
   "Social proof: why 'bestseller' and star ratings work",
   "AI marking AI: why 'LLM judges' can be fooled by style",
-  "Why Replay and Wrapped are marketing: shareable data"
+  "Why Replay and Wrapped are marketing: shareable data",
+  "Compounding: why time and low fees matter most"
  ],
  "terms": [
   "Cascading failure",
@@ -21,7 +22,8 @@
   "Load shedding",
   "Loss leader",
   "Fixed tariff",
-  "Export controls"
+  "Export controls",
+  "Forward guidance"
  ],
  "m365": [
   "Keep important files on your device with OneDrive",
@@ -33,6 +35,7 @@
   "Pin your most-used chats to the top in Teams",
   "Add the Authenticator app or a passkey before SMS codes stop",
   "Check Microsoft 365 service status when things stop working",
-  "Schedule your Christmas out-of-office in Outlook"
+  "Schedule your Christmas out-of-office in Outlook",
+  "Auto-save email attachments to OneDrive with Power Automate"
  ]
 }

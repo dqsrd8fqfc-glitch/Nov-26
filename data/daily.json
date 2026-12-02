@@ -1,119 +1,119 @@
 {
- "date": "2026-12-01",
- "generated": "2026-12-01T06:07:13Z",
+ "date": "2026-12-02",
+ "generated": "2026-12-02T06:06:43Z",
  "today3": [
   {
-   "title": "Plan a dry Thursday or Saturday outing",
-   "why": "Today and Wednesday are wet and unusually mild (up to 15°C). Thursday turns clear and cold (about 6°C), Saturday stays mostly dry. Rothwell Temperance Band play Wakefield Cathedral on Sat 5 Dec at 7pm, with tickets still on sale.",
+   "title": "Keep today indoors, plan Thursday and Saturday out",
+   "why": "Rain is near-certain today (mild, up to 14°C). Thursday turns dry and cold (about 6°C), good for the Stourton wreath-making session. On Saturday, Leeds United host Ipswich at 3pm, and Rothwell Temperance Band play Wakefield Cathedral at 7pm.",
    "agent": "weather"
   },
   {
-   "title": "Schedule your Christmas out-of-office now",
-   "why": "Outlook can switch your automatic reply on and off by itself on set dates, so you won't forget on your last day.",
-   "agent": "m365"
+   "title": "Check what your pension or ISA charges",
+   "why": "Warren Buffett, who died yesterday aged 96, long argued that most people do best in a low-cost index fund. Fees compound just like returns, so today's lesson shows why a 1% charge matters.",
+   "agent": "lesson"
   },
   {
-   "title": "Follow the Nvidia hearings this week",
-   "why": "Jensen Huang faces closed-door questioning today and a public Senate hearing on Thursday over chip export controls. The outcome could shape AI chip rules and tech share prices.",
-   "agent": "explainer"
+   "title": "Auto-save email attachments to OneDrive",
+   "why": "A ready-made Power Automate template files attachments from chosen senders, such as invoices or statements, so you stop saving them by hand.",
+   "agent": "m365"
   }
  ],
  "lesson": {
-  "topic": "Marketing",
-  "title": "Why Replay and Wrapped are marketing: shareable data",
+  "topic": "Personal finance",
+  "title": "Compounding: why time and low fees matter most",
   "body": [
-   "Apple Music Replay 2026 arrived yesterday, with a highlight reel of your listening. Year-end recaps like this look like a gift to users, but they are also one of the most effective marketing tools around.",
-   "The trick is that the content is about you. People share things that say something about themselves, so a neat card showing your top artist becomes a free advert on social media, seen by friends who may use a rival service.",
-   "It also builds habit and lock-in. A recap rewards a year of listening and quietly reminds you how much history you'd lose by switching. The same idea appears in fitness 'year in review' summaries, banking spending round-ups and loyalty schemes."
+   "Compounding means your returns start earning returns of their own. Put in £100 a month for 30 years and you pay in £36,000. At a steady 5% a year after fees, that grows to roughly £83,000. More than half the final pot is growth, and most of that growth comes in the later years.",
+   "Fees compound too, but against you. Take the same plan with a 1% yearly charge, so 4% instead of 5%. The pot ends at about £69,000. A fee that sounds tiny takes about £14,000.",
+   "This was a big part of Warren Buffett's message to ordinary savers: start early, keep costs low and don't keep trading. Real returns go up and down from year to year. The figures here are illustrations, not forecasts."
   ],
-  "takeaway": "When a brand hands you something personal and easy to share, it's usually asking you to do its advertising. Enjoy it, but notice the switching cost it's building.",
+  "takeaway": "Two things you control are how long you stay invested and what you pay in fees. Check the charges on your pension and any ISA. The provider has to show them.",
   "link": {
-   "title": "Apple Music Replay 2026 now available (9to5Mac)",
-   "url": "https://9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel/"
+   "title": "Warren Buffett dies at 96 (Fortune)",
+   "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/"
   }
  },
  "m365": {
-  "title": "Schedule your Christmas out-of-office in Outlook",
-  "what": "Set your automatic reply now with start and end dates. Outlook turns it on and off for you, so it's done even if your last day is hectic.",
+  "title": "Auto-save email attachments to OneDrive with Power Automate",
+  "what": "Use a ready-made Power Automate template to save attachments from incoming Outlook emails into a OneDrive folder. Set it to watch one sender only, such as your payroll or a supplier, so it doesn't save every logo and signature image.",
   "try": [
-   "New Outlook or Outlook on the web: Settings (gear icon) > Accounts > Automatic replies.",
-   "Turn on automatic replies, then tick 'Send replies only during a time period' and set the start and end dates and times.",
-   "Write your message: when you're back and who to contact meanwhile. Add a separate reply for people outside your organisation if you want.",
-   "Classic Outlook for Windows: File > Automatic Replies > 'Only send during this time range'.",
-   "Optional: tick the options to block your calendar and decline new invitations during that period, then Save."
+   "Go to make.powerautomate.com and sign in with your work account. Choose Templates and search for 'Save Office 365 email attachments to OneDrive for Business'.",
+   "Select the template, check that the Office 365 Outlook and OneDrive for Business connections show green ticks, then select Continue.",
+   "In the 'When a new email arrives (V3)' trigger, open Show all and make sure 'Only with Attachments' and 'Include Attachments' are both set to Yes. Put a sender's address in 'From' to limit it.",
+   "In the 'Create file' step, choose the OneDrive folder to save into, for example /Invoices. Then Save the flow.",
+   "Send yourself a test email with an attachment from that address, then check the flow's Run history and the folder."
   ],
   "link": null
  },
  "ai": {
-  "summary": "AI is spreading into office apps and assistants, while chips and safety draw political attention.",
+  "summary": "AI is arriving on more devices, while how it's trained, and where it's used, is drawing more scrutiny.",
   "items": [
    {
-    "title": "Amazon launches Docs, Sheets and Slides rivals",
-    "why": "AWS is pitching AI-powered office apps against Microsoft 365 and Google Workspace as its cloud conference begins. More competition may push prices and AI features along.",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYWZmRDd5SmdIS2xMVGlNb19VcTRSeVlNeVJwam1KWThfZ1Fqd1BrRF9mM0ExZ29sSUVuRGVYYjAxakpPdnd5SzRVQW9ib3hPWi03YWluZHFOWVlKTnJtV2pYOGlvbFNhVFFsRi1CTDNBb3pBdzliQnRhV0pHNTFscWVobXFmYWZBZzJoT3hVNlM5ZDNGRmRwUGhzd1ZnUFdGRVNqVlEzd1NDWDBi?oc=5"
+    "title": "Claude arrives on Apple Watch",
+    "why": "Anthropic has released its first Claude app for the watch, with voice interaction. It's another sign that assistants are moving from chat windows to wearables.",
+    "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
    },
    {
-    "title": "Siri to draw on licensed news",
-    "why": "Apple has struck deals with several news publishers to improve Siri's AI answers about news, aiming for more reliable, sourced replies.",
-    "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc"
+    "title": "Google lets you opt out of AI training and keep your history",
+    "why": "You'll be able to stop your activity being used to train AI without losing your Search history. Worth checking your Google account settings.",
+    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
    },
    {
-    "title": "ChatGPT Chat and Work merger draws complaints",
-    "why": "Some early users dislike OpenAI combining its chat and work modes. Worth knowing if your workflow relies on one of them.",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeThlS0JBd2gxX096Vjh1LXBhb2FELVJRWXBDRjI0cE9BN2xPRERMSV9NZTcxN19lVExaQU5qa0xybTZGa3J0REUxcXBFdUpSb0NKenYzWEY0OG9jbFBuY2JQOURGSDdTckNvZURxWU04elo5RjJiT0ZWcDl6ZG0tLTBJdw?oc=5"
+    "title": "US parents sue Google over Gemini in schools",
+    "why": "The lawsuit aims to remove Gemini from classrooms. It's an early test of how far AI tools can go with children's accounts.",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVpUcGczaEFsb08tbGtyVFhSTFJTekhQam5RZ0lHWkl0T2l5V0pSNDdpcjNoVWRiY3B2NHEzTXhKeUplbVF2amVtZjBlWVNBQjBKcFNuN1A3ZXBxbE1DVjc0NHpVMmIzaDhjbTdWVF9tNDBjcG1lVDJWZmc3XzJxc0dOOA?oc=5"
    },
    {
-    "title": "Anthropic's CEO repeats call to slow AI",
-    "why": "Dario Amodei is again urging someone to put the brakes on AI development, a sign safety debates are far from settled.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+    "title": "Anthropic flags theoretical weaknesses in encryption",
+    "why": "UK regulators are separately urging banks to prepare for AI-driven cryptography risks. Expect more talk of 'post-quantum' and stronger encryption upgrades.",
+    "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
    }
   ]
  },
  "explainer": {
-  "story": "Nvidia's Jensen Huang faces Congress over export controls",
-  "url": "https://www.news4jax.com/business/2026/12/01/nvidias-jensen-huang-to-appear-for-questioning-on-capitol-hill-as-probes-begin/",
+  "story": "Warren Buffett dies aged 96",
+  "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/",
   "bullets": [
-   "Huang resigned as Nvidia CEO in mid-November, then was reinstated last week after President Trump intervened, drawing criticism from both parties (AP).",
-   "He gives a closed-door interview to House committees today, Nvidia's general counsel meets them Wednesday, and Huang has a public Senate Banking Committee hearing on Thursday 3 Dec.",
-   "On Monday Nvidia announced tighter export-control measures, including a new chief compliance officer and tracking tools to verify where its data-centre chips are."
+   "Berkshire Hathaway announced that Buffett died peacefully on Tuesday 1 December, aged 96. He retired as chairman in September. His son Howard now chairs the board, and Greg Abel is chief executive.",
+   "Through Berkshire, he built a group of more than 60 companies, including Geico, Dairy Queen and Duracell. He was also a long-time major Apple shareholder.",
+   "He pledged to give away 99% of his wealth. Most of his fortune, around $160bn, is going to a new charitable trust overseen by his three children, not the Gates Foundation."
   ],
-  "why": "Nvidia makes most of the chips that power AI. Lawmakers are weighing tighter limits on AI chip sales, which could affect AI costs, US–China relations and the large tech shares in many pension funds."
+  "why": "Berkshire is one of the world's largest companies and appears in many pension and index funds. His plain advice on long-term, low-cost investing shaped how millions of people save."
  },
  "term": {
-  "term": "Export controls",
-  "meaning": "Government rules that restrict selling certain goods or technology to other countries, usually for national security. Firms need a licence or are banned outright.",
-  "example": "US export controls limit which advanced Nvidia AI chips can be sold to China, and this week's hearings examine whether those rules are being followed."
+  "term": "Forward guidance",
+  "meaning": "What a central bank says about where interest rates are likely to go. It moves markets and mortgage pricing before any decision is actually made.",
+  "example": "When Bank of England deputy governor Sarah Breeden said another rate rise was 'in play' but 'not a done deal', markets kept pricing a high chance of a rise on 17 December."
  },
  "money": {
-  "summary": "Bank Rate is 4% and CPI inflation 3.6%. The energy cap is £1,723 a year until 31 Dec, then rises 26%. Next dates: CPI Wed 16 Dec, rate decision Thu 17 Dec.",
+  "summary": "Bank Rate is 4% and CPI inflation 3.6%. The energy cap of £1,723 a year rises 26% to £2,166 on 1 January. BoE officials say a December rate rise is possible but not certain. Next dates: CPI on Wed 16 Dec, rate decision on Thu 17 Dec.",
   "figures": [
    {
     "label": "Bank Rate",
     "value": "4.00%",
     "asOf": "Raised from 3.75% on 5 Nov 2026",
     "source": "Bank of England",
-    "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+    "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/November-2026"
    },
    {
     "label": "CPI inflation",
     "value": "3.6%",
     "asOf": "Year to October 2026 (published 18 Nov)",
-    "source": "ITV News (ONS data)",
-    "url": "https://www.itv.com/news/2026-11-18/uk-inflation-rises-to-36-and-britain-faces-another-squeeze-on-living-standard"
+    "source": "Moneyfacts (ONS data)",
+    "url": "https://moneyfactscompare.co.uk/news/money/uk-inflation-october-2026/"
    },
    {
     "label": "Energy price cap now",
     "value": "£1,723 / yr",
     "asOf": "Typical household, Direct Debit, 1 Oct–31 Dec 2026",
-    "source": "Ofgem",
-    "url": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges"
+    "source": "Uswitch",
+    "url": "https://www.uswitch.com/gas-electricity/news/energy-price-cap-increase-by-twenty-six-percent/"
    },
    {
     "label": "Energy price cap from 1 Jan",
     "value": "£2,166 / yr (+26%)",
-    "asOf": "Typical household, Jan–Mar 2027",
+    "asOf": "Typical household, Jan–Mar 2027 (announced 25 Nov)",
     "source": "Uswitch",
-    "url": "https://www.uswitch.com/gas-electricity/news/energy-price-cap-january-2027-latest-predictions-and-news/"
+    "url": "https://www.uswitch.com/gas-electricity/news/energy-price-cap-increase-by-twenty-six-percent/"
    },
    {
     "label": "Next CPI release",
@@ -127,7 +127,7 @@
     "value": "Thu 17 Dec",
     "asOf": "Bank of England MPC",
     "source": "Bank of England",
-    "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates"
+    "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates?ref=latamalpha.com"
    },
    {
     "label": "Next cap announcement",
@@ -137,48 +137,34 @@
     "url": "https://www.uswitch.com/gas-electricity/news/energy-price-cap-january-2027-latest-predictions-and-news/"
    }
   ],
-  "tip": "Take gas and electricity meter readings on 31 December or 1 January and submit them to your supplier, so energy used before the rise isn't estimated and billed at the higher January rates."
+  "tip": "Tracker and variable mortgages usually follow Bank Rate soon after a change, so check your mortgage type before 17 December. Fixed-rate deals don't change until the fix ends, but new fixed deals are already priced on what markets expect."
  },
  "releases": {
-  "summary": "Nothing new to install. iOS 27.2.1 is still the latest public iPhone update and there's no new iPhone Duo software; iOS 27.3 is developer beta only. Apple Music Replay 2026 is live in the Music app with no update needed.",
+  "summary": "Nothing new to install. Apple's developer feed shows no new public iOS update this week, and there's no new iPhone Duo software. iOS 27.3 beta 3 (30 Nov) is for developers only. Claude for Apple Watch is a new App Store app, not a system update.",
   "items": [
    {
-    "name": "iOS 27.2.1",
-    "version": "24B156",
-    "note": "Latest public release (9 Nov). Check: Settings > General > Software Update.",
-    "url": "https://developer.apple.com/news/releases/?id=11092026b"
+    "name": "iOS 27.3 beta 3",
+    "version": "24C5058a",
+    "note": "Developer beta (30 Nov), with matching iPadOS, macOS and watchOS betas. Not for everyday phones.",
+    "url": "https://developer.apple.com/news/releases/release-20261130f/"
    },
    {
-    "name": "iOS 27.3 beta 2 v2",
-    "version": "24C5049f",
-    "note": "Developer beta only (19 Nov). Not for everyday phones.",
-    "url": "https://developer.apple.com/news/releases/?id=11192026a"
+    "name": "watchOS 27.3 beta 3",
+    "version": "24S5304a",
+    "note": "Developer beta only (30 Nov).",
+    "url": "https://developer.apple.com/news/releases/release-20261130a/"
    },
    {
-    "name": "Apple Music Replay 2026",
-    "version": "Service",
-    "note": "Year-in-music recap with a highlight reel. No install needed.",
-    "url": "https://9to5mac.com/2026/11/30/apple-music-replay-2026-now-available-highlight-reel/"
+    "name": "Claude for Apple Watch",
+    "version": "App",
+    "note": "Optional download from the App Store, with voice interaction.",
+    "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
    }
   ]
  },
  "local": {
-  "summary": "Rothwell Temperance Band's home Christmas concert is Friday (sold out); wreath making in Stourton Thursday, and the city centre market and ice rink run all month.",
+  "summary": "Wreath making in Stourton on Thursday. The Rothwell Temperance Band concert is on Friday (sold out). On Saturday, Leeds United play at home at 3pm and the band plays Wakefield Cathedral at 7pm.",
   "events": [
-   {
-    "title": "Rothwell Temperance Band Christmas Concert",
-    "when": "Fri 4 Dec 7:30pm",
-    "where": "Blackburn Hall, Rothwell",
-    "note": "Sold out. Their free Rothwell Carol Service is Sun 20 Dec at Holy Trinity Church.",
-    "url": "https://rtb.org.uk/events/christmas-concert-blackburn-hall-2026"
-   },
-   {
-    "title": "Rothwell Temperance Band at Wakefield Cathedral",
-    "when": "Sat 5 Dec 7pm",
-    "where": "Wakefield Cathedral",
-    "note": "Tickets still on sale.",
-    "url": "https://rtb.org.uk/events/wakefield-cathedral-concert"
-   },
    {
     "title": "Christmas wreath making",
     "when": "Thu 3 Dec",
@@ -187,28 +173,42 @@
     "url": "https://southleedslife.com/whats-on-roundup-28-november-4-december-2026/"
    },
    {
-    "title": "Christmas Tree Trail and Elf Academy",
-    "when": "From Sat 5 Dec",
+    "title": "Rothwell Temperance Band Christmas Concert",
+    "when": "Fri 4 Dec 7:30pm",
+    "where": "Blackburn Hall, Rothwell",
+    "note": "Sold out. The free Rothwell Carol Service is on Sun 20 Dec at Holy Trinity Church.",
+    "url": "https://rtb.org.uk/events"
+   },
+   {
+    "title": "Leeds United v Ipswich Town",
+    "when": "Sat 5 Dec 3pm",
+    "where": "Elland Road",
+    "note": "Premier League home game. Expect busier roads and buses around Beeston and the M621.",
+    "url": "https://www.leedsunited.com/en/matches/mens/fixtures/premier-league"
+   },
+   {
+    "title": "Rothwell Temperance Band at Wakefield Cathedral",
+    "when": "Sat 5 Dec 7pm",
+    "where": "Wakefield Cathedral",
+    "note": "Tickets still on sale.",
+    "url": "https://rtb.org.uk/events"
+   },
+   {
+    "title": "Northern Lights: The Lost Light of Christmas",
+    "when": "Until 31 Dec",
     "where": "Temple Newsam",
-    "note": "Tree trail 5–19 Dec, Elf Academy 5–23 Dec; booking needed.",
-    "url": "https://onlyleeds.co.uk/events"
+    "note": "After-dark festive light trail. Book a timeslot online.",
+    "url": "https://www.yorkshireeveningpost.co.uk/whats-on/northern-lights-leeds-temple-newsam-lost-light-of-christmas-2026-9300910"
    },
    {
     "title": "Leeds Christmas Market",
     "when": "Until 23 Dec",
     "where": "City Square, Leeds",
-    "note": "Open daily, 60+ traders and a festive bar.",
-    "url": "https://onlyleeds.co.uk/events"
-   },
-   {
-    "title": "Ice Cube at Christmas",
-    "when": "Until 31 Dec",
-    "where": "Millennium Square, Leeds",
-    "note": "Outdoor ice rink for the festive season.",
-    "url": "https://www.leedsinspired.co.uk/events/ice-cube-christmas"
+    "note": "Open daily: 10:30am–7pm Sun–Thu, until 8pm Fri–Sat.",
+    "url": "https://www.yorkshireeveningpost.co.uk/whats-on/leeds-christmas-markets-2026-dates-opening-times-vendors-city-square-9322840"
    }
   ],
-  "tip": "Thursday is the clear, frosty day (about 6°C, little chance of rain), good for the Stourton wreath session. Saturday is mild-ish and mostly dry: Temple Newsam's tree trail by day, then the band at Wakefield Cathedral at 7pm. Sunset is about 3:46pm. Christmas bin days change from 20 Dec; check leeds.gov.uk/xmasbins."
+  "tip": "Thursday is dry and cold (about 6°C, only a 4% chance of rain), so it's the best day for the wreath session or a walk. Saturday is milder (about 9°C) with a small chance of drizzle. Try the Christmas market in the morning, then the band at Wakefield at 7pm, or the Temple Newsam light trail after dark. Sunset is about 3:46pm."
  },
  "review": {
   "week": "23–29 November",
@@ -229,6 +229,6 @@
   ]
  },
  "trends": {
-  "note": "Power and control over AI dominate: chip export rules, Big Tech office-app rivalry and a suspected AI-assisted cyber attack on the DWP, alongside the looming January energy rise."
+  "note": "Tributes to Warren Buffett lead the news, while AI's reach (wearables, schools, encryption) and the cost of living (a possible December rate rise, January's energy jump) set the week's tone."
  }
 }
