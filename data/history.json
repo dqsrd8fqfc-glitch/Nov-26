@@ -10,7 +10,8 @@
   "Social proof: why 'bestseller' and star ratings work",
   "AI marking AI: why 'LLM judges' can be fooled by style",
   "Why Replay and Wrapped are marketing: shareable data",
-  "Compounding: why time and low fees matter most"
+  "Compounding: why time and low fees matter most",
+  "Ransomware: why the UK wants to stop victims paying"
  ],
  "terms": [
   "Cascading failure",
@@ -23,7 +24,8 @@
   "Loss leader",
   "Fixed tariff",
   "Export controls",
-  "Forward guidance"
+  "Forward guidance",
+  "Rocket and feather pricing"
  ],
  "m365": [
   "Keep important files on your device with OneDrive",
@@ -36,6 +38,7 @@
   "Add the Authenticator app or a passkey before SMS codes stop",
   "Check Microsoft 365 service status when things stop working",
   "Schedule your Christmas out-of-office in Outlook",
-  "Auto-save email attachments to OneDrive with Power Automate"
+  "Auto-save email attachments to OneDrive with Power Automate",
+  "Share a OneDrive file with a link that expires"
  ]
 }

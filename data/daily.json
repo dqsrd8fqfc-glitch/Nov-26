@@ -1,96 +1,99 @@
 {
- "date": "2026-12-02",
- "generated": "2026-12-02T06:06:43Z",
+ "date": "2026-12-03",
+ "generated": "2026-12-03T06:17:42Z",
  "today3": [
   {
-   "title": "Keep today indoors, plan Thursday and Saturday out",
-   "why": "Rain is near-certain today (mild, up to 14°C). Thursday turns dry and cold (about 6°C), good for the Stourton wreath-making session. On Saturday, Leeds United host Ipswich at 3pm, and Rothwell Temperance Band play Wakefield Cathedral at 7pm.",
+   "title": "Check fuel prices before you fill up",
+   "why": "Petrol fell a record 16.2p a litre in November to about 155.7p (RAC). The RAC expects it to drop below 150p within about a week, but only if retailers pass the savings on, so compare a few local forecourts.",
+   "agent": "money"
+  },
+  {
+   "title": "Book a Saturday treat: Middleton Railway Santa Specials",
+   "why": "Trains start Sat 5 Dec and booking is strongly advised. Saturday is mild (about 10°C) with only a small chance of drizzle. Beeston Hill Christmas Market (12–4pm) is nearby.",
    "agent": "weather"
   },
   {
-   "title": "Check what your pension or ISA charges",
-   "why": "Warren Buffett, who died yesterday aged 96, long argued that most people do best in a low-cost index fund. Fees compound just like returns, so today's lesson shows why a 1% charge matters.",
-   "agent": "lesson"
-  },
-  {
-   "title": "Auto-save email attachments to OneDrive",
-   "why": "A ready-made Power Automate template files attachments from chosen senders, such as invoices or statements, so you stop saving them by hand.",
+   "title": "Set an expiry date on files you share",
+   "why": "With ransomware and data theft in today's news, a OneDrive link that stops working on a set date is a quick security win. Today's M365 tip shows how.",
    "agent": "m365"
   }
  ],
  "lesson": {
-  "topic": "Personal finance",
-  "title": "Compounding: why time and low fees matter most",
+  "topic": "Tech",
+  "title": "Ransomware: why the UK wants to stop victims paying",
   "body": [
-   "Compounding means your returns start earning returns of their own. Put in £100 a month for 30 years and you pay in £36,000. At a steady 5% a year after fees, that grows to roughly £83,000. More than half the final pot is growth, and most of that growth comes in the later years.",
-   "Fees compound too, but against you. Take the same plan with a 1% yearly charge, so 4% instead of 5%. The pot ends at about £69,000. A fee that sounds tiny takes about £14,000.",
-   "This was a big part of Warren Buffett's message to ordinary savers: start early, keep costs low and don't keep trading. Real returns go up and down from year to year. The figures here are illustrations, not forecasts."
+   "Ransomware is malware that locks or steals an organisation's data, followed by a demand for payment to unlock it or to keep it from being leaked. Some attacks now skip the encryption and simply steal data, then threaten to publish it.",
+   "Today the government said hospitals, schools, councils, power stations, train companies and other critical services will be banned from paying ransoms. Private firms won't be banned, but will be expected to report attacks to the government. The idea is simple: if the biggest targets can't pay, attacking them becomes less profitable.",
+   "Critics doubt it will stop attacks, because criminals pick targets by weak security rather than by sector. The government puts the cost of cyber attacks at almost £15bn a year."
   ],
-  "takeaway": "Two things you control are how long you stay invested and what you pay in fees. Check the charges on your pension and any ISA. The provider has to show them.",
+  "takeaway": "The best protection is the same for everyone: keep devices updated, use multi-factor sign-in and keep offline or versioned backups, so you never need to pay to get your files back.",
   "link": {
-   "title": "Warren Buffett dies at 96 (Fortune)",
-   "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/"
+   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms (BBC)",
+   "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss"
   }
  },
  "m365": {
-  "title": "Auto-save email attachments to OneDrive with Power Automate",
-  "what": "Use a ready-made Power Automate template to save attachments from incoming Outlook emails into a OneDrive folder. Set it to watch one sender only, such as your payroll or a supplier, so it doesn't save every logo and signature image.",
+  "title": "Share a OneDrive file with a link that expires",
+  "what": "Instead of sending a link that works forever, give it an end date (and optionally a password). It suits documents you only need to share for a week or two.",
   "try": [
-   "Go to make.powerautomate.com and sign in with your work account. Choose Templates and search for 'Save Office 365 email attachments to OneDrive for Business'.",
-   "Select the template, check that the Office 365 Outlook and OneDrive for Business connections show green ticks, then select Continue.",
-   "In the 'When a new email arrives (V3)' trigger, open Show all and make sure 'Only with Attachments' and 'Include Attachments' are both set to Yes. Put a sender's address in 'From' to limit it.",
-   "In the 'Create file' step, choose the OneDrive folder to save into, for example /Invoices. Then Save the flow.",
-   "Send yourself a test email with an attachment from that address, then check the flow's Run history and the folder."
+   "In OneDrive or SharePoint, select the file and choose Share.",
+   "Create an additional link rather than using the main link: expiry dates and passwords only apply to these extra links, which appear under Other links.",
+   "On the new link, choose Set expiration date and pick a date. Add Set password if you want, then send the password separately.",
+   "Copy the link and send it. To end access early, open Manage access, find the link under Other links, select X and confirm Remove link.",
+   "If an option is missing, your organisation's admin may have turned it off."
   ],
-  "link": null
+  "link": {
+   "title": "Share files and folders in Microsoft OneDrive (Microsoft Support)",
+   "url": "https://support.microsoft.com/en-us/office/share-files-and-folders-in-microsoft-onedrive-9fcc2f7d-de0c-4cec-93b0-a82024800c07"
+  }
  },
  "ai": {
-  "summary": "AI is arriving on more devices, while how it's trained, and where it's used, is drawing more scrutiny.",
+  "summary": "Voice AI took a big step: Google's Gemini 4 Live answers in under half a second. OpenAI keeps widening its always-on 'Dots' agents, and Microsoft's boss warned about AI-powered cyber attacks.",
   "items": [
    {
-    "title": "Claude arrives on Apple Watch",
-    "why": "Anthropic has released its first Claude app for the watch, with voice interaction. It's another sign that assistants are moving from chat windows to wearables.",
-    "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
+    "title": "Google launches Gemini 4 Live and Live Translate",
+    "why": "Replies start in about 0.39s (over 3x faster than before), there are new UK accents, and live translation covers 70+ languages. It's rolling out in the Gemini app, Translate and Meet now.",
+    "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
    },
    {
-    "title": "Google lets you opt out of AI training and keep your history",
-    "why": "You'll be able to stop your activity being used to train AI without losing your Search history. Worth checking your Google account settings.",
-    "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    "title": "OpenAI testing 'Dots' agents on ChatGPT Plus",
+    "why": "Dots are agents that keep working in the background with their own browser. They launched for Pro and Business users, and OpenAI is now testing them on the $20 Plus tier.",
+    "url": "https://engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier"
    },
    {
-    "title": "US parents sue Google over Gemini in schools",
-    "why": "The lawsuit aims to remove Gemini from classrooms. It's an early test of how far AI tools can go with children's accounts.",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVpUcGczaEFsb08tbGtyVFhSTFJTekhQam5RZ0lHWkl0T2l5V0pSNDdpcjNoVWRiY3B2NHEzTXhKeUplbVF2amVtZjBlWVNBQjBKcFNuN1A3ZXBxbE1DVjc0NHpVMmIzaDhjbTdWVF9tNDBjcG1lVDJWZmc3XzJxc0dOOA?oc=5"
+    "title": "Microsoft boss sets out the damage AI-powered cyber attacks cause",
+    "why": "AI is making attacks faster and cheaper, which is the backdrop to the UK's ransomware crackdown announced today.",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWZLTTJrNzVuVE5aS1ZfekJuMEVBV1V5RkcwSDlUZ2p3WDN5MDFVeHhwXzQ0N240Z2ZQWVVwd2lhU0RZWmlKZ3VIMlh3ZTRxX3Y4MVFBSGNRWGVjbmhLaWFtOVFRTmotamppeExnMUlubWFSV1ZLa3pmRVdoZ3Ewa2lSTWItSU1pdDhQMHJzZmtjZEptSDFuQnQtVFFRQQ?oc=5"
    },
    {
-    "title": "Anthropic flags theoretical weaknesses in encryption",
-    "why": "UK regulators are separately urging banks to prepare for AI-driven cryptography risks. Expect more talk of 'post-quantum' and stronger encryption upgrades.",
-    "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+    "title": "FileMaker Pro adds building apps with AI coding agents",
+    "why": "It's another sign of 'agentic' coding spreading into low-code business tools.",
+    "url": "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/"
    }
   ]
  },
  "explainer": {
-  "story": "Warren Buffett dies aged 96",
-  "url": "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/",
+  "story": "Petrol prices fall 16p in November, the biggest monthly drop on record",
+  "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
   "bullets": [
-   "Berkshire Hathaway announced that Buffett died peacefully on Tuesday 1 December, aged 96. He retired as chairman in September. His son Howard now chairs the board, and Greg Abel is chief executive.",
-   "Through Berkshire, he built a group of more than 60 companies, including Geico, Dairy Queen and Duracell. He was also a long-time major Apple shareholder.",
-   "He pledged to give away 99% of his wealth. Most of his fortune, around $160bn, is going to a new charitable trust overseen by his three children, not the Gates Foundation."
+   "RAC figures show petrol fell 16.2p a litre in November, from 171.89p to 155.69p. That beats the previous record fall of 12.89p in August 2022. Diesel fell 10p to 188.6p.",
+   "The cause is cheaper oil. Prices fell below $100 a barrel on 4 November as US–Iran tensions eased, and markets now expect more supply next year.",
+   "Filling a 55-litre family car with petrol now costs about £85.63, around £8.91 less than a month ago. The RAC expects petrol below 150p soon, if retailers pass the cuts on."
   ],
-  "why": "Berkshire is one of the world's largest companies and appears in many pension and index funds. His plain advice on long-term, low-cost investing shaped how millions of people save."
+  "why": "Fuel feeds into inflation and household budgets. With the energy cap rising 26% in January, cheaper fuel offsets some of the squeeze, and it may ease pressure on the Bank of England's 17 December decision."
  },
  "term": {
-  "term": "Forward guidance",
-  "meaning": "What a central bank says about where interest rates are likely to go. It moves markets and mortgage pricing before any decision is actually made.",
-  "example": "When Bank of England deputy governor Sarah Breeden said another rate rise was 'in play' but 'not a done deal', markets kept pricing a high chance of a rise on 17 December."
+  "term": "Rocket and feather pricing",
+  "meaning": "When retail prices rise quickly (like a rocket) after costs go up, but fall slowly (like a feather) when costs come down. The RAC often uses it about fuel prices.",
+  "example": "Oil has dropped below $100, but the RAC says further pump price cuts depend on retailers passing on savings. Drivers worry about rocket and feather pricing."
  },
  "money": {
-  "summary": "Bank Rate is 4% and CPI inflation 3.6%. The energy cap of £1,723 a year rises 26% to £2,166 on 1 January. BoE officials say a December rate rise is possible but not certain. Next dates: CPI on Wed 16 Dec, rate decision on Thu 17 Dec.",
+  "summary": "Bank Rate is 4% and CPI inflation 3.6%. The energy cap rises 26% from £1,723 to £2,166 a year on 1 January, with £100 towards bills for about 20 million households. Petrol fell a record 16p in November. Next dates: CPI on Wed 16 Dec, rate decision on Thu 17 Dec.",
   "figures": [
    {
     "label": "Bank Rate",
     "value": "4.00%",
-    "asOf": "Raised from 3.75% on 5 Nov 2026",
+    "asOf": "Set 5 Nov 2026",
     "source": "Bank of England",
     "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/November-2026"
    },
@@ -98,50 +101,56 @@
     "label": "CPI inflation",
     "value": "3.6%",
     "asOf": "Year to October 2026 (published 18 Nov)",
-    "source": "Moneyfacts (ONS data)",
-    "url": "https://moneyfactscompare.co.uk/news/money/uk-inflation-october-2026/"
+    "source": "ONS",
+    "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026"
    },
    {
     "label": "Energy price cap now",
     "value": "£1,723 / yr",
-    "asOf": "Typical household, Direct Debit, 1 Oct–31 Dec 2026",
-    "source": "Uswitch",
-    "url": "https://www.uswitch.com/gas-electricity/news/energy-price-cap-increase-by-twenty-six-percent/"
+    "asOf": "Typical household, Direct Debit, to 31 Dec 2026",
+    "source": "Ofgem",
+    "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"
    },
    {
     "label": "Energy price cap from 1 Jan",
     "value": "£2,166 / yr (+26%)",
-    "asOf": "Typical household, Jan–Mar 2027 (announced 25 Nov)",
-    "source": "Uswitch",
-    "url": "https://www.uswitch.com/gas-electricity/news/energy-price-cap-increase-by-twenty-six-percent/"
+    "asOf": "Typical household, 1 Jan–31 Mar 2027",
+    "source": "Ofgem",
+    "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"
+   },
+   {
+    "label": "Average petrol price",
+    "value": "155.69p / litre",
+    "asOf": "End of November 2026 (down 16.2p)",
+    "source": "RAC via The Independent",
+    "url": "https://www.aol.co.uk/articles/petrol-prices-fall-record-amount-000122000.html"
    },
    {
     "label": "Next CPI release",
     "value": "Wed 16 Dec",
     "asOf": "November 2026 figures",
     "source": "ONS",
-    "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukoctober2026"
+    "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026"
    },
    {
     "label": "Next rate decision",
     "value": "Thu 17 Dec",
-    "asOf": "Bank of England MPC",
-    "source": "Bank of England",
-    "url": "https://www.bankofengland.co.uk/monetary-policy/upcoming-mpc-dates?ref=latamalpha.com"
-   },
-   {
-    "label": "Next cap announcement",
-    "value": "By 23 Feb 2027",
-    "asOf": "For April–June 2027",
-    "source": "Uswitch",
-    "url": "https://www.uswitch.com/gas-electricity/news/energy-price-cap-january-2027-latest-predictions-and-news/"
+    "asOf": "Bank of England MPC, 12 noon",
+    "source": "Forex Fundamentals calendar",
+    "url": "https://forexfundamentals.com/economic-calendar/boe/2026-12-17"
    }
   ],
-  "tip": "Tracker and variable mortgages usually follow Bank Rate soon after a change, so check your mortgage type before 17 December. Fixed-rate deals don't change until the fix ends, but new fixed deals are already priced on what markets expect."
+  "tip": "Pump prices can differ by several pence a litre between nearby stations, and falls reach forecourts at different speeds. Comparing before you fill up is the quickest way to get the benefit of November's drop."
  },
  "releases": {
-  "summary": "Nothing new to install. Apple's developer feed shows no new public iOS update this week, and there's no new iPhone Duo software. iOS 27.3 beta 3 (30 Nov) is for developers only. Claude for Apple Watch is a new App Store app, not a system update.",
+  "summary": "Nothing to install on iPhone today. There's no new public iOS or iPhone Duo update. iOS 27.3 beta 3 (30 Nov) is for developers only. Apple released HomeView Software 27.2.2 on 2 Dec, so install it if your device prompts you. Separately, reports say iPhone Duo repairs are slowed by display shortages.",
   "items": [
+   {
+    "name": "HomeView Software",
+    "version": "27.2.2 (24V560)",
+    "note": "Released 2 Dec per Apple's developer feed. Installs on the HomeView device itself.",
+    "url": "https://developer.apple.com/news/releases/release-20261202a/"
+   },
    {
     "name": "iOS 27.3 beta 3",
     "version": "24C5058a",
@@ -149,56 +158,43 @@
     "url": "https://developer.apple.com/news/releases/release-20261130f/"
    },
    {
-    "name": "watchOS 27.3 beta 3",
-    "version": "24S5304a",
-    "note": "Developer beta only (30 Nov).",
-    "url": "https://developer.apple.com/news/releases/release-20261130a/"
-   },
-   {
-    "name": "Claude for Apple Watch",
-    "version": "App",
-    "note": "Optional download from the App Store, with voice interaction.",
-    "url": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/"
+    "name": "iPhone Duo repairs",
+    "version": "n/a",
+    "note": "Not a software update. Reports say parts shortages, including displays, are slowing repairs.",
+    "url": "https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/"
    }
   ]
  },
  "local": {
-  "summary": "Wreath making in Stourton on Thursday. The Rothwell Temperance Band concert is on Friday (sold out). On Saturday, Leeds United play at home at 3pm and the band plays Wakefield Cathedral at 7pm.",
+  "summary": "There's wreath making in Stourton today. On Saturday the Middleton Railway Santa Specials start, Beeston Hill holds its Christmas market and Leeds United are at home. The city centre market and Temple Newsam light trail run all month.",
   "events": [
    {
     "title": "Christmas wreath making",
-    "when": "Thu 3 Dec",
+    "when": "Today (Thu 3 Dec)",
     "where": "Skelton Grange Environment Centre, Stourton",
     "note": "10am–12:30pm or 1:15–3:15pm, £25 including materials.",
     "url": "https://southleedslife.com/whats-on-roundup-28-november-4-december-2026/"
    },
    {
-    "title": "Rothwell Temperance Band Christmas Concert",
-    "when": "Fri 4 Dec 7:30pm",
-    "where": "Blackburn Hall, Rothwell",
-    "note": "Sold out. The free Rothwell Carol Service is on Sun 20 Dec at Holy Trinity Church.",
-    "url": "https://rtb.org.uk/events"
+    "title": "Middleton Railway Santa Specials",
+    "when": "From Sat 5 Dec",
+    "where": "Middleton Railway, Hunslet",
+    "note": "Weekends until 20 Dec, plus 23 and 24 Dec. Departures 9:45am–3:30pm. Book ahead, as trains have sold out before.",
+    "url": "https://southleedslife.com/all-aboard-the-santa-specials-at-middleton-railway-3/"
+   },
+   {
+    "title": "Beeston Hill Christmas Market",
+    "when": "Sat 5 Dec 12–4pm",
+    "where": "Beeston Hill United Free Church, Malvern Road",
+    "note": "Community Christmas market.",
+    "url": "https://southleedslife.com/beeston-hill-christmas-market-returns-on-saturday/"
    },
    {
     "title": "Leeds United v Ipswich Town",
-    "when": "Sat 5 Dec 3pm",
+    "when": "Sat 5 Dec",
     "where": "Elland Road",
-    "note": "Premier League home game. Expect busier roads and buses around Beeston and the M621.",
-    "url": "https://www.leedsunited.com/en/matches/mens/fixtures/premier-league"
-   },
-   {
-    "title": "Rothwell Temperance Band at Wakefield Cathedral",
-    "when": "Sat 5 Dec 7pm",
-    "where": "Wakefield Cathedral",
-    "note": "Tickets still on sale.",
-    "url": "https://rtb.org.uk/events"
-   },
-   {
-    "title": "Northern Lights: The Lost Light of Christmas",
-    "when": "Until 31 Dec",
-    "where": "Temple Newsam",
-    "note": "After-dark festive light trail. Book a timeslot online.",
-    "url": "https://www.yorkshireeveningpost.co.uk/whats-on/northern-lights-leeds-temple-newsam-lost-light-of-christmas-2026-9300910"
+    "note": "Premier League home game. Check the kick-off time and expect busier roads around Beeston and the M621.",
+    "url": "https://www.thescore.com/epl/event/98398"
    },
    {
     "title": "Leeds Christmas Market",
@@ -206,9 +202,16 @@
     "where": "City Square, Leeds",
     "note": "Open daily: 10:30am–7pm Sun–Thu, until 8pm Fri–Sat.",
     "url": "https://www.yorkshireeveningpost.co.uk/whats-on/leeds-christmas-markets-2026-dates-opening-times-vendors-city-square-9322840"
+   },
+   {
+    "title": "Northern Lights at Temple Newsam",
+    "when": "Until 31 Dec",
+    "where": "Temple Newsam",
+    "note": "After-dark festive light trail. Adult tickets from £13.50, book a timeslot.",
+    "url": "https://leedsliving.co.uk/?p=65758"
    }
   ],
-  "tip": "Thursday is dry and cold (about 6°C, only a 4% chance of rain), so it's the best day for the wreath session or a walk. Saturday is milder (about 9°C) with a small chance of drizzle. Try the Christmas market in the morning, then the band at Wakefield at 7pm, or the Temple Newsam light trail after dark. Sunset is about 3:46pm."
+  "tip": "Today is dry and cold (about 6°C, 1% chance of rain), which suits the wreath session or a walk. Saturday is the mildest day (about 10°C, a 33% chance of drizzle). Try a morning Santa Special or the Beeston market, then the Temple Newsam lights after the 3:46pm sunset."
  },
  "review": {
   "week": "23–29 November",
@@ -229,6 +232,6 @@
   ]
  },
  "trends": {
-  "note": "Tributes to Warren Buffett lead the news, while AI's reach (wearables, schools, encryption) and the cost of living (a possible December rate rise, January's energy jump) set the week's tone."
+  "note": "Cyber security is this week's strongest theme: the DWP outage, Microsoft's warning on AI-powered attacks and today's UK ban on public bodies paying ransoms."
  }
 }
