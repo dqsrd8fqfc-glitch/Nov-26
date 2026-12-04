@@ -1,99 +1,100 @@
 {
- "date": "2026-12-03",
- "generated": "2026-12-03T06:17:42Z",
+ "date": "2026-12-04",
+ "generated": "2026-12-04T06:21:38Z",
  "today3": [
   {
-   "title": "Check fuel prices before you fill up",
-   "why": "Petrol fell a record 16.2p a litre in November to about 155.7p (RAC). The RAC expects it to drop below 150p within about a week, but only if retailers pass the savings on, so compare a few local forecourts.",
-   "agent": "money"
-  },
-  {
-   "title": "Book a Saturday treat: Middleton Railway Santa Specials",
-   "why": "Trains start Sat 5 Dec and booking is strongly advised. Saturday is mild (about 10°C) with only a small chance of drizzle. Beeston Hill Christmas Market (12–4pm) is nearby.",
+   "title": "Plan the weekend around the roads",
+   "why": "Leeds United host Ipswich at 3pm on Saturday, and the Santa Dash shuts city-centre roads and car parks from 8:30am to about 10:45am on Sunday. Saturday is the mildest day (about 10°C).",
    "agent": "weather"
   },
   {
-   "title": "Set an expiry date on files you share",
-   "why": "With ransomware and data theft in today's news, a OneDrive link that stops working on a set date is a quick security win. Today's M365 tip shows how.",
+   "title": "Read up on the encryption warning behind bitcoin's fall",
+   "why": "Bitcoin hit a two-year low after US agencies and big tech firms said AI findings affect some of today's encryption. Officials say there's no immediate, widespread threat, but keeping devices and apps updated matters.",
+   "agent": "explainer"
+  },
+  {
+   "title": "Clear newsletter clutter with Sweep",
+   "why": "Post-Black Friday inboxes are full of offers. Sweep in new Outlook moves or deletes everything from one sender in a few clicks.",
    "agent": "m365"
   }
  ],
  "lesson": {
-  "topic": "Tech",
-  "title": "Ransomware: why the UK wants to stop victims paying",
+  "topic": "Microsoft 365 / Power Automate",
+  "title": "Conditions: how a Power Automate flow makes yes/no decisions",
   "body": [
-   "Ransomware is malware that locks or steals an organisation's data, followed by a demand for payment to unlock it or to keep it from being leaked. Some attacks now skip the encryption and simply steal data, then threaten to publish it.",
-   "Today the government said hospitals, schools, councils, power stations, train companies and other critical services will be banned from paying ransoms. Private firms won't be banned, but will be expected to report attacks to the government. The idea is simple: if the biggest targets can't pay, attacking them becomes less profitable.",
-   "Critics doubt it will stop attacks, because criminals pick targets by weak security rather than by sector. The government puts the cost of cyber attacks at almost £15bn a year."
+   "Most useful flows need to make a choice. Send the alert only if the invoice is over £500, or only if an email comes from a particular person. In Power Automate this is the Condition action.",
+   "A Condition has three parts: a value on the left (usually dynamic content from an earlier step, like the email subject or an amount), an operator in the middle (such as 'is equal to', 'contains' or 'is greater than or equal to') and a value on the right that you type in.",
+   "The flow then splits into two branches. Actions under 'If yes' run when the test is true. Actions under 'If no' run when it is false, and you can leave that branch empty. You can add extra rows to test several things at once.",
+   "Start simple: one test, one action in each branch. Run it with test data and check the run history to see which branch it took before you add more logic."
   ],
-  "takeaway": "The best protection is the same for everyone: keep devices updated, use multi-factor sign-in and keep offline or versioned backups, so you never need to pay to get your files back.",
+  "takeaway": "A Condition is an 'if this, then that, otherwise this' fork. Left value, operator, right value, then Yes and No branches.",
   "link": {
-   "title": "Hospitals, schools and power plants to be banned from paying hacker ransoms (BBC)",
-   "url": "https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss"
+   "title": "Add a condition to a cloud flow (Microsoft Learn)",
+   "url": "https://learn.microsoft.com/en-us/power-automate/add-condition"
   }
  },
  "m365": {
-  "title": "Share a OneDrive file with a link that expires",
-  "what": "Instead of sending a link that works forever, give it an end date (and optionally a password). It suits documents you only need to share for a week or two.",
+  "title": "Clear a sender's emails in one go with Sweep",
+  "what": "Sweep in new Outlook moves or deletes all the messages from one sender, and can keep doing it for future mail. It's handy for the flood of shop newsletters after Black Friday. It works with Microsoft 365 and Outlook.com accounts. It isn't in classic Outlook.",
   "try": [
-   "In OneDrive or SharePoint, select the file and choose Share.",
-   "Create an additional link rather than using the main link: expiry dates and passwords only apply to these extra links, which appear under Other links.",
-   "On the new link, choose Set expiration date and pick a date. Add Set password if you want, then send the password separately.",
-   "Copy the link and send it. To end access early, open Manage access, find the link under Other links, select X and confirm Remove link.",
-   "If an option is missing, your organisation's admin may have turned it off."
+   "In new Outlook, select an email from the sender you want to tidy up.",
+   "On the Home tab, select Sweep. It isn't available in Junk Email, Drafts, Sent Items or Deleted Items.",
+   "Choose what to do with that sender's messages, for example move them all or only keep the latest, and pick a destination folder such as Archive or Deleted Items.",
+   "Select OK. Sweep rules run once a day, so ongoing tidying won't be instant.",
+   "To undo it later, check your rules in Settings and remove the Sweep rule."
   ],
   "link": {
-   "title": "Share files and folders in Microsoft OneDrive (Microsoft Support)",
-   "url": "https://support.microsoft.com/en-us/office/share-files-and-folders-in-microsoft-onedrive-9fcc2f7d-de0c-4cec-93b0-a82024800c07"
+   "title": "Organise your inbox with Sweep (Microsoft Support)",
+   "url": "https://support.microsoft.com/en-gb/office/organize-your-inbox-with-sweep-73e36fba-6918-41e8-a0c6-e5700219e918"
   }
  },
  "ai": {
-  "summary": "Voice AI took a big step: Google's Gemini 4 Live answers in under half a second. OpenAI keeps widening its always-on 'Dots' agents, and Microsoft's boss warned about AI-powered cyber attacks.",
+  "summary": "AI's impact on security is the big story: a US warning that AI findings affect some encryption hit crypto prices. Elsewhere, AI tools are moving into email, calendars and games, with mixed results for shopping agents.",
   "items": [
    {
-    "title": "Google launches Gemini 4 Live and Live Translate",
-    "why": "Replies start in about 0.39s (over 3x faster than before), there are new UK accents, and live translation covers 70+ languages. It's rolling out in the Gemini app, Translate and Meet now.",
-    "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+    "title": "Anthropic, OpenAI and others push for urgent encryption upgrade",
+    "why": "US agencies and eight tech firms urge a faster move to post-quantum encryption standards. This will shape security updates to devices and services over the coming years.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
    },
    {
-    "title": "OpenAI testing 'Dots' agents on ChatGPT Plus",
-    "why": "Dots are agents that keep working in the background with their own browser. They launched for Pro and Business users, and OpenAI is now testing them on the $20 Plus tier.",
-    "url": "https://engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier"
+    "title": "LM Studio adds Gmail, Google Calendar and Drive to its agentic AI app",
+    "why": "Local AI apps are starting to act on your own email and files. That's useful, but it's worth checking what access you grant.",
+    "url": "https://9to5mac.com/2026/12/03/lm-studio-brings-gmail-google-calendar-and-drive-integration-to-its-agentic-ai-app/"
    },
    {
-    "title": "Microsoft boss sets out the damage AI-powered cyber attacks cause",
-    "why": "AI is making attacks faster and cheaper, which is the backdrop to the UK's ransomware crackdown announced today.",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLWZLTTJrNzVuVE5aS1ZfekJuMEVBV1V5RkcwSDlUZ2p3WDN5MDFVeHhwXzQ0N240Z2ZQWVVwd2lhU0RZWmlKZ3VIMlh3ZTRxX3Y4MVFBSGNRWGVjbmhLaWFtOVFRTmotamppeExnMUlubWFSV1ZLa3pmRVdoZ3Ewa2lSTWItSU1pdDhQMHJzZmtjZEptSDFuQnQtVFFRQQ?oc=5"
+    "title": "Google launches an AI game-making experiment for 'co-creation'",
+    "why": "It's another Google Labs test of AI as a creative partner rather than a chatbot.",
+    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
    },
    {
-    "title": "FileMaker Pro adds building apps with AI coding agents",
-    "why": "It's another sign of 'agentic' coding spreading into low-code business tools.",
-    "url": "https://9to5mac.com/2026/12/02/you-can-now-build-apps-with-ai-coding-agents-in-filemaker-pro/"
+    "title": "An AI shopping agent's Black Friday test fell short",
+    "why": "It's a useful reality check. Agents that buy things for you still need close supervision.",
+    "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
    }
   ]
  },
  "explainer": {
-  "story": "Petrol prices fall 16p in November, the biggest monthly drop on record",
-  "url": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+  "story": "Bitcoin falls to a two-year low after an AI encryption warning",
+  "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
   "bullets": [
-   "RAC figures show petrol fell 16.2p a litre in November, from 171.89p to 155.69p. That beats the previous record fall of 12.89p in August 2022. Diesel fell 10p to 188.6p.",
-   "The cause is cheaper oil. Prices fell below $100 a barrel on 4 November as US–Iran tensions eased, and markets now expect more supply next year.",
-   "Filling a 55-litre family car with petrol now costs about £85.63, around £8.91 less than a month ago. The RAC expects petrol below 150p soon, if retailers pass the cuts on."
+   "On Wednesday the NSA said AI companies had reported findings affecting the security of some cryptography in use today. It urged a faster move to post-quantum standards. Firms including Anthropic, Apple, Google, Microsoft and OpenAI backed the call.",
+   "The agencies said this is not an 'immediate and widespread threat', and no actual break has been disclosed. Bitcoin and Ethereum use elliptic-curve signatures, which is why crypto reacted.",
+   "Bitcoin fell about 12% in 24 hours to roughly $51,600, its lowest in over two years. More than $1bn of leveraged bets were liquidated. Bets on a US rate rise and a weak November also played a part."
   ],
-  "why": "Fuel feeds into inflation and household budgets. With the energy cap rising 26% in January, cheaper fuel offsets some of the squeeze, and it may ease pressure on the Bank of England's 17 December decision."
+  "why": "Encryption protects banking, logins and messaging. Expect a wave of security upgrades from big providers. For most people, the practical step is to keep phones, browsers and apps updated."
  },
  "term": {
-  "term": "Rocket and feather pricing",
-  "meaning": "When retail prices rise quickly (like a rocket) after costs go up, but fall slowly (like a feather) when costs come down. The RAC often uses it about fuel prices.",
-  "example": "Oil has dropped below $100, but the RAC says further pump price cuts depend on retailers passing on savings. Drivers worry about rocket and feather pricing."
+  "term": "Post-quantum cryptography",
+  "meaning": "Encryption designed to stay secure even against future quantum computers and new mathematical attacks. It replaces older methods such as RSA and elliptic-curve cryptography. NIST has published standards for it.",
+  "example": "This week the NSA told organisations to accelerate their move to post-quantum cryptography, and bitcoin fell on fears about its older elliptic-curve signatures."
  },
  "money": {
-  "summary": "Bank Rate is 4% and CPI inflation 3.6%. The energy cap rises 26% from £1,723 to £2,166 a year on 1 January, with £100 towards bills for about 20 million households. Petrol fell a record 16p in November. Next dates: CPI on Wed 16 Dec, rate decision on Thu 17 Dec.",
+  "summary": "Bank Rate is 4% and CPI inflation 3.6%. The energy price cap rises 26%, from £1,723 to £2,166 a year, on 1 January. About 20 million households will get £100 towards bills. Next dates: CPI on Wed 16 Dec, rate decision on Thu 17 Dec.",
   "figures": [
    {
     "label": "Bank Rate",
     "value": "4.00%",
-    "asOf": "Set 5 Nov 2026",
+    "asOf": "Raised 0.25pt in November 2026 (8–1 vote)",
     "source": "Bank of England",
     "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/November-2026"
    },
@@ -119,82 +120,82 @@
     "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"
    },
    {
-    "label": "Average petrol price",
-    "value": "155.69p / litre",
-    "asOf": "End of November 2026 (down 16.2p)",
-    "source": "RAC via The Independent",
-    "url": "https://www.aol.co.uk/articles/petrol-prices-fall-record-amount-000122000.html"
-   },
-   {
     "label": "Next CPI release",
     "value": "Wed 16 Dec",
-    "asOf": "November 2026 figures",
+    "asOf": "ONS release calendar, 7am",
     "source": "ONS",
-    "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026"
+    "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukoctober2026"
    },
    {
     "label": "Next rate decision",
     "value": "Thu 17 Dec",
     "asOf": "Bank of England MPC, 12 noon",
-    "source": "Forex Fundamentals calendar",
-    "url": "https://forexfundamentals.com/economic-calendar/boe/2026-12-17"
+    "source": "Finance Calendar",
+    "url": "https://www.financecalendar.com/?p=1232"
    }
   ],
-  "tip": "Pump prices can differ by several pence a litre between nearby stations, and falls reach forecourts at different speeds. Comparing before you fill up is the quickest way to get the benefit of November's drop."
+  "tip": "The price cap limits unit rates and standing charges, not your total bill. Taking a meter reading on 31 December and submitting it means December's energy is billed at the lower rate. A photo with the date showing is a handy record."
  },
  "releases": {
-  "summary": "Nothing to install on iPhone today. There's no new public iOS or iPhone Duo update. iOS 27.3 beta 3 (30 Nov) is for developers only. Apple released HomeView Software 27.2.2 on 2 Dec, so install it if your device prompts you. Separately, reports say iPhone Duo repairs are slowed by display shortages.",
+  "summary": "Nothing to install on iPhone today. Apple's developer feed shows no new public iOS or iPhone Duo update since HomeView Software 27.2.2 on 2 Dec. iOS 27.3 beta 3 (30 Nov) is for developers only.",
   "items": [
    {
     "name": "HomeView Software",
     "version": "27.2.2 (24V560)",
-    "note": "Released 2 Dec per Apple's developer feed. Installs on the HomeView device itself.",
+    "note": "Released 2 Dec. Installs on the HomeView device itself, so update if it prompts you.",
     "url": "https://developer.apple.com/news/releases/release-20261202a/"
    },
    {
     "name": "iOS 27.3 beta 3",
     "version": "24C5058a",
-    "note": "Developer beta (30 Nov), with matching iPadOS, macOS and watchOS betas. Not for everyday phones.",
+    "note": "Developer beta (30 Nov), with matching iPadOS, macOS, watchOS, tvOS and visionOS betas. Not for everyday phones.",
     "url": "https://developer.apple.com/news/releases/release-20261130f/"
    },
    {
-    "name": "iPhone Duo repairs",
-    "version": "n/a",
-    "note": "Not a software update. Reports say parts shortages, including displays, are slowing repairs.",
-    "url": "https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/"
+    "name": "iOS 27.2 Photos watermark",
+    "version": "27.2",
+    "note": "9to5Mac explains the invisible watermark feature added to Photos in iOS 27.2, which is already out.",
+    "url": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/"
    }
   ]
  },
  "local": {
-  "summary": "There's wreath making in Stourton today. On Saturday the Middleton Railway Santa Specials start, Beeston Hill holds its Christmas market and Leeds United are at home. The city centre market and Temple Newsam light trail run all month.",
+  "summary": "Rothwell Temperance Band's Christmas concert is tonight. Saturday brings the first Middleton Railway Santa Specials, the Beeston Hill market and Leeds United at home. Sunday's Santa Dash closes city-centre roads in the morning.",
   "events": [
    {
-    "title": "Christmas wreath making",
-    "when": "Today (Thu 3 Dec)",
-    "where": "Skelton Grange Environment Centre, Stourton",
-    "note": "10am–12:30pm or 1:15–3:15pm, £25 including materials.",
-    "url": "https://southleedslife.com/whats-on-roundup-28-november-4-december-2026/"
+    "title": "Rothwell Temperance Band Christmas Concert",
+    "when": "Tonight 7:30pm",
+    "where": "Blackburn Hall, Rothwell",
+    "note": "Sold out. The band also plays Wakefield Cathedral on Sat 5 Dec at 7pm, with tickets available, and the free Rothwell Carol Service on Sun 20 Dec.",
+    "url": "https://rtb.org.uk/events"
    },
    {
     "title": "Middleton Railway Santa Specials",
     "when": "From Sat 5 Dec",
     "where": "Middleton Railway, Hunslet",
-    "note": "Weekends until 20 Dec, plus 23 and 24 Dec. Departures 9:45am–3:30pm. Book ahead, as trains have sold out before.",
+    "note": "Weekends to 20 Dec, plus 23–24 Dec, 9:45am–3:30pm. Adults £14.50, children 3–10 £18 with a gift. Book ahead.",
     "url": "https://southleedslife.com/all-aboard-the-santa-specials-at-middleton-railway-3/"
    },
    {
     "title": "Beeston Hill Christmas Market",
     "when": "Sat 5 Dec 12–4pm",
     "where": "Beeston Hill United Free Church, Malvern Road",
-    "note": "Community Christmas market.",
+    "note": "Community Christmas market at a new venue.",
     "url": "https://southleedslife.com/beeston-hill-christmas-market-returns-on-saturday/"
    },
    {
     "title": "Leeds United v Ipswich Town",
-    "when": "Sat 5 Dec",
+    "when": "Sat 5 Dec 3pm",
     "where": "Elland Road",
-    "note": "Premier League home game. Check the kick-off time and expect busier roads around Beeston and the M621.",
-    "url": "https://www.thescore.com/epl/event/98398"
+    "note": "Premier League home game. Expect busier roads around Beeston and the M621.",
+    "url": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/484968"
+   },
+   {
+    "title": "Trinity Leeds Santa Dash",
+    "when": "Sun 6 Dec 9:30am",
+    "where": "Leeds city centre",
+    "note": "5K fun run. Roads close from 8:30am and reopen by about 10:45am. Several car parks close from 9:15am, and Stourton Park & Ride runs from 10am.",
+    "url": "https://news.leeds.gov.uk/news/festive-fundraisers-will-be-all-presents-and-correct-at-trinity-leeds-santa-dash"
    },
    {
     "title": "Leeds Christmas Market",
@@ -202,16 +203,9 @@
     "where": "City Square, Leeds",
     "note": "Open daily: 10:30am–7pm Sun–Thu, until 8pm Fri–Sat.",
     "url": "https://www.yorkshireeveningpost.co.uk/whats-on/leeds-christmas-markets-2026-dates-opening-times-vendors-city-square-9322840"
-   },
-   {
-    "title": "Northern Lights at Temple Newsam",
-    "when": "Until 31 Dec",
-    "where": "Temple Newsam",
-    "note": "After-dark festive light trail. Adult tickets from £13.50, book a timeslot.",
-    "url": "https://leedsliving.co.uk/?p=65758"
    }
   ],
-  "tip": "Today is dry and cold (about 6°C, 1% chance of rain), which suits the wreath session or a walk. Saturday is the mildest day (about 10°C, a 33% chance of drizzle). Try a morning Santa Special or the Beeston market, then the Temple Newsam lights after the 3:46pm sunset."
+  "tip": "Today is foggy at first, with a high of about 9°C. Saturday is the mildest day (about 10°C) but has a 35% chance of drizzle, so a morning Santa Special works well before the 3pm match traffic. Sunday is drier (18% chance of rain). If you're heading into town, go after 10:45am, when the Santa Dash roads reopen."
  },
  "review": {
   "week": "23–29 November",
@@ -232,6 +226,6 @@
   ]
  },
  "trends": {
-  "note": "Cyber security is this week's strongest theme: the DWP outage, Microsoft's warning on AI-powered attacks and today's UK ban on public bodies paying ransoms."
+  "note": "AI's knock-on effects dominated the week: encryption warnings hit crypto, Nvidia's boss was grilled in the US Senate, and AI agents and tools spread into everyday apps."
  }
 }

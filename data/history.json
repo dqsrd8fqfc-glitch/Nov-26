@@ -11,7 +11,8 @@
   "AI marking AI: why 'LLM judges' can be fooled by style",
   "Why Replay and Wrapped are marketing: shareable data",
   "Compounding: why time and low fees matter most",
-  "Ransomware: why the UK wants to stop victims paying"
+  "Ransomware: why the UK wants to stop victims paying",
+  "Conditions: how a Power Automate flow makes yes/no decisions"
  ],
  "terms": [
   "Cascading failure",
@@ -25,7 +26,8 @@
   "Fixed tariff",
   "Export controls",
   "Forward guidance",
-  "Rocket and feather pricing"
+  "Rocket and feather pricing",
+  "Post-quantum cryptography"
  ],
  "m365": [
   "Keep important files on your device with OneDrive",
@@ -39,6 +41,7 @@
   "Check Microsoft 365 service status when things stop working",
   "Schedule your Christmas out-of-office in Outlook",
   "Auto-save email attachments to OneDrive with Power Automate",
-  "Share a OneDrive file with a link that expires"
+  "Share a OneDrive file with a link that expires",
+  "Clear a sender's emails in one go with Sweep"
  ]
 }
