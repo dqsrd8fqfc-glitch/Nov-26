@@ -12,7 +12,8 @@
   "Why Replay and Wrapped are marketing: shareable data",
   "Compounding: why time and low fees matter most",
   "Ransomware: why the UK wants to stop victims paying",
-  "Conditions: how a Power Automate flow makes yes/no decisions"
+  "Conditions: how a Power Automate flow makes yes/no decisions",
+  "Why AI struggles to mark its own homework"
  ],
  "terms": [
   "Cascading failure",
@@ -27,7 +28,8 @@
   "Export controls",
   "Forward guidance",
   "Rocket and feather pricing",
-  "Post-quantum cryptography"
+  "Post-quantum cryptography",
+  "Risk-off"
  ],
  "m365": [
   "Keep important files on your device with OneDrive",
@@ -42,6 +44,7 @@
   "Schedule your Christmas out-of-office in Outlook",
   "Auto-save email attachments to OneDrive with Power Automate",
   "Share a OneDrive file with a link that expires",
-  "Clear a sender's emails in one go with Sweep"
+  "Clear a sender's emails in one go with Sweep",
+  "Find out why a Power Automate flow failed using run history"
  ]
 }

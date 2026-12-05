@@ -1,107 +1,105 @@
 {
- "date": "2026-12-04",
- "generated": "2026-12-04T06:21:38Z",
+ "date": "2026-12-05",
+ "generated": "2026-12-05T06:06:18Z",
  "today3": [
   {
-   "title": "Plan the weekend around the roads",
-   "why": "Leeds United host Ipswich at 3pm on Saturday, and the Santa Dash shuts city-centre roads and car parks from 8:30am to about 10:45am on Sunday. Saturday is the mildest day (about 10°C).",
+   "title": "Update your iPhone if an update is waiting",
+   "why": "WhatsApp is urging iPhone users to update iOS because of ongoing security threats. Go to Settings > General > Software Update.",
+   "agent": "releases"
+  },
+  {
+   "title": "Pick a festive outing this weekend",
+   "why": "Beeston Hill Christmas Market runs 12–4pm today, and Rothwell Temperance Band plays Wakefield Cathedral at 7pm. Drizzle is possible but it's mild, around 11°C.",
    "agent": "weather"
   },
   {
-   "title": "Read up on the encryption warning behind bitcoin's fall",
-   "why": "Bitcoin hit a two-year low after US agencies and big tech firms said AI findings affect some of today's encryption. Officials say there's no immediate, widespread threat, but keeping devices and apps updated matters.",
-   "agent": "explainer"
-  },
-  {
-   "title": "Clear newsletter clutter with Sweep",
-   "why": "Post-Black Friday inboxes are full of offers. Sweep in new Outlook moves or deletes everything from one sender in a few clicks.",
-   "agent": "m365"
+   "title": "Put a meter-reading reminder in for 31 December",
+   "why": "The energy price cap rises 26% on 1 January. A dated reading means December's use is billed at the current, lower rates.",
+   "agent": "money"
   }
  ],
  "lesson": {
-  "topic": "Microsoft 365 / Power Automate",
-  "title": "Conditions: how a Power Automate flow makes yes/no decisions",
+  "topic": "AI",
+  "title": "Why AI struggles to mark its own homework",
   "body": [
-   "Most useful flows need to make a choice. Send the alert only if the invoice is over £500, or only if an email comes from a particular person. In Power Automate this is the Condition action.",
-   "A Condition has three parts: a value on the left (usually dynamic content from an earlier step, like the email subject or an amount), an operator in the middle (such as 'is equal to', 'contains' or 'is greater than or equal to') and a value on the right that you type in.",
-   "The flow then splits into two branches. Actions under 'If yes' run when the test is true. Actions under 'If no' run when it is false, and you can leave that branch empty. You can add extra rows to test several things at once.",
-   "Start simple: one test, one action in each branch. Run it with test data and check the run history to see which branch it took before you add more logic."
+   "When an AI chatbot answers a question, it predicts the most likely next words. If you then ask it to check that answer, it uses the same knowledge and the same blind spots. So a mistake that looked right the first time often still looks right on review.",
+   "That's why asking 'are you sure?' isn't a reliable test. The model may keep a wrong answer with confidence, or drop a right one just because you sounded doubtful. A Microsoft study reported this week found that LLMs struggle to spot their own mistakes.",
+   "Checks work better when they come from outside the model: a source you can open, a calculator, running the code, or a second tool or person looking fresh. Many AI tools now cite sources or run code for exactly this reason."
   ],
-  "takeaway": "A Condition is an 'if this, then that, otherwise this' fork. Left value, operator, right value, then Yes and No branches.",
+  "takeaway": "Don't ask the AI whether it's right. Check one key fact against a source, or test the output yourself.",
   "link": {
-   "title": "Add a condition to a cloud flow (Microsoft Learn)",
-   "url": "https://learn.microsoft.com/en-us/power-automate/add-condition"
+   "title": "Microsoft study finds LLMs struggle to spot their own mistakes",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXN2RTUDVUWHRVMU0yZzlGeUxCSGgxLVYwMGhtZ1drLTF0U1QyczhlbHpXNkJjNnZEVUJMbm1kOWhaWWFIME1OZ1g2RmNwQ0F0YXhtanhIdzU3Y3JUWkdVcFRGX2JMSHZxSjNVNG43MWVYbW9iUlRn?oc=5"
   }
  },
  "m365": {
-  "title": "Clear a sender's emails in one go with Sweep",
-  "what": "Sweep in new Outlook moves or deletes all the messages from one sender, and can keep doing it for future mail. It's handy for the flood of shop newsletters after Black Friday. It works with Microsoft 365 and Outlook.com accounts. It isn't in classic Outlook.",
+  "title": "Find out why a Power Automate flow failed using run history",
+  "what": "Every cloud flow keeps a run history. Opening a failed run shows exactly which step broke and the error message, so you can fix it and resubmit instead of guessing.",
   "try": [
-   "In new Outlook, select an email from the sender you want to tidy up.",
-   "On the Home tab, select Sweep. It isn't available in Junk Email, Drafts, Sent Items or Deleted Items.",
-   "Choose what to do with that sender's messages, for example move them all or only keep the latest, and pick a destination folder such as Archive or Deleted Items.",
-   "Select OK. Sweep rules run once a day, so ongoing tidying won't be instant.",
-   "To undo it later, check your rules in Settings and remove the Sweep rule."
+   "Go to make.powerautomate.com and select My flows.",
+   "Select the flow's name to open its details page, then look at the 28-day run history.",
+   "Select a run marked Failed. The step that failed is marked with a red icon. Expand it to see its inputs, outputs and error.",
+   "Fix the problem (often a connection or a missing value), select Save, then go back to the failed run and select Resubmit to run it again."
   ],
   "link": {
-   "title": "Organise your inbox with Sweep (Microsoft Support)",
-   "url": "https://support.microsoft.com/en-gb/office/organize-your-inbox-with-sweep-73e36fba-6918-41e8-a0c6-e5700219e918"
+   "title": "Act faster: hourly alerts for your critical flows, apps, and agents",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/11/act-faster-hourly-alerts-for-your-critical-flows-apps-and-agents/"
   }
  },
  "ai": {
-  "summary": "AI's impact on security is the big story: a US warning that AI findings affect some encryption hit crypto prices. Elsewhere, AI tools are moving into email, calendars and games, with mixed results for shopping agents.",
+  "summary": "Google is pushing Gemini 4 Neon further into Search and reports record usage. OpenAI is widening access to personal assistants, and Microsoft has opened up a new coding tool to Windows testers.",
   "items": [
    {
-    "title": "Anthropic, OpenAI and others push for urgent encryption upgrade",
-    "why": "US agencies and eight tech firms urge a faster move to post-quantum encryption standards. This will shape security updates to devices and services over the coming years.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+    "title": "Gemini 4 Neon pushes usage to 'all time highs', Sundar Pichai says",
+    "why": "Google's newest model is also rolling into Search, so many people will use it without ever opening a chatbot.",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmZDTVJSR3dOdVNGQWY2SnMtMVdmUGFEWXFha1c4XzZkYUhUelh5d1dPS0JvcFJwSTI2cEZzQmY5dDMyS19pZ3B1UVlNbmJJd2hHZFZWclpkTzI3MDBQV1lIWjFzblRnM2ljcjFjeWhzOHgybmI5a0ZtSTdmSUFMamJ6SU9LZjNWMHNyMjRIaHl2bnBva3BkYkVlTFp2Y00?oc=5"
    },
    {
-    "title": "LM Studio adds Gmail, Google Calendar and Drive to its agentic AI app",
-    "why": "Local AI apps are starting to act on your own email and files. That's useful, but it's worth checking what access you grant.",
-    "url": "https://9to5mac.com/2026/12/03/lm-studio-brings-gmail-google-calendar-and-drive-integration-to-its-agentic-ai-app/"
+    "title": "OpenAI expands Dots personal AI assistants to ChatGPT Plus users worldwide",
+    "why": "Personal assistant features are moving from limited tests to paying subscribers in more countries.",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSFp2QjdwYkUxcjFxMFZ4UUNub0RMbmx1V0lWQjdaYzIxUFd3dFdxVmxsNHNieDhJTE1hTUdDSjVxX0NVODJ4VTh1NVdINzR5ejFlTVdnUFBPcUtBcE12ZDR0MXNYbU8wbnFEVVdEaFBoWTV0RWhNWU5BaW9FWlFMWmNiVl9ZQzRtU25wVjAxYURvdklPVDI0ZWsxZzRMTjNQZEhxVWNFdTgwZU5qUnkyNHhHYVB6NkVKejZwS3pOZWIwU3F2ajR6OA?oc=5"
    },
    {
-    "title": "Google launches an AI game-making experiment for 'co-creation'",
-    "why": "It's another Google Labs test of AI as a creative partner rather than a chatbot.",
-    "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+    "title": "Copilot Code (Preview) now available to Windows Insiders",
+    "why": "Microsoft is inviting Windows testers to build small tools with AI help. It's a sign that 'describe it and let AI build it' is coming to everyday PCs.",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3RXUEdEeFp2ZzVEd3VUNXU1UktJOTc5Rzlvb0hJa3NIc0dTanZ1MWtIWDZWbUpvZ1owU0JFWmMtOEJYZGFkMUo5Y0lkMGdlQkxfZDBmRnlrLTlDZHlXWW1SNERnRXR3VEpzT0tjbFpwRmluYU11MXVBclYxREtvSTBLLW83ZjRrTnliNnZSc0JnVlhTRV9tQmJqS3VJaTFpdlVzSTJlb3I3RUhKMHJaVDZqYkZ3ZkVWQWRzMFVxMDJiQ3luM2hyRUNFdU84Q0pCY0FxdUdqb1cwdlNUbllR?oc=5"
    },
    {
-    "title": "An AI shopping agent's Black Friday test fell short",
-    "why": "It's a useful reality check. Agents that buy things for you still need close supervision.",
-    "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test"
+    "title": "Researchers detail three zero-click data theft paths in Microsoft 365 Copilot",
+    "why": "AI assistants that can read your email and files create new security risks. Keep Copilot access tightly limited at work.",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmJwRXlHSDlFdW9HOGJZdTNGanp2a3RKdEhMMVptdVU1YV9pYm5yc2p4YktUWHlWUTFud2V3X3JnOHUxU3ZTaDJ0SEc3OW0ydDc5emx5TmNLdmdxZUllR1JUXzVXQWdUTjZScng3Q1FOWVJPN0NHcE1reklLUDRmQnpkRWg5Ui1uelFKN210NEV1WUFuUUdsWllEdzdYc2Y3Y295UmN5OS1LX2hvU2Y3Sw?oc=5"
    }
   ]
  },
  "explainer": {
-  "story": "Bitcoin falls to a two-year low after an AI encryption warning",
-  "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
+  "story": "Nvidia's Jensen Huang questioned by Congress over chips and China",
+  "url": "https://www.adn.com/business-economy/2026/12/01/nvidias-huang-tells-house-panels-he-did-not-believe-woman-with-whom-he-had-affair-was-a-spy/",
   "bullets": [
-   "On Wednesday the NSA said AI companies had reported findings affecting the security of some cryptography in use today. It urged a faster move to post-quantum standards. Firms including Anthropic, Apple, Google, Microsoft and OpenAI backed the call.",
-   "The agencies said this is not an 'immediate and widespread threat', and no actual break has been disclosed. Bitcoin and Ethereum use elliptic-curve signatures, which is why crypto reacted.",
-   "Bitcoin fell about 12% in 24 hours to roughly $51,600, its lowest in over two years. More than $1bn of leveraged bets were liquidated. Bets on a US rate rise and a weak November also played a part."
+   "On 1 Dec, Huang gave closed-door evidence to two House committees about his links to a former executive of Megaspeed. Megaspeed is a Singapore firm under investigation for allegedly diverting Nvidia AI chips to China.",
+   "Huang said he didn't believe she was a spy and never shared sensitive information with her. He stepped down as CEO in mid-November and was reinstated last week after President Trump said officials saw no security risk.",
+   "Many in Congress want tighter limits on AI chip sales to China, possibly in a year-end defence package. Nvidia shares fell on Friday and US markets slid on wider AI concerns."
   ],
-  "why": "Encryption protects banking, logins and messaging. Expect a wave of security upgrades from big providers. For most people, the practical step is to keep phones, browsers and apps updated."
+  "why": "Nvidia makes most of the chips behind today's AI boom. Political risk around Nvidia affects tech share prices, pension funds that hold them, and how fast AI tools spread."
  },
  "term": {
-  "term": "Post-quantum cryptography",
-  "meaning": "Encryption designed to stay secure even against future quantum computers and new mathematical attacks. It replaces older methods such as RSA and elliptic-curve cryptography. NIST has published standards for it.",
-  "example": "This week the NSA told organisations to accelerate their move to post-quantum cryptography, and bitcoin fell on fears about its older elliptic-curve signatures."
+  "term": "Risk-off",
+  "meaning": "A market mood in which investors sell riskier assets such as tech shares and move into safer ones such as government bonds or cash, usually because of worry or uncertainty.",
+  "example": "Friday was risk-off for US tech: Nvidia shares tumbled and the S&P 500 fell about 1.5% amid ongoing AI concerns."
  },
  "money": {
-  "summary": "Bank Rate is 4% and CPI inflation 3.6%. The energy price cap rises 26%, from £1,723 to £2,166 a year, on 1 January. About 20 million households will get £100 towards bills. Next dates: CPI on Wed 16 Dec, rate decision on Thu 17 Dec.",
+  "summary": "Bank Rate is 4% and CPI inflation is 3.6%. The energy price cap rises 26% on 1 January, from £1,723 to £2,166 a year for a typical household. Next dates: CPI on Wed 16 Dec and the rate decision on Thu 17 Dec.",
   "figures": [
    {
     "label": "Bank Rate",
     "value": "4.00%",
-    "asOf": "Raised 0.25pt in November 2026 (8–1 vote)",
+    "asOf": "Raised 0.25pt on 5 Nov 2026 (8–1 vote)",
     "source": "Bank of England",
     "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/November-2026"
    },
    {
     "label": "CPI inflation",
     "value": "3.6%",
-    "asOf": "Year to October 2026 (published 18 Nov)",
+    "asOf": "Year to October 2026 (up from 3.5%)",
     "source": "ONS",
     "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026"
    },
@@ -122,90 +120,90 @@
    {
     "label": "Next CPI release",
     "value": "Wed 16 Dec",
-    "asOf": "ONS release calendar, 7am",
+    "asOf": "November figures",
     "source": "ONS",
-    "url": "https://www.ons.gov.uk/releases/consumerpriceinflationukoctober2026"
+    "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026"
    },
    {
     "label": "Next rate decision",
     "value": "Thu 17 Dec",
-    "asOf": "Bank of England MPC, 12 noon",
-    "source": "Finance Calendar",
-    "url": "https://www.financecalendar.com/?p=1232"
+    "asOf": "MPC announcement and minutes",
+    "source": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/news/2025/september/monetary-policy-committee-dates-for-2026"
    }
   ],
-  "tip": "The price cap limits unit rates and standing charges, not your total bill. Taking a meter reading on 31 December and submitting it means December's energy is billed at the lower rate. A photo with the date showing is a handy record."
+  "tip": "The price cap limits the unit rates and standing charges suppliers can charge, not your total bill. Submitting a meter reading on or near 31 December helps make sure December's use is billed at the current rates."
  },
  "releases": {
-  "summary": "Nothing to install on iPhone today. Apple's developer feed shows no new public iOS or iPhone Duo update since HomeView Software 27.2.2 on 2 Dec. iOS 27.3 beta 3 (30 Nov) is for developers only.",
+  "summary": "Nothing new from Apple since Wednesday, and there's no new iPhone Duo or public iOS release in the feed. WhatsApp is urging iPhone users to keep iOS up to date, so install any update that's waiting. iOS 27.3 beta 3 is for developers only.",
   "items": [
+   {
+    "name": "iOS security updates",
+    "version": "Latest available",
+    "note": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats. Check Settings > General > Software Update.",
+    "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/"
+   },
    {
     "name": "HomeView Software",
     "version": "27.2.2 (24V560)",
-    "note": "Released 2 Dec. Installs on the HomeView device itself, so update if it prompts you.",
+    "note": "Released 2 Dec. Installs on the HomeView device itself, so update when it prompts you.",
     "url": "https://developer.apple.com/news/releases/release-20261202a/"
    },
    {
     "name": "iOS 27.3 beta 3",
     "version": "24C5058a",
-    "note": "Developer beta (30 Nov), with matching iPadOS, macOS, watchOS, tvOS and visionOS betas. Not for everyday phones.",
+    "note": "Developer beta from 30 Nov, not for everyday phones.",
     "url": "https://developer.apple.com/news/releases/release-20261130f/"
-   },
-   {
-    "name": "iOS 27.2 Photos watermark",
-    "version": "27.2",
-    "note": "9to5Mac explains the invisible watermark feature added to Photos in iOS 27.2, which is already out.",
-    "url": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/"
    }
   ]
  },
  "local": {
-  "summary": "Rothwell Temperance Band's Christmas concert is tonight. Saturday brings the first Middleton Railway Santa Specials, the Beeston Hill market and Leeds United at home. Sunday's Santa Dash closes city-centre roads in the morning.",
+  "summary": "It's a busy festive weekend in south Leeds: Beeston's Christmas market and Leeds United at home today, then the Santa Dash in town and a 10k in Middleton Park on Sunday.",
   "events": [
-   {
-    "title": "Rothwell Temperance Band Christmas Concert",
-    "when": "Tonight 7:30pm",
-    "where": "Blackburn Hall, Rothwell",
-    "note": "Sold out. The band also plays Wakefield Cathedral on Sat 5 Dec at 7pm, with tickets available, and the free Rothwell Carol Service on Sun 20 Dec.",
-    "url": "https://rtb.org.uk/events"
-   },
-   {
-    "title": "Middleton Railway Santa Specials",
-    "when": "From Sat 5 Dec",
-    "where": "Middleton Railway, Hunslet",
-    "note": "Weekends to 20 Dec, plus 23–24 Dec, 9:45am–3:30pm. Adults £14.50, children 3–10 £18 with a gift. Book ahead.",
-    "url": "https://southleedslife.com/all-aboard-the-santa-specials-at-middleton-railway-3/"
-   },
    {
     "title": "Beeston Hill Christmas Market",
     "when": "Sat 5 Dec 12–4pm",
     "where": "Beeston Hill United Free Church, Malvern Road",
-    "note": "Community Christmas market at a new venue.",
-    "url": "https://southleedslife.com/beeston-hill-christmas-market-returns-on-saturday/"
+    "note": "Local crafts, produce, children's activities and the Beeston Repair Café.",
+    "url": "https://southleedslife.com/whats-on-roundup-5-11-december-2026/"
    },
    {
     "title": "Leeds United v Ipswich Town",
     "when": "Sat 5 Dec 3pm",
     "where": "Elland Road",
-    "note": "Premier League home game. Expect busier roads around Beeston and the M621.",
-    "url": "https://www.skysports.com/football/leeds-united-vs-ipswich-town/484968"
+    "note": "Expect heavy traffic and parking problems around Beeston, Holbeck and Cottingley.",
+    "url": "https://southleedslife.com/whats-on-roundup-5-11-december-2026/"
+   },
+   {
+    "title": "Rothwell Temperance Band: Wakefield Cathedral Concert",
+    "when": "Sat 5 Dec 7pm",
+    "where": "Wakefield Cathedral",
+    "note": "Tickets are online. The band's free Rothwell Carol Service is on Sun 20 Dec at 6pm at Holy Trinity Church.",
+    "url": "https://rtb.org.uk/events"
    },
    {
     "title": "Trinity Leeds Santa Dash",
     "when": "Sun 6 Dec 9:30am",
-    "where": "Leeds city centre",
-    "note": "5K fun run. Roads close from 8:30am and reopen by about 10:45am. Several car parks close from 9:15am, and Stourton Park & Ride runs from 10am.",
-    "url": "https://news.leeds.gov.uk/news/festive-fundraisers-will-be-all-presents-and-correct-at-trinity-leeds-santa-dash"
+    "where": "Trinity Leeds, city centre",
+    "note": "A 5K in Santa suits around the city centre. Expect disruption to roads and buses on Sunday morning.",
+    "url": "https://leeds-list.com/things-to-do/whats-on-this-weekend-in-leeds/"
    },
    {
-    "title": "Leeds Christmas Market",
-    "when": "Until 23 Dec",
-    "where": "City Square, Leeds",
-    "note": "Open daily: 10:30am–7pm Sun–Thu, until 8pm Fri–Sat.",
-    "url": "https://www.yorkshireeveningpost.co.uk/whats-on/leeds-christmas-markets-2026-dates-opening-times-vendors-city-square-9322840"
+    "title": "Bah Humbug 10k (South Leeds Lakers)",
+    "when": "Sun 6 Dec 10:30am",
+    "where": "South Leeds Stadium and Middleton Park",
+    "note": "Expect runners in Middleton Park. There's also a free litter pick by the lake at 1pm.",
+    "url": "https://southleedslife.com/whats-on-roundup-5-11-december-2026/"
+   },
+   {
+    "title": "LS11 Christmas Lantern Festival",
+    "when": "Fri 11 Dec 4:30–7pm",
+    "where": "Cross Flatts Park, Beeston",
+    "note": "Free, with music, crafts and a free mini steam train ride.",
+    "url": "https://southleedslife.com/whats-on-roundup-5-11-december-2026/"
    }
   ],
-  "tip": "Today is foggy at first, with a high of about 9°C. Saturday is the mildest day (about 10°C) but has a 35% chance of drizzle, so a morning Santa Special works well before the 3pm match traffic. Sunday is drier (18% chance of rain). If you're heading into town, go after 10:45am, when the Santa Dash roads reopen."
+  "tip": "Today is the mildest day this week (about 11°C, 24% chance of drizzle), so visit Beeston's market around midday before the 3pm match traffic. Sunday is cooler at about 9°C. Monday looks dry but cloudy if you'd rather go out then."
  },
  "review": {
   "week": "23–29 November",
@@ -226,6 +224,6 @@
   ]
  },
  "trends": {
-  "note": "AI's knock-on effects dominated the week: encryption warnings hit crypto, Nvidia's boss was grilled in the US Senate, and AI agents and tools spread into everyday apps."
+  "note": "Scrutiny of AI is the week's big theme: Nvidia's chief in front of Congress, AI worries hitting share prices, and tech giants signing up to the King's AI principles."
  }
 }
