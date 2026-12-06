@@ -13,7 +13,8 @@
   "Compounding: why time and low fees matter most",
   "Ransomware: why the UK wants to stop victims paying",
   "Conditions: how a Power Automate flow makes yes/no decisions",
-  "Why AI struggles to mark its own homework"
+  "Why AI struggles to mark its own homework",
+  "The decoy effect: why the middle option looks like a bargain"
  ],
  "terms": [
   "Cascading failure",
@@ -29,7 +30,8 @@
   "Forward guidance",
   "Rocket and feather pricing",
   "Post-quantum cryptography",
-  "Risk-off"
+  "Risk-off",
+  "Annualised revenue (run rate)"
  ],
  "m365": [
   "Keep important files on your device with OneDrive",
@@ -45,6 +47,7 @@
   "Auto-save email attachments to OneDrive with Power Automate",
   "Share a OneDrive file with a link that expires",
   "Clear a sender's emails in one go with Sweep",
-  "Find out why a Power Automate flow failed using run history"
+  "Find out why a Power Automate flow failed using run history",
+  "Make new Word, Excel and PowerPoint files save to OneDrive"
  ]
 }

@@ -1,90 +1,88 @@
 {
- "date": "2026-12-05",
- "generated": "2026-12-05T06:06:18Z",
+ "date": "2026-12-06",
+ "generated": "2026-12-06T06:12:10Z",
  "today3": [
   {
-   "title": "Update your iPhone if an update is waiting",
-   "why": "WhatsApp is urging iPhone users to update iOS because of ongoing security threats. Go to Settings > General > Software Update.",
-   "agent": "releases"
-  },
-  {
-   "title": "Pick a festive outing this weekend",
-   "why": "Beeston Hill Christmas Market runs 12–4pm today, and Rothwell Temperance Band plays Wakefield Cathedral at 7pm. Drizzle is possible but it's mild, around 11°C.",
+   "title": "Head into Leeds after 10:45am if you're going today",
+   "why": "The Santa Dash closes The Headrow, Briggate, Boar Lane and other city-centre roads from 8:30am, and several car parks shut from 9:15am. The Christmas market is open until 7pm. Expect overcast skies, about 9°C, and a chance of drizzle around midday.",
    "agent": "weather"
   },
   {
-   "title": "Put a meter-reading reminder in for 31 December",
-   "why": "The energy price cap rises 26% on 1 January. A dated reading means December's use is billed at the current, lower rates.",
-   "agent": "money"
+   "title": "Make new Office files save to OneDrive",
+   "why": "Microsoft is changing Office for Windows to save new files to the cloud automatically. You can set this up yourself in two minutes and stop losing files that were saved to the desktop.",
+   "agent": "m365"
+  },
+  {
+   "title": "Read the week in review and diary the key dates",
+   "why": "This week was dominated by AI's knock-on effects. The CPI figures land on Wed 16 Dec, and the Bank of England's rate decision follows on Thu 17 Dec.",
+   "agent": "review"
   }
  ],
  "lesson": {
-  "topic": "AI",
-  "title": "Why AI struggles to mark its own homework",
+  "topic": "Marketing",
+  "title": "The decoy effect: why the middle option looks like a bargain",
   "body": [
-   "When an AI chatbot answers a question, it predicts the most likely next words. If you then ask it to check that answer, it uses the same knowledge and the same blind spots. So a mistake that looked right the first time often still looks right on review.",
-   "That's why asking 'are you sure?' isn't a reliable test. The model may keep a wrong answer with confidence, or drop a right one just because you sounded doubtful. A Microsoft study reported this week found that LLMs struggle to spot their own mistakes.",
-   "Checks work better when they come from outside the model: a source you can open, a calculator, running the code, or a second tool or person looking fresh. Many AI tools now cite sources or run code for exactly this reason."
+   "Ever noticed a medium coffee priced only slightly below the large? That medium is often a decoy. It isn't there to sell. It's there to make the large look like great value.",
+   "Marketers call this the decoy effect, or asymmetric dominance. Add an option that's clearly worse than one choice but close in price, and more people pick the choice it flatters. We judge value by comparison rather than in absolute terms.",
+   "You see it in subscription tiers, phone storage sizes and cinema snacks. Christmas gift sets are a classic example, where a small set sits just below the 'deluxe' one."
   ],
-  "takeaway": "Don't ask the AI whether it's right. Check one key fact against a source, or test the output yourself.",
-  "link": {
-   "title": "Microsoft study finds LLMs struggle to spot their own mistakes",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXN2RTUDVUWHRVMU0yZzlGeUxCSGgxLVYwMGhtZ1drLTF0U1QyczhlbHpXNkJjNnZEVUJMbm1kOWhaWWFIME1OZ1g2RmNwQ0F0YXhtanhIdzU3Y3JUWkdVcFRGX2JMSHZxSjNVNG43MWVYbW9iUlRn?oc=5"
-  }
+  "takeaway": "When one option suddenly looks like a no-brainer, ask whether you'd still buy it if the option next to it didn't exist.",
+  "link": null
  },
  "m365": {
-  "title": "Find out why a Power Automate flow failed using run history",
-  "what": "Every cloud flow keeps a run history. Opening a failed run shows exactly which step broke and the error message, so you can fix it and resubmit instead of guessing.",
+  "title": "Make new Word, Excel and PowerPoint files save to OneDrive",
+  "what": "Microsoft is changing Office for Windows so new files save to OneDrive automatically, with AutoSave on (opt-in from Version 2610). You can get most of the benefit now through the Save settings, so new work is backed up and opens on any device.",
   "try": [
-   "Go to make.powerautomate.com and select My flows.",
-   "Select the flow's name to open its details page, then look at the 28-day run history.",
-   "Select a run marked Failed. The step that failed is marked with a red icon. Expand it to see its inputs, outputs and error.",
-   "Fix the problem (often a connection or a missing value), select Save, then go back to the failed run and select Resubmit to run it again."
+   "In Word for Windows, select File > Options > Save.",
+   "Untick 'Save to Computer by default' so OneDrive is offered first when you save.",
+   "Tick 'AutoSave files stored in the Cloud by default in Word', then select OK.",
+   "Repeat in Excel and PowerPoint, because each app has its own Save settings.",
+   "On a work PC, your IT team may control this. If the options are greyed out, that's why."
   ],
   "link": {
-   "title": "Act faster: hourly alerts for your critical flows, apps, and agents",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/11/act-faster-hourly-alerts-for-your-critical-flows-apps-and-agents/"
+   "title": "Microsoft is Modernizing File Access in Office for Windows (Thurrott)",
+   "url": "https://www.thurrott.com/?p=344481"
   }
  },
  "ai": {
-  "summary": "Google is pushing Gemini 4 Neon further into Search and reports record usage. OpenAI is widening access to personal assistants, and Microsoft has opened up a new coding tool to Windows testers.",
+  "summary": "AI's side effects led the week. Discoveries by AI labs prompted a US call to upgrade encryption, and worries about OpenAI's revenue hit Microsoft shares. Meanwhile, AI coding tools are growing fast.",
   "items": [
    {
-    "title": "Gemini 4 Neon pushes usage to 'all time highs', Sundar Pichai says",
-    "why": "Google's newest model is also rolling into Search, so many people will use it without ever opening a chatbot.",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSmZDTVJSR3dOdVNGQWY2SnMtMVdmUGFEWXFha1c4XzZkYUhUelh5d1dPS0JvcFJwSTI2cEZzQmY5dDMyS19pZ3B1UVlNbmJJd2hHZFZWclpkTzI3MDBQV1lIWjFzblRnM2ljcjFjeWhzOHgybmI5a0ZtSTdmSUFMamJ6SU9LZjNWMHNyMjRIaHl2bnBva3BkYkVlTFp2Y00?oc=5"
+    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "why": "Anthropic says its models found a theoretical new attack method that can't yet be used in practice. Officials say there's no immediate threat. Organisations are urged to move to post-quantum standards, and for the public the advice is simply to keep devices updated.",
+    "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
    },
    {
-    "title": "OpenAI expands Dots personal AI assistants to ChatGPT Plus users worldwide",
-    "why": "Personal assistant features are moving from limited tests to paying subscribers in more countries.",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSFp2QjdwYkUxcjFxMFZ4UUNub0RMbmx1V0lWQjdaYzIxUFd3dFdxVmxsNHNieDhJTE1hTUdDSjVxX0NVODJ4VTh1NVdINzR5ejFlTVdnUFBPcUtBcE12ZDR0MXNYbU8wbnFEVVdEaFBoWTV0RWhNWU5BaW9FWlFMWmNiVl9ZQzRtU25wVjAxYURvdklPVDI0ZWsxZzRMTjNQZEhxVWNFdTgwZU5qUnkyNHhHYVB6NkVKejZwS3pOZWIwU3F2ajR6OA?oc=5"
+    "title": "Microsoft shares slide as OpenAI revenue reportedly misses target",
+    "why": "The Wall Street Journal reported that OpenAI ended November at about $50bn annualised revenue, roughly 20% below its target. That's a reminder that AI's big spending still needs paying customers.",
+    "url": "https://parameter.io/microsoft-msft-stock-dips-as-outlook-outage-and-openai-miss-weigh-on-price/"
    },
    {
-    "title": "Copilot Code (Preview) now available to Windows Insiders",
-    "why": "Microsoft is inviting Windows testers to build small tools with AI help. It's a sign that 'describe it and let AI build it' is coming to everyday PCs.",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOR3RXUEdEeFp2ZzVEd3VUNXU1UktJOTc5Rzlvb0hJa3NIc0dTanZ1MWtIWDZWbUpvZ1owU0JFWmMtOEJYZGFkMUo5Y0lkMGdlQkxfZDBmRnlrLTlDZHlXWW1SNERnRXR3VEpzT0tjbFpwRmluYU11MXVBclYxREtvSTBLLW83ZjRrTnliNnZSc0JnVlhTRV9tQmJqS3VJaTFpdlVzSTJlb3I3RUhKMHJaVDZqYkZ3ZkVWQWRzMFVxMDJiQ3luM2hyRUNFdU84Q0pCY0FxdUdqb1cwdlNUbllR?oc=5"
+    "title": "Google Antigravity hits 5 million weekly users",
+    "why": "Google's AI coding tool is growing fast, and it reset Gemini quotas this week after older models were removed. AI-assisted coding is going mainstream.",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zUGFiVTBidUphSlRtOG9LSXY0cUd0bWVPSDRqMUU5dXQ4SnE4bWVvb0pWdjA0WUpFNnlEdGxDYUxhbmhtSnYxSjhabzRZeWZNNWxlZF9tVVhzTjdIMnByUHE4S3EyMVdoeXdENTZvcGZRWk5zbHMxaQ?oc=5"
    },
    {
-    "title": "Researchers detail three zero-click data theft paths in Microsoft 365 Copilot",
-    "why": "AI assistants that can read your email and files create new security risks. Keep Copilot access tightly limited at work.",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmJwRXlHSDlFdW9HOGJZdTNGanp2a3RKdEhMMVptdVU1YV9pYm5yc2p4YktUWHlWUTFud2V3X3JnOHUxU3ZTaDJ0SEc3OW0ydDc5emx5TmNLdmdxZUllR1JUXzVXQWdUTjZScng3Q1FOWVJPN0NHcE1reklLUDRmQnpkRWg5Ui1uelFKN210NEV1WUFuUUdsWllEdzdYc2Y3Y295UmN5OS1LX2hvU2Y3Sw?oc=5"
+    "title": "Office for Windows will save new files to the cloud by default",
+    "why": "New files save to OneDrive with AutoSave on, which also makes them available to Copilot and other AI features across your devices.",
+    "url": "https://www.thurrott.com/?p=344481"
    }
   ]
  },
  "explainer": {
-  "story": "Nvidia's Jensen Huang questioned by Congress over chips and China",
-  "url": "https://www.adn.com/business-economy/2026/12/01/nvidias-huang-tells-house-panels-he-did-not-believe-woman-with-whom-he-had-affair-was-a-spy/",
+  "story": "Microsoft shares slide on OpenAI revenue worries and an Outlook outage",
+  "url": "https://parameter.io/microsoft-msft-stock-dips-as-outlook-outage-and-openai-miss-weigh-on-price/",
   "bullets": [
-   "On 1 Dec, Huang gave closed-door evidence to two House committees about his links to a former executive of Megaspeed. Megaspeed is a Singapore firm under investigation for allegedly diverting Nvidia AI chips to China.",
-   "Huang said he didn't believe she was a spy and never shared sensitive information with her. He stepped down as CEO in mid-November and was reinstated last week after President Trump said officials saw no security risk.",
-   "Many in Congress want tighter limits on AI chip sales to China, possibly in a year-end defence package. Nvidia shares fell on Friday and US markets slid on wider AI concerns."
+   "Microsoft fell about 2% on Thursday and about 3.7% on Friday, closing at $450. Headlines put the week's loss in market value at around $320bn.",
+   "A Wall Street Journal report said OpenAI, in which Microsoft is a major investor, ended November at about $50bn annualised revenue. That's roughly 20% below its internal target of over $60bn.",
+   "Microsoft also said a near-total Outlook outage in November, lasting about a day, cost close to $500m in revenue."
   ],
-  "why": "Nvidia makes most of the chips behind today's AI boom. Political risk around Nvidia affects tech share prices, pension funds that hold them, and how fast AI tools spread."
+  "why": "Microsoft is one of the world's largest companies and sits in most pension and index funds. Investors are now testing whether AI spending is paying off, and that tends to move tech shares, and savings, in both directions."
  },
  "term": {
-  "term": "Risk-off",
-  "meaning": "A market mood in which investors sell riskier assets such as tech shares and move into safer ones such as government bonds or cash, usually because of worry or uncertainty.",
-  "example": "Friday was risk-off for US tech: Nvidia shares tumbled and the S&P 500 fell about 1.5% amid ongoing AI concerns."
+  "term": "Annualised revenue (run rate)",
+  "meaning": "A company's current revenue scaled up to a full year, for example one month's sales multiplied by 12. It shows the pace of a fast-growing business, but it's a projection, not money already earned.",
+  "example": "OpenAI reportedly ended November with about $50bn in annualised revenue, below its internal target."
  },
  "money": {
   "summary": "Bank Rate is 4% and CPI inflation is 3.6%. The energy price cap rises 26% on 1 January, from £1,723 to £2,166 a year for a typical household. Next dates: CPI on Wed 16 Dec and the rate decision on Thu 17 Dec.",
@@ -93,8 +91,8 @@
     "label": "Bank Rate",
     "value": "4.00%",
     "asOf": "Raised 0.25pt on 5 Nov 2026 (8–1 vote)",
-    "source": "Bank of England",
-    "url": "https://www.bankofengland.co.uk/monetary-policy-report/2026/November-2026"
+    "source": "Sovereign Magazine",
+    "url": "https://www.sovereignmagazine.com/article/bank-of-england-base-rate-4-percent-november-2026"
    },
    {
     "label": "CPI inflation",
@@ -127,26 +125,20 @@
    {
     "label": "Next rate decision",
     "value": "Thu 17 Dec",
-    "asOf": "MPC announcement and minutes",
-    "source": "Bank of England",
-    "url": "https://www.bankofengland.co.uk/news/2025/september/monetary-policy-committee-dates-for-2026"
+    "asOf": "MPC announcement",
+    "source": "Sovereign Magazine",
+    "url": "https://www.sovereignmagazine.com/article/bank-of-england-base-rate-4-percent-november-2026"
    }
   ],
-  "tip": "The price cap limits the unit rates and standing charges suppliers can charge, not your total bill. Submitting a meter reading on or near 31 December helps make sure December's use is billed at the current rates."
+  "tip": "The price cap limits unit rates and standing charges, not your total bill. Before choosing a fixed deal, compare its unit rates and standing charge with the new cap rates from 1 January. Taking a meter reading on 31 December helps make sure December's use is billed at today's rates."
  },
  "releases": {
-  "summary": "Nothing new from Apple since Wednesday, and there's no new iPhone Duo or public iOS release in the feed. WhatsApp is urging iPhone users to keep iOS up to date, so install any update that's waiting. iOS 27.3 beta 3 is for developers only.",
+  "summary": "Nothing to install on iPhone today. Apple's developer feed shows no new public iOS or iPhone Duo update this week. The last release was HomeView Software 27.2.2 on 2 Dec, and iOS 27.3 beta 3 is for developers only.",
   "items": [
-   {
-    "name": "iOS security updates",
-    "version": "Latest available",
-    "note": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats. Check Settings > General > Software Update.",
-    "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/"
-   },
    {
     "name": "HomeView Software",
     "version": "27.2.2 (24V560)",
-    "note": "Released 2 Dec. Installs on the HomeView device itself, so update when it prompts you.",
+    "note": "Released 2 Dec. It installs on the HomeView device itself, so update when it prompts you.",
     "url": "https://developer.apple.com/news/releases/release-20261202a/"
    },
    {
@@ -154,76 +146,82 @@
     "version": "24C5058a",
     "note": "Developer beta from 30 Nov, not for everyday phones.",
     "url": "https://developer.apple.com/news/releases/release-20261130f/"
+   },
+   {
+    "name": "iPadOS / macOS / watchOS 27.3 beta 3",
+    "version": "30 Nov",
+    "note": "Also developer betas. Nothing to install unless you test software.",
+    "url": "https://developer.apple.com/news/releases/release-20261130d/"
    }
   ]
  },
  "local": {
-  "summary": "It's a busy festive weekend in south Leeds: Beeston's Christmas market and Leeds United at home today, then the Santa Dash in town and a 10k in Middleton Park on Sunday.",
+  "summary": "Santa Dash closures in Leeds city centre this morning, then a festive week: Santa Specials at Middleton, school gift stalls at Kirkgate and Christingle in Rothwell next Sunday.",
   "events": [
    {
-    "title": "Beeston Hill Christmas Market",
-    "when": "Sat 5 Dec 12–4pm",
-    "where": "Beeston Hill United Free Church, Malvern Road",
-    "note": "Local crafts, produce, children's activities and the Beeston Repair Café.",
-    "url": "https://southleedslife.com/whats-on-roundup-5-11-december-2026/"
+    "title": "Christingle service",
+    "when": "Sun 13 Dec 4pm",
+    "where": "Holy Trinity Church, Rothwell",
+    "note": "A family service lasting about an hour. The carol service with Rothwell Temperance Band follows on Sun 20 Dec at 6pm.",
+    "url": "https://www.achurchnearyou.com/church/3283/service-and-events/advent-christmas"
    },
    {
-    "title": "Leeds United v Ipswich Town",
-    "when": "Sat 5 Dec 3pm",
-    "where": "Elland Road",
-    "note": "Expect heavy traffic and parking problems around Beeston, Holbeck and Cottingley.",
-    "url": "https://southleedslife.com/whats-on-roundup-5-11-december-2026/"
+    "title": "Middleton Railway Santa Specials",
+    "when": "Today, then Sat 12 & Sun 13 Dec",
+    "where": "Moor Road, Hunslet, to Middleton Park",
+    "note": "30-minute steam trips with Santa, eight departures from 9:45am to 3:30pm. Adults £14.50. Book online. Some trains are sold out.",
+    "url": "https://middletonrailway.org.uk/?p=32033"
    },
    {
-    "title": "Rothwell Temperance Band: Wakefield Cathedral Concert",
-    "when": "Sat 5 Dec 7pm",
-    "where": "Wakefield Cathedral",
-    "note": "Tickets are online. The band's free Rothwell Carol Service is on Sun 20 Dec at 6pm at Holy Trinity Church.",
-    "url": "https://rtb.org.uk/events"
+    "title": "Trinity Leeds Santa Dash: road closures",
+    "when": "Today 8:30–10:45am",
+    "where": "Leeds city centre",
+    "note": "The 5K starts at 9:30am. The Headrow, Briggate, Boar Lane, Park Square and more close, and The Light, St Johns and Merrion car parks shut from 9:15–9:30am.",
+    "url": "https://www.yorkshireeveningpost.co.uk/news/traffic-and-travel/leeds-city-centre-road-closures-santa-dash-9434016"
    },
    {
-    "title": "Trinity Leeds Santa Dash",
-    "when": "Sun 6 Dec 9:30am",
-    "where": "Trinity Leeds, city centre",
-    "note": "A 5K in Santa suits around the city centre. Expect disruption to roads and buses on Sunday morning.",
-    "url": "https://leeds-list.com/things-to-do/whats-on-this-weekend-in-leeds/"
+    "title": "School-made Christmas gift stalls",
+    "when": "Mon 7–Fri 11 Dec, 10am–3pm",
+    "where": "Kirkgate Market, Leeds",
+    "note": "Local schools sell handmade gifts. Santa walks the market on Sat 12 Dec (12–3pm), the same day as a record fair.",
+    "url": "https://markets.leeds.gov.uk/whats-kirkgate"
    },
    {
-    "title": "Bah Humbug 10k (South Leeds Lakers)",
-    "when": "Sun 6 Dec 10:30am",
-    "where": "South Leeds Stadium and Middleton Park",
-    "note": "Expect runners in Middleton Park. There's also a free litter pick by the lake at 1pm.",
-    "url": "https://southleedslife.com/whats-on-roundup-5-11-december-2026/"
+    "title": "John Bramwell (I Am Kloot)",
+    "when": "Tonight, doors 7pm",
+    "where": "Brudenell Social Club, Hyde Park",
+    "note": "An intimate gig from the Manchester songwriter. Check with the venue for tickets.",
+    "url": "https://www.yorkshireeveningpost.co.uk/whats-on/leeds-weekend-gig-guide-sex-pistols-ibiza-classics-john-bramwell-december-2026-9388181"
    },
    {
-    "title": "LS11 Christmas Lantern Festival",
-    "when": "Fri 11 Dec 4:30–7pm",
-    "where": "Cross Flatts Park, Beeston",
-    "note": "Free, with music, crafts and a free mini steam train ride.",
-    "url": "https://southleedslife.com/whats-on-roundup-5-11-december-2026/"
+    "title": "Leeds Christmas Market",
+    "when": "Until 23 Dec",
+    "where": "City Square, Millennium Square and Victoria Gardens",
+    "note": "Stalls open 10:30am–7pm Sun–Thu and until 8pm Fri–Sat. The Ice Cube rink and big wheel are at Millennium Square.",
+    "url": "https://www.yorkshireeveningpost.co.uk/whats-on/leeds-christmas-markets-2026-dates-opening-times-vendors-city-square-9322840"
    }
   ],
-  "tip": "Today is the mildest day this week (about 11°C, 24% chance of drizzle), so visit Beeston's market around midday before the 3pm match traffic. Sunday is cooler at about 9°C. Monday looks dry but cloudy if you'd rather go out then."
+  "tip": "Today is grey and mild (about 9°C) with drizzle likely around midday, so a morning Santa Special at Middleton or an afternoon at the Christmas market after the roads reopen both work. Monday looks dry. Next Saturday turns colder and possibly foggy (low around 2°C), so wrap up for Middleton or Kirkgate."
  },
  "review": {
-  "week": "23–29 November",
+  "week": "30 November – 6 December",
   "changed": [
-   "Ofgem confirmed the energy cap will rise 26% to £2,166 a year from 1 January, blamed on Middle East gas prices; a £100 payment to about 20 million households is planned.",
-   "Black Friday weekend ran, with many deals still live into Cyber Monday (The Verge).",
-   "The DWP confirmed a cyber attack forced pension and benefits systems offline (BBC).",
-   "US stocks rebounded on Friday: S&P 500 up 1.6% and Nasdaq 100 up 2.6%; the FTSE 100 closed at 10,698.81.",
-   "Longstaff scored twice on Saturday as Leeds stayed in the hunt for Europe (BBC).",
-   "Morley switched on its Christmas lights on Saturday 28 Nov."
+   "The NSA called for urgent encryption upgrades after AI labs reported discoveries affecting some cryptography. Officials and experts say current encryption isn't broken.",
+   "Microsoft shares fell about 6% over Thursday and Friday after reports that OpenAI's revenue missed its target, plus news that an Outlook outage cost about $500m.",
+   "Nvidia's Jensen Huang faced questions in Washington, and US shares slid on Friday on AI worries (S&P 500 down 1.5%).",
+   "State pension and child maintenance websites came back online after the DWP cyber-attack (BBC).",
+   "The Chancellor confirmed a £1.2bn miners' pension cash move (BBC).",
+   "Microsoft said Office for Windows will save new files to OneDrive by default (opt-in for now)."
   ],
   "coming": [
-   "Mon 30 Nov: Cyber Monday. Check price history before buying.",
-   "Mon 30 Nov & Wed 2 Dec: Leeds United v Fulham members' ticket ballots.",
-   "Tue 1–Wed 2 Dec: wet and unusually mild (up to 14°C), then frost from Thursday.",
-   "Fri 4 Dec: Rothwell Temperance Band at Blackburn Hall (sold out); Sat 5 Dec at Wakefield Cathedral.",
-   "Thu 17 Dec: next Bank of England rate decision."
+   "Mon 7–Fri 11 Dec: school-made gift stalls at Kirkgate Market. Monday dry, then mild and drizzly midweek (up to about 12°C).",
+   "Sat 12–Sun 13 Dec: Middleton Railway Santa Specials. Sat is colder and foggy, around 2°C first thing.",
+   "Sun 13 Dec, 4pm: Christingle at Holy Trinity, Rothwell.",
+   "Wed 16 Dec: November inflation figures. Thu 17 Dec: Bank of England rate decision.",
+   "Sat 19 Dec, 3pm: Leeds United v Fulham at Elland Road."
   ]
  },
  "trends": {
-  "note": "Scrutiny of AI is the week's big theme: Nvidia's chief in front of Congress, AI worries hitting share prices, and tech giants signing up to the King's AI principles."
+  "note": "AI's knock-on effects dominated the week: an encryption warning sparked by AI discoveries, Nvidia's boss in Washington, and Microsoft shares hit by doubts over OpenAI's revenue."
  }
 }
