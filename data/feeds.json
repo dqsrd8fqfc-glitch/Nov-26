@@ -1,15 +1,87 @@
 {
- "updated": "2026-12-06T02:23:18.767173Z",
+ "updated": "2026-12-06T10:56:32.716286Z",
  "feeds": [
   {
    "id": "top",
    "title": "Top",
    "items": [
     {
+     "title": "McIlroy considers taking break after 2027 Ryder Cup",
+     "link": "https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T10:51:28Z"
+    },
+    {
+     "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+     "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T10:51:18Z"
+    },
+    {
+     "title": "Criticism grows of BBC licence fee proposal as decision due within weeks",
+     "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T10:32:52Z"
+    },
+    {
+     "title": "Hits, misses and hidden gems - the games that made 2026",
+     "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T10:17:43Z"
+    },
+    {
+     "title": "Tongue ruled out of South Africa tour",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T10:00:36Z"
+    },
+    {
+     "title": "Five celestial events to look out for this winter",
+     "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T09:49:06Z"
+    },
+    {
+     "title": "Australia prepared for boos and Bancroft misses out",
+     "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T09:22:24Z"
+    },
+    {
+     "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+     "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T09:08:08Z"
+    },
+    {
+     "title": "Two British men freed after 18 years in Dubai prison",
+     "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T07:34:17Z"
+    },
+    {
+     "title": "Why Euro 2028 draw is so complicated - and what it means for the co-hosts",
+     "link": "https://www.bbc.co.uk/sport/football/articles/cmx27ewxx1y5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T06:23:39Z"
+    },
+    {
+     "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+     "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T06:08:17Z"
+    },
+    {
      "title": "Surfer dies in shark attack in eastern Australia",
      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "date": "2026-12-06T01:45:06Z"
+     "date": "2026-12-06T03:04:45Z"
+    },
+    {
+     "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+     "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T02:39:16Z"
     },
     {
      "title": "The battle to boost children's speaking skills in the age of screens",
@@ -24,22 +96,16 @@
      "date": "2026-12-06T01:23:24Z"
     },
     {
+     "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+     "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T01:04:36Z"
+    },
+    {
      "title": "Do you need a back-up bank account? Why millions of people already have one",
      "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
      "date": "2026-12-06T00:57:49Z"
-    },
-    {
-     "title": "Five celestial events to look out for this winter",
-     "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-06T00:49:54Z"
-    },
-    {
-     "title": "Hits, misses and hidden gems - the games that made 2026",
-     "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-06T00:37:46Z"
     },
     {
      "title": "I let an AI agent organise my life and it became weirdly protective of me",
@@ -54,76 +120,10 @@
      "date": "2026-12-06T00:19:34Z"
     },
     {
-     "title": "The lowest-quality title race in years? Man City and Co stumble again",
-     "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
+     "title": "Words of the year 2026 - how they get picked",
+     "link": "https://www.bbc.co.uk/news/articles/c3ewv8e1q2evo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "date": "2026-12-05T23:50:16Z"
-    },
-    {
-     "title": "Trump to face world champion Wu in UK final",
-     "link": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-05T23:43:37Z"
-    },
-    {
-     "title": "My senses are starting to come back - Woods",
-     "link": "https://www.bbc.co.uk/sport/golf/articles/cmge388p13ngo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-05T22:59:05Z"
-    },
-    {
-     "title": "Watch: What we know about attack on Pakistan mine",
-     "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-05T22:59:01Z"
-    },
-    {
-     "title": "Chaos, confusion and a game that nearly didn't happen",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-05T22:58:35Z"
-    },
-    {
-     "title": "King and Queen reveal 2026 Christmas card",
-     "link": "https://www.bbc.co.uk/news/articles/c893rwdrx26xo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-05T22:03:43Z"
-    },
-    {
-     "title": "US military executes Fort Hood attacker by firing squad",
-     "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-05T21:48:29Z"
-    },
-    {
-     "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-     "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-05T20:56:26Z"
-    },
-    {
-     "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-     "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-05T20:46:13Z"
-    },
-    {
-     "title": "Wiegman building England 2.0 as World Cup beckons",
-     "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-05T19:31:15Z"
-    },
-    {
-     "title": "Two men die in Channel crossing after girl's death",
-     "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-05T18:59:11Z"
-    },
-    {
-     "title": "Frank stunned as Palace suffer late heartbreak twice in four days",
-     "link": "https://www.bbc.co.uk/sport/football/articles/cm5y1gl3n5e4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-05T18:48:04Z"
+     "date": "2026-12-06T00:01:16Z"
     }
    ]
   },
@@ -132,124 +132,124 @@
    "title": "Microsoft",
    "items": [
     {
-     "title": "Microsoft is Modernizing File Access in Office for Windows",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlpDZWxiNl9zOU83MExPeWhHLXZpb2xVYjl5bzBXaXpiRHdVSlExSC0tYjZTZXF2TFk0RmxSYm1MMFNsQnZTUktHbmZEY0VQTTBoRVphU040MUdJU2RQMXY2WjN4NWN0eEVMcC1FQlVBeEJjOHBHeWtSMDBWMm5QSGJzM0VzZS0zdWVXWHJXTmNzN3kwTmw0RDVJaUJ3ODhDOVVDNUUtMENQMkN6U0M0?oc=5",
-     "source": "Thurrott.com",
-     "date": "2026-12-06T01:48:48Z"
+     "title": "Microsoft Browsers Ship Post-quantum Crypto Algorithms Now",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWGRjVGxQTXVWMk5tOEVhLUYtendqc3VsUndEZ1JyNG14VGtwMjJMWkNxVGw3ZUNnRFdCT0pZQzNhVW5JNWxwUHd1MzZRRGVkX0htQnV6amtscF9RamVDbEV6eEx0STFrNy1Td0JPT0ZiMkw1NTR4U3lYUFNPN0MzblhXRER6UQ?oc=5",
+     "source": "Quantum Zeitgeist",
+     "date": "2026-12-06T10:31:19Z"
     },
     {
-     "title": "Apple, Google and Microsoft push for urgent encryption upgrades — Canada’s bank watchdog sets no deadline",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOajB1bDUtcTJqRU4xekJsWU9fQnFGVmNkU1JqUVRqY3NfNnN3Ml9va3dELV9NTldZbDR4bFJ3bDNXXzNTRTU2LUJOYWNOYllvcmxreWN3TW84S3dRdV9ISmhPcmFwNEFYMFMtbEMzNU4xM2RiVUxtQXlRcmpEbjE0R1ZqcVU4My1hR1prMTVFZ3BMTVRnVmVCMUZuRjZXX2tjOGh3VlJEczJqVXBjR0tqQ0tWc0hVTW83eTNqVDZBS0xFTnh2UDFyVkc2czJlQjI3TzhpMmlB?oc=5",
-     "source": "InsuranceNewsNet",
-     "date": "2026-12-05T23:07:05Z"
+     "title": "Microsoft Copilot Flaws Could Have Exposed Confidential Enterprise Data",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92UnNuZGgtanRpbWRBV0NBZS0xeVNlZkNIRVdxWHF2eENyTFBIcmdlLU0zaEUyTjEzeGl4cHp0bjIyaS1CRFdRakYtWHV3UDdPdmFPSlByU2ZfRWFVdjhrUW9HazFKcWY2anctYk5TRkJtVXJpQkhUYTRn?oc=5",
+     "source": "The 420.in",
+     "date": "2026-12-06T10:21:07Z"
     },
     {
-     "title": "Microsoft (NASDAQ: MSFT) AI Billing Data Points To A Consumption-Model Shift That Could Unlock Massive Long-Term Returns",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNRTE1VVd3SHQyOS0yb1ZtQjluNEwyamRGRmtlakpVamtHdTBYY3pVS2xUQ3FJVHAzanZkeXhGMjFPWnNaZEJCc29rZnUwaFpWZ2VaUU5DNVJjWkE1ZVM3eEhFZ1ZEbk92alRCNzA1cUxnTXdfUnlfdW1mdVk1NWgyZ3JnYlBaSk40VENuODBnbXNGTjNKN3FqR2hjRXRnUWx4MnI4amZndDNmYjdoWHg5Y1FoeHhXT3kzYTVBUUVOS1JJZXZoVXNJYkktRTE5THV1d0ZsYmNpbkdXUDEzNVNyT0tTMU9KcFhtNG9jZ1pZa1dyaTRTaUtJMTBn?oc=5",
-     "source": "Foreign Policy Journal",
-     "date": "2026-12-05T22:05:00Z"
+     "title": "Just buy a Copilot+ PC, Microsoft tells Windows 10 users who decline Windows 11, even as RAM prices soar and it pitches cheap 8GB laptops to everyone else",
+     "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPM3hTdWhzT1haUWZkU0dSZUR0SWI2MDFaQkVxSloxU192RWNlaElyVEZlak9nX2ZQWHFwWUNDbTJ6cXZJWE5Fam5NMmY5VXJKVjJoQ0lqalVHQVJSUzFCSGFTX1c0RFYwdzBKR0xrWEFBWUpyV0pydnE2NHd0QjllV0p2QlVaMFFIM3dRcjZ6aGR5NnFaTEI5Y1ZtTzZKS0RtejB0Q3dvVTFoWWtIMjQ4R3VWa2MyUUM2Q0gxRkw4d09tM1FWYW9tMVowQVZ5S1gyVEpWVElDVGd1bDlPSFNoREFTdkVXVnhBcG1RdDI1UHdSZk5EV1dkQk4xU3AwdU1FYURwNGZDcFMtM3l5YUNzMTZiTGdZVHVZMnBHSEh3?oc=5",
+     "source": "Windows Latest",
+     "date": "2026-12-06T10:05:17Z"
     },
     {
-     "title": "Copilot Business Without Microsoft 365: US Terms",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE53YXpoT1c3VkxjSzlxQzVNUzFSNkVkcFh6OVJyV0FVWW0yMUcyaUE5UzdUVjd2bzRobklsaXA2eFRhZ0x2VmhLNFFjZjRHUkZtZGdwNm1OdnBoT09VdTdHbDMyRnFvOXpkLVVfVGdaRjdMZU9fTmQtMlNmM0JENWFucHNPN3l6VFBrVTZmU3E4MUoz?oc=5",
-     "source": "NeoTeo",
-     "date": "2026-12-05T22:03:53Z"
+     "title": "Microsoft introduces Asset Performance Ratings for Responsive Search Ads optimization",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM2otQ3Zhbl9EZEh6N2FzdVpsN1RjOG94VlNaT3libEYzTkdEd2hWVGpod2dORXVTZEEtYTVNZy1tWDRKbndBcEJXUW9mNTNfSzBvY0U2QjlJZ0lrdkMtRVBjNU00aFVRRXVZdTNGeTBuOUR2cHlxSndBcUoxMGdQbWtVWGg5bDlwYjZ0Rm03ZUxuWHNCTElrclVJNmJwN0xwV2VJeA?oc=5",
+     "source": "PPC Land",
+     "date": "2026-12-06T09:41:58Z"
     },
     {
-     "title": "Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUJnck94TmpZc2VTY21qNzR5cXY4U2pNbFQ1LVVXT1B6NUhMVUwwVUktMTRCeGxWTFBvN2NuZ1J0dzV0NmNlVDFQTFBGWXMtSlBOM211T2lrRVFuYnV0MnFPempDTGhqb1VhdUFTRW9HU0ZmSFhEQUtmNFlQRUVZTjlMRTF1cm5WZGRfSVJCRGdhdkg5OHdnMg?oc=5",
-     "source": "Yahoo Finance",
-     "date": "2026-12-05T21:08:29Z"
+     "title": "Microsoft's spare ad headlines find a second job as sitelinks",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTTRQcTNlbWxiS2xOZHVJSy1lUW5uRnFPajRIVTEyOUZZV21KQ1I5Y21XQzNMVnFmcFMtX0Y2Y1JIRHJ5QmxvVUc1cFo3VnZ4dEdmMW1sUUpVZWlGdlYtWllxUmdkVUpyZXBFQnhTNUdpS2VLTVJTZXkxOEFKSlFQcW4tM1U?oc=5",
+     "source": "PPC Land",
+     "date": "2026-12-06T09:39:47Z"
     },
     {
-     "title": "Microsoft shares fall 2–4% as OpenAI revenue stall and cloud outage weigh",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR1FNc3hYRXJCcjNZb20zYnMzcktvMVU0eDlYZTdGSTdzZUZZWWpQcXV3Umhsbnp5eVp2SnZ6OEEzTHE4X2lOcFY5cG96OWxpeF9vcTN4Z20tbkxQOE1DMXpfUENwSXlMVHVvem1oNVN0WDgySkdjN09GODRaQUVTRVlvQ09KaG9fcl9iWm5HU2hISHhDY3B5QXNKQXZoMzBw?oc=5",
-     "source": "PrimeXBT",
-     "date": "2026-12-05T21:02:08Z"
+     "title": "Microsoft joins Apple in raising prices as fans await new 'Grand Theft Auto' game",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUnhiQmRWYjd1TW41Y3ZvZHlnSk56cWJEZ2J6LV9MY0dBMlB2enhncEVSTFo0NFJKUkVYN3lIQ2xIRzMyZXR1cGJzbnVvckcwemczaVNUaWZrYnhLZzdWWjVVYW1WcHAzSVRFSER3azhOQ2EzV1BfRWZsSVA3WjQ2MmVfbW9sOVhmRmVtLTktMlU0d1RBbFHSAZsBQVVfeXFMTXdvR3pRa3l3dkdDTV9VVExabGxESkh4OVZkOWJHQks1WHFaU2RaWnUwc3JKTllLN3kzTTFfQkhCc1JkOVBIeGNwellxV1VDX2RJLTE2YlNzUTZxcDdQWE80TzF2RzliLVBoOUZyV1hRMXl4MU1kVEllUlNxdlcyM1RTUjVMZEFzalE4THZ4WGNTdV9xeFhWX1ZyVkk?oc=5",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "date": "2026-12-06T09:13:41Z"
     },
     {
-     "title": "Global Cybersecurity Preparedness & IT Resilience: Lessons from Major Technology Outages",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5sRy1XSWo5YTJ2Xy1HdEV2cG9fck9OTlhFMUlqRzBQQlM1U0VtVDVqUldxRDJNX09pNzJwRUpRVUptS0ZiQkpJak5laUUxSFJobUFCTkdGLUVaSzJiQWVWMm5Cck52Unl6V0NaN3dkZzVXekNlUE9GZQ?oc=5",
-     "source": "Beinsure",
-     "date": "2026-12-05T20:31:45Z"
+     "title": "OpenAI Revenue Concerns Might Change The Case For Investing In Microsoft (MSFT)",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVQ3ZDktU1B6R2VIOGhKVm5mamlXeEJuR3NwZnAyZGRZUDlJdFg1SkdJUzlHUGtfLWdRbFNKdFRVQ0dNeDVGVTVvTko0QmhPc1hRbTlJclU4YkxLS2lXSFNlWGhlNHQtTEp3dmI0LWJNYmZ4S19abUNQMFlpdE9IZElJNHhZVV9CdUwzSzhUdDNoUGREWGppN0F3NzJYXzgxLXlCYWZzWHY0SlZybVhhSFpBSV9XMVNfcVBPWVEwUEo3TEpIX2fSAcsBQVVfeXFMTjhmTi1VYkU5eW5KdHpvbDZSaWFrWGpRSl83MVI2UHJRa1J4ek92ZTRHYThhclljYlR5elhGMVI5YjJxNE8wOUZ6bFp1dkRJRG14SkxXRWROcE10YnA5U3djbXhLdTFSTDE4OWtxNS1YdExLbExMS1BhWTVNbnlwaHFmNkVJZnZnTnVjS21qZXNGSEp3YVYxaGNxVWlnSlJtdnVTOXd4aDJJM3dCbkJlazJCVG0tWFg5YVNYOWZ4VHFGNm9NUFlpZkJWQnc?oc=5",
+     "source": "Simply Wall St",
+     "date": "2026-12-06T09:09:39Z"
     },
     {
-     "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNVUVkSWk3UVAtOUQ4OXhfUGNscU5kSmVQdmhVWmZGVjMxaVV1QmxiazJRZjlSZjFYYXFPNHVXVUdZd0VfTFdSS1Bjb0lwVE54LWd5NTlMMHFrSTc5X2czQUZudzhCZjBqR2RuNk5JZ2tVOS0yRDRuNnVYdWN3WDNmRjcwM011TUFqQlAzN0hMNDQ5REl2ZG5fMFVUdi01MkZkVS1HZ1ZSSTZKbWxSUElhYWZtLTJkcFQxb1p3Q0xFbC1faklXLUhHTlkwZklvSUw4OGU5cDhvM0Flek93UkdKWm5QVS0wQ1BKRXc3T1FlOHJkeWlIOGJLUHVCX2RjUmswZlZ3WHQ3M083NWNY?oc=5",
-     "source": "The Globe and Mail",
-     "date": "2026-12-05T20:28:26Z"
+     "title": "Microsoft AI CEO Mustafa Suleyman warns of this specific type of AI agent, points to his 3 years old pred",
+     "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPUU1PeVJiVzlBd1M3YUx3OFpKS3BQSGk0Q2hrclFyZ2FVU3JkMnp2LUoza1R2Yk9LTHpxSHZxblFJM0t6Q2Njc3dQYTJVWENQc1dsWVVlY0tjYUtTNHpVQ01MN0FMY3pkamdNVTZGZDBvTFZOWnBvZlZjb183QUpicFI2ZndYMHRzM19fRlhra3pMSzdNdlNkcDkzUUxMNk1FLVI4MnBnZXA2R193d0N0WjNNUUlWVkV2S0NPNVJVbl81VmE2QklDMzhBMEkyVko5anpFRWtKWTBDckdzQnZYdzRQem5PMk9pblZoSjVIdk1lR1d4cWpHMWxoT01MME5ZTVJnbGJuSjZRTGRVZXp5YUk3cS1VT2wyYmxnVlpUZEFza2JuRVNOUnBkZE9QYmNSSzF3UHFpekw5aFZCRzgxYkVweWM0OV9UdEZJM0JWcmJBVTRxZFHSAdsCQVVfeXFMTVRpSWh6c2tvS3cydmV0LVVTc0E0VGFkLS1FaGdpVkRfajRocjBMZFNOZC10LWtDd2xnckZzU2phTE9PUEhvc3ZUcG9sMlRFUkN3WXlRSV9QV0VqR0ZzRmMyY09NekVoa0F5ck85NmN3MmNjaGRSd2QyeHhKYklOTGlWdl9pOHZQdUF5cExGbkpCQnVjczRTZ0lHaEVXdURKcG5GZUJxanhoRTVBNzhhT1BWSDRjNDVMdkdwNldDMkJoVVl5bGtMNFdOX1N5blNRUUJ4V2dqd2FHbW40OFVpUVNDTTJhS1dXVEdhVkJRZ2lzTmt1VlYtODczUndISHAwTjRKQUFnS19ORjVNMUtKZFgyOVY1QTRuNTJlWFpEVjFTVHZuOWlPZ0szanpkcFhPTHhTN1J0dW1QZTJoU2dNekJWMFdRVmlhczF0V2REbmhMYWl3b1RSUG5LQjg?oc=5",
+     "source": "The Times of India",
+     "date": "2026-12-06T08:16:00Z"
     },
     {
-     "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVcxTFZncE5VYkIweDBCRmQzYWZQSnhIZ0kwSWdWaFVZTzBmOFp2WnpqUk0yc0RrbW01SzdNSnJkLXVxTXNkWFZBSGc2R3hfMGpHeVU0THJlalctM3RaSEY5MHJGT0VxREVneDhIeXZsWWNYd3BxRzdUMkRrX01qRTlPZDhFeVhrZmRPY081S3pIb3lNTmxiTWZR?oc=5",
-     "source": "Yahoo Finance",
-     "date": "2026-12-05T20:19:47Z"
+     "title": "Cyber Week pricing is still on for Visual Studio Pro 2026 at $19.97, and it runs in Parallels",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQc1lOMjZLQml2Ml9wbm8tY0lsbVFNbVJkQmpmSE1iZzFOQmJTbWpwbzI3akdnVkNCRWZDS0w0eUZlZ3RQMW5YY1c1NjVOWnZmU09fdUY1SGxDNzdsZEh1VmE3RWRlMHNITS1FTEtObjkzM1djeFBTdXI4OHhKblFIRzZ0eFFlWXFhY2JlSzhERkM2MWJVNXFHcnhSbkpaQlNkaC1ickhaTE13VTY4MGc3NWU0ZHh5NG9ieTRnZFR4Ulk5Q0p0M1YzSVQ0WDUzQUZYQmZz?oc=5",
+     "source": "Macworld",
+     "date": "2026-12-06T08:15:26Z"
     },
     {
-     "title": "Microsoft stock drops 2–4%, losing $320 billion in market value",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CT09iNi1KS1pWQVV6SDNsczFidm50eFlDTmRHUHRNS3E4ZlpvU1ZzUWFUWmdfSjNLUnZDZWsyMXRCSi0tT19ndFBadW1CeVhNd2lRMHhKRDhxNlByTG9wTnpMb19LY1ZOVTNVVW5zNmFXRHJxYW5VeTBR?oc=5",
-     "source": "Crypto Briefing",
-     "date": "2026-12-05T20:08:26Z"
+     "title": "Microsoft Azure APIM Flaw Gets Dec. 7 Federal Secret-Rotation Mandate",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcUtXX0FqVlhQYWdlX1k0cmJhVmJnTEYyTTdiYTVfNGJzVVdWZDJTNjYzQWVocnhyRjQ1Y0NZQWpxOVhuWjdrVEdHUXhwZVFmdXRRYXRkSGZwWnpqQXNxS25TUEgtLTYzbWZ0TTgwbmdxRWl6dnlrUmx3ZWRNOXZTM0ZGMzJmX2N4MGpCMEtkbHJhMnc?oc=5",
+     "source": "MLQ.ai",
+     "date": "2026-12-06T08:02:06Z"
     },
     {
-     "title": "ReLeak, the Copilot security flaw that exfiltrates data without a single click",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaDdUOWo5dmpVNjVRUWl6enE0dW5hVXBDdC1oY2NMX3IzN2xBMGMwaDFkdUlXRVlEcmVjNWVaci1NYmJkR0Ytcm55dkVWT2pFVGdtNjR0ZkVQYTFOZVN2Tk9SOXhzbkNydHk5WW9UdkZMSDAyMTBPVzB3Q3FiRUh1NXNMclFZM013NjBfUlAxMlVTLWM?oc=5",
-     "source": "Observatorio Blockchain",
-     "date": "2026-12-05T20:00:00Z"
+     "title": "Microsoft exploring Mexico for energy to power data centers",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWU0wa2dSLWVrSWViS012R1NDTElucV8tbWo4NnBuS0x1TXVnUHZmWVpBSXlXbmZXZ1NfUnVsQ2xpVmNLY29jLUppVVNXQmFhUllidU1oUEpCYTAzcHRxQ2xKUHNMT2kyRnh1aHcxWXFmU2YwdnVaRUZUUjhSVnEtWjhn?oc=5",
+     "source": "PressReader",
+     "date": "2026-12-06T07:46:48Z"
     },
     {
-     "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
-     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSGZWa2RGVmlVYVFpNWxCYTRjM2V1QVFHMjVZQWgwbGNBSU1EakJ5TzN2VGlVNVhqTHRERDNGT3VzNTZsMk5IcXZad1VfV1d2UkM1dngxVC1uTXhkOEZDZ0NnTHF6RXBRVzdtQ19JbG03bXVSVXloVUZGM3lXUVBIU3lzWWNkN19UZ2ZBN1lZYnUtRGFQYTV3eUVHbWx6SUhycmpMUW5JWUN2UUpZZVRqVFJ5SUNwQXBfN1BvRGVaX2dRRjVVeHNRelNTSndneDhHaXZGamhUQnl3dw?oc=5",
-     "source": "The Motley Fool",
-     "date": "2026-12-05T19:59:47Z"
+     "title": "Microsoft introduced next-generation rendering technologies to the Xbox One console back in 2013.",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUXhuWFNwRl9zWHRaampSa09FdDBKZzd3SVB1TjVKSVVzZnNVSzlYSGdkRVB1VGdoMVdBdm4zRzZpdGZ2azR0RXBTVlI4WnluYUJDWlFISi1zN0dLWHNRTnJxNnIydVZwWUJOWjV5ZVl6dzc1WHJVRFFMME1TSzF3UzRhVE5Ibm16U3BLUkpuWnRUNlY1VmJnaEgzU1F6RVVtV2RzdHY5Sy1YdDJ2d1piRUVDeWFMRUpaVm10WElvbWktQ0YyWU9TQ19hZU1aQmJMQ0E3ZzJ2bWE?oc=5",
+     "source": "GameGPU",
+     "date": "2026-12-06T07:19:57Z"
     },
     {
-     "title": "Oracle, Broadcom and Microsoft Fell After OpenAI’s Reported Revenue Miss. How Safe Are Their Dividends?",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcVVIOGhWalpjT01nd1ZveHFUMmMweG15cWotbjBEbWlOMGZ0eUNwLXJYLS1xOEN0Rl9Vb3ZlM05QZWgwUEVER0E1aWxCS09xbE5BWHgxdi15MkozSlhQVXdBR0kycktkTGxCdFJ6ejhSMUJOT180QmRNODY2czFiaC1teVJlaFc3ekNJaEFIc19oaGE3WjNtRWQ3MEQwTjN1ZHVRRXRYdkIxby1URGN1OFM3T0gtSnl0UEZmRnJMYlFMR00?oc=5",
-     "source": "TIKR.com",
-     "date": "2026-12-05T19:58:23Z"
+     "title": "Microsoft pushes Office into AI agent era",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWjFYMDNDRmoyZGxkaU1XRWl6UGVTS2hraUlZbVJMcXdiSnZFck9BSkZDeWRVX1lPcWFmREVTcjF1S3J6SlotVzVIYUVaTHVRNHk1Uk1iZG5WRGswTEdjZmttaGx6d3QtMlZxOEJBdWJlMm9va0lpNWlIM2RlR1BfVnV5SGNsYnNmd1dFbzNqaEs?oc=5",
+     "source": "Bangkok Post",
+     "date": "2026-12-06T07:03:00Z"
     },
     {
-     "title": "Microsoft ended or curtailed six products and services in 2026",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNREY4WjVTYUV0ZEVLVHNISm85YkM1RDFMNHMyNFpodGowV0NfQXhFNDdIeVJnRUV0M3RpRTlXWlBfcGVaWEoxWTA4c0RDZXpGejJ0Yy15SnFHSDI3cXgtV3dpQ2RtOU9CbW5jcjduSzlrbFN0NVJVWkNEdzFsakhwZV9pZw?oc=5",
-     "source": "Dukagjini - Lajmet e fundit",
-     "date": "2026-12-05T19:42:38Z"
+     "title": "Liberty to sell major South African shopping malls, and Microsoft’s worst week in over 6 years",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanpxMmlGazJpLTROaEdndERWMjlDRUVQcnpKaW5fNy1SM2pGazJCSnFGZW1NSGFKbkV0dV9vb1VPWEI0Y2hlaExRN05uY0JmS0ZrMWdHY1kzbHRwZVoyaWZIOWN5STZ6anhpV3JJU0JMdFlMa05wZkhNdkVHMThKSUo4RTB6bkt4c1UxLUVsZ1JKd2RpNU82OFZ3d2xvQVRTRlk2eHYxeTJWdW5fcG5IaktoM2YyVkxFQjd4VnhHXzFTRm5taWNVdVNfUmg4bDdK?oc=5",
+     "source": "Daily Investor",
+     "date": "2026-12-06T07:00:00Z"
     },
     {
-     "title": "Bing Puts Sponsored Product Carousels Inside AI Overviews",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TOTdWbnNuc2lzRzdpeVlnTmRjQWowMHh6cmF1MVUwRVdDTDE5ZHo1dFZ0SnNqRlpqZWlvbllaOWNxY3ZjSjBvN0RLU3R4Nzc0d05HdFBrNk80ODZBd2NkS0kxY2FEWDJINjBSZWVNcEFnYWs?oc=5",
-     "source": "https://www.thekeyword.co/",
-     "date": "2026-12-05T19:40:40Z"
+     "title": "New Outlook finally has a unified inbox as Microsoft pushes you off Outlook Classic, but I tried it and you can't easily tell which account an email came from",
+     "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQVjZiOWFMY0FqSl9SZFBtVE94cm9UZE9EeHdnSndiMVlIeVJqRkhMYWpBR3N3T1hVU2tyV25PV1ZDX011ZXN3QlloT0p0Q0pmcDA3RFF2aWQ3amlZZ095bHBLU01qZ2YxMjhCdVRBTFBsVE9WUlNrYWtsd3pMY3ZWZktVeFZEaTVySExEaGxXZEdnUnRGTjVkbGdGWmhLcmlRT0wxbWpkbXNwSjQtbzRzTUpDRWltSFJaNnlYMEZfV043M1BGcFMyUldObW5HcE40TG50djBkQTZjUERLRy1ZQ21odnowUUJCempfM3RlQmpaXy1pdXVvNkxIazAzMlFvckdVZGVXd3I3VHZsd1dmaldPb0xYN3hJeFJIMjBpNzhxSFh3?oc=5",
+     "source": "Windows Latest",
+     "date": "2026-12-06T06:26:52Z"
     },
     {
-     "title": "6 Products And Services Microsoft Discontinued In 2026",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUG11WnJEOWQySGd0Q0FLUUl5Z0RZaUdtLWs5ZXA3cDNzVDJtMHJ4VF9TZEUyTU5sdjJVeERJUDgzNFhob1ZUek1ldDdGdXlCcXFFb1pycWtfUWpiZFVlbmQ4Y25oeWR3NnZ5cVdrWFlPZXVKRjZaLWhMYnlDdXAxbkRjUjU0Zw?oc=5",
-     "source": "Engadget",
-     "date": "2026-12-05T18:45:00Z"
+     "title": "Sarasota’s Microsoft Bill Has Climbed 39% Since Commissioners Last Looked",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSG1nbklweG5WZjNoMl9tNE5ZenFhdzJwUmhvZndIME1sN1lJZ1JpRldoRTAzSGszQUdCX1I0WWNfdU5RUDF0S2VEdGF5UUtmQkp3VFhCemFFSjhkcEFJT3pfcER4aU83dWdmTmwwRVpoYjZCVUlNOTRvb05xekZrYlVNYkpuZkhnZmFtVU1iZmxNS25UTnJZ?oc=5",
+     "source": "Longboat Key News",
+     "date": "2026-12-06T05:32:18Z"
     },
     {
-     "title": "Nous Research says Hermes Enterprise is clocking in on Microsoft Teams and Azure",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5XM2JmMHREblpQWFREUFhXUDJZVGlxUDExMk5UME1OTEVLOEpmcWNtQ0hHSG9wNUtBM3hpa2JWZW1Wdw?oc=5",
-     "source": "Digg",
-     "date": "2026-12-05T18:24:23Z"
+     "title": "Microsoft Edge to stop trusting certificates with ECDSA P-256 CA keys by March 15, 2027",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcHdPbTNNTlBLYUtYanpscmNMX0lxWHhEVXV4T01tTWpvald4QWVHWG5DRU9lRlJKeDRMT0hJd3JPN1E5QjZKZ3V1M2ZyZVZxSVZnVjd4RnE1dkQ2bkZSSXJmVE1hTXZBQVNDcFYxcFg4OC1ONmtnWm1DczBRVXhWS2Vn?oc=5",
+     "source": "Mezha.net",
+     "date": "2026-12-06T05:31:55Z"
     },
     {
-     "title": "Microsoft's AI ambitions are costing these families their sleep, lawsuit claims",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPM1huZnRtYzF1ei1fVkJla2VBRmlkbUpJRnYzNGkyZTU0YkxIaHpLZ2RRUXBMSFJSSHcySUh1QnRmcFZmQ1lTTFEwSlA5UUFuY3RuTWtoMDNOUllSUzNQenZfWnRwdlBMdWhYSlRLUlJnWDhaUUVaZnU5a2t3VlMzZERaRGJ3U2tOMERtM1RKbkNieXR2bTFZQzN2QmE5R2daYlRLZ014bk5Iajc4TGFKLXdIbHk5MXZJQTNvNU5tckg?oc=5",
-     "source": "Notebookcheck",
-     "date": "2026-12-05T18:24:00Z"
+     "title": "O'Leary's 5% Rule Meets the S&P 500: Apple, Nvidia and Microsoft Each Breach the Cap in a $1 Million Retirement Account",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzX0Z6amJKUmpXU3huX3RFamZLTmtPNmhTUmh3MnR2eDNFdWZOQWd5T293MnZwVzRYZjY5SC1hSTVBMnBBYm5oemZNN1diMVZCeF9VdXNkaTJDOEIyMDRXTjFqY1hMQVViT1VmV0hjUVBLdlBwR3c?oc=5",
+     "source": "BigGo Finance",
+     "date": "2026-12-06T05:05:00Z"
     },
     {
-     "title": "Carnell Tate's Biggest Catches vs. Jaguars | Film Review powered by Microsoft Surface",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbm0tTDdRbWk3M0pHRmJjdWx5ZHRoQTMtbVhFM25lUURCakZDNU42d0psd090cG9OOVV1UzZIbVl1dDhMQWo0bjJrVmhwYU9ZVU8xVmMtTTNSLTdyQ0p6dnFMc0ZRRGtMMkl1X0dQX1J3aDVSZ29HTWtMRmZFZVpwZnRoZ0NFU0M1MUwwNjdBVzhLSWZTR0llZGFkVk01c0hid1hXWVhGWkhkTUF6RHpUb1FWUXUtaE5naFQyWA?oc=5",
-     "source": "Tennessee Titans",
-     "date": "2026-12-05T18:03:50Z"
+     "title": "Google and Microsoft Outage: 74 Countries, $7B Hit",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdFBuREM3SWctQnd4cmRkYWlwdW5oN0RCVW5mMDFJXzFjNGFTNlpxQ2ZaVll4bV9WYzBrNS1jakk1VjVyNUt2VFVxR0o1MVpENVV4MHpvd0xjQkRZcGsxY1JYN2NJTFBkWmg4RU1Ca3pET0JsaU1GOThwcUJWRW0ydWVmUlJLNmQxbnhpUGZ6NA?oc=5",
+     "source": "shattered.io",
+     "date": "2026-12-06T05:04:23Z"
     },
     {
-     "title": "Now Airmen, Guardians, Civilians Can Access Microsoft 365 on Personal Phones",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQREkzU2w3cThYc3ZGWmZORWhPUUF3eDZvU3NjQXRlb1pMb3ZlQUI4WjMzOHlCQWlxQ1hiaWFCTktVdzZhZW0xNlp6bnAyZGFHb3pCM2M2ZEdJOWFOYUF3bERCck5raElJYkNlTXUzU1lEZUFSLVhtRW1TVEtTQk5Kc2dzUUlPMlQ2QjR3bC1CN3NwQWdvemt6VjRHLVVGZjd1RXc?oc=5",
-     "source": "Air & Space Forces Magazine",
-     "date": "2026-12-05T17:43:46Z"
+     "title": "Microsoft's 60,000 employee buyout nears deadline",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbXFuSC1HbUpOWTVhcUxBZnVfb3ZLYUFPbU1nUldUdGJ0dGU4T2w5eXNaNUhuZEIxdk5iWE04ZGVYbnM2a3p5dXE3enk2bUJ2NVd3YUMtMjRPWnRfQTExNjZ6NkRIdWY4bHZWSzVuR0xYaDdpX2NvOUNsU2xaenlFd0tGQlhPcjc3dHRrZnc1NFpFTlI2SVVN?oc=5",
+     "source": "Inshorts",
+     "date": "2026-12-06T04:45:46Z"
     }
    ]
   },
@@ -257,6 +257,24 @@
    "id": "markets",
    "title": "Business",
    "items": [
+    {
+     "title": "Two British men freed after 18 years in Dubai prison",
+     "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T07:34:17Z"
+    },
+    {
+     "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+     "link": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T07:30:21Z"
+    },
+    {
+     "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+     "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-06T01:04:36Z"
+    },
     {
      "title": "Do you need a back-up bank account? Why millions of people already have one",
      "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
@@ -276,16 +294,22 @@
      "date": "2026-12-05T12:20:06Z"
     },
     {
+     "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+     "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC",
+     "date": "2026-12-05T10:59:40Z"
+    },
+    {
      "title": "Thousands of toys on offer from £1 at charity sale",
      "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
      "date": "2026-12-05T07:16:33Z"
     },
     {
-     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-     "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+     "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+     "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "date": "2026-12-05T02:34:15Z"
+     "date": "2026-12-05T03:44:06Z"
     },
     {
      "title": "The biggest revelations of Jensen Huang's week in Washington",
@@ -352,30 +376,6 @@
      "link": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
      "date": "2026-12-04T12:37:44Z"
-    },
-    {
-     "title": "OECD upgrades UK growth outlook but says inflation risks remain",
-     "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-04T12:17:21Z"
-    },
-    {
-     "title": "Bitcoin hits two-year low over AI encryption fears",
-     "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-04T10:09:32Z"
-    },
-    {
-     "title": "Who are the winners and losers from the Scottish Budget?",
-     "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-04T06:26:00Z"
-    },
-    {
-     "title": "Number of billionaires hits record high, banking giant says",
-     "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC",
-     "date": "2026-12-04T01:51:56Z"
     }
    ]
   },
@@ -387,7 +387,7 @@
      "title": "Hits, misses and hidden gems - the games that made 2026",
      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
      "source": "BBC",
-     "date": "2026-12-06T00:37:46Z"
+     "date": "2026-12-06T10:17:43Z"
     },
     {
      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
@@ -510,6 +510,12 @@
    "title": "iPhone",
    "items": [
     {
+     "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
+     "link": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/",
+     "source": "9to5Mac",
+     "date": "2026-12-05T20:30:00Z"
+    },
+    {
      "title": "HomeView is great, but its widgets have room for improvement",
      "link": "https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/",
      "source": "9to5Mac",
@@ -540,7 +546,7 @@
      "date": "2026-12-05T14:10:16Z"
     },
     {
-     "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
+     "title": "Weekend Apple deals: AirPods 5 $89 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
      "link": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
      "source": "9to5Mac",
      "date": "2026-12-05T12:47:10Z"
@@ -622,12 +628,6 @@
      "link": "https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more/",
      "source": "9to5Mac",
      "date": "2026-12-04T18:36:59Z"
-    },
-    {
-     "title": "AirPods Pro 4: Four new features coming next year",
-     "link": "https://9to5mac.com/2026/12/04/airpods-pro-4-four-new-features-coming-next-year/",
-     "source": "9to5Mac",
-     "date": "2026-12-04T16:42:01Z"
     }
    ]
   },
@@ -654,18 +654,6 @@
      "date": "2026-11-18T19:00:00Z"
     },
     {
-     "title": "Copilot at Microsoft Ignite: Expanding what’s possible with intelligence built for work",
-     "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/17/copilot-at-microsoft-ignite-expanding-whats-possible-with-intelligence-built-for-work/",
-     "source": "Microsoft 365 Blog",
-     "date": "2026-11-17T18:05:00Z"
-    },
-    {
-     "title": "What AI at work really costs",
-     "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/16/what-ai-at-work-really-costs/",
-     "source": "Microsoft 365 Blog",
-     "date": "2026-11-16T16:00:00Z"
-    },
-    {
      "title": "Act faster: hourly alerts for your critical flows, apps, and agents",
      "link": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/11/act-faster-hourly-alerts-for-your-critical-flows-apps-and-agents/",
      "source": "Power Platform Blog",
@@ -690,12 +678,6 @@
      "date": "2026-11-06T17:26:59Z"
     },
     {
-     "title": "Bringing Claude models in Microsoft Copilot into the EU Data Boundary",
-     "link": "https://www.microsoft.com/en-us/copilot/blog/2026/11/05/bringing-claude-models-in-microsoft-copilot-into-the-eu-data-boundary/",
-     "source": "Microsoft 365 Blog",
-     "date": "2026-11-05T16:00:00Z"
-    },
-    {
      "title": "Dataverse goes where you build: Copilot Cowork, coding agents and n8n",
      "link": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/02/dataverse-for-coding-agents-n8n-copilot-cowork/",
      "source": "Power Platform Blog",
@@ -708,12 +690,6 @@
      "date": "2026-10-29T16:30:00Z"
     },
     {
-     "title": "Microsoft Copilot for finance: Purpose-built for the way finance teams work",
-     "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/29/microsoft-copilot-for-finance-purpose-built-for-the-way-finance-teams-work/",
-     "source": "Microsoft 365 Blog",
-     "date": "2026-10-29T15:00:00Z"
-    },
-    {
      "title": "From one prompt to a governed Dataverse app: the Dataverse plugin lands in Copilot Cowork",
      "link": "https://www.microsoft.com/en-us/power-platform/blog/2026/10/28/dataverse-plugin-copilot-cowork/",
      "source": "Power Platform Blog",
@@ -724,12 +700,6 @@
      "link": "https://www.microsoft.com/en-us/copilot/blog/2026/10/27/the-ai-advantage-your-company-can-keep/",
      "source": "Microsoft 365 Blog",
      "date": "2026-10-27T16:00:00Z"
-    },
-    {
-     "title": "Introducing Microsoft Copilot for legal",
-     "link": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/introducing-microsoft-copilot-for-legal/4564246",
-     "source": "Microsoft 365 Blog",
-     "date": "2026-10-23T15:00:00Z"
     },
     {
      "title": "Bringing CRM into the flow of work and agents into business process for sales and service teams",
@@ -754,6 +724,36 @@
      "link": "https://www.microsoft.com/en-us/microsoft-cloud/blog/us-government/2026/09/15/introducing-microsoft-365-g7-intelligence-trust-for-the-mission-ahead/",
      "source": "Microsoft 365 Blog",
      "date": "2026-09-15T15:00:00Z"
+    },
+    {
+     "title": "ESPC 2026 is coming to Amsterdam: Bringing Microsoft and the community together",
+     "link": "https://www.microsoft.com/en-us/copilot/blog/2026/09/10/espc-2026-is-coming-to-amsterdam-bringing-microsoft-and-the-community-together/",
+     "source": "Microsoft 365 Blog",
+     "date": "2026-09-10T16:00:00Z"
+    },
+    {
+     "title": "Build apps in Copilot Cowork and Copilot Studio",
+     "link": "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/build-apps-in-copilot-cowork-and-copilot-studio/",
+     "source": "Microsoft 365 Blog",
+     "date": "2026-09-10T15:00:00Z"
+    },
+    {
+     "title": "PPCC 2026: Bringing AI and your business processes together",
+     "link": "https://www.microsoft.com/en-us/copilot/blog/2026/09/03/ppcc-2026-bringing-ai-and-your-business-processes-together/",
+     "source": "Microsoft 365 Blog",
+     "date": "2026-09-03T15:00:00Z"
+    },
+    {
+     "title": "The next measure of AI momentum is work transformed",
+     "link": "https://www.microsoft.com/en-us/copilot/blog/2026/07/30/the-next-measure-of-ai-momentum-is-work-transformed/",
+     "source": "Microsoft 365 Blog",
+     "date": "2026-07-30T13:00:00Z"
+    },
+    {
+     "title": "Copilot in Excel: Built for the era of Frontier Finance",
+     "link": "https://www.microsoft.com/en-us/copilot/blog/2026/06/25/copilot-in-excel-built-for-the-era-of-frontier-finance/",
+     "source": "Microsoft 365 Blog",
+     "date": "2026-06-25T13:00:00Z"
     }
    ]
   },
@@ -762,124 +762,124 @@
    "title": "AI Tools",
    "items": [
     {
-     "title": "OpenSim viewer developers show moving water, VR, and new graphics engines",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNd21fVERwLUdvTU0wNVg4bjBPSW9sQUtJUEw3bkd2azJLd2FWNW50WXpZLUt6ZDFUZDZpWHhQYmwweURzS0hwazFHWnB0UTJ5WmhQQWpQRG9tcU5XMmhBQlpabDlLM0prQ3RJajhuVm5iYVluSVVNSmZkZnZYbGR1QXJJblc2VDV2OEU2STFPN2pRaWFGQl9zbTZpTGt4OFhsQTRmbE5WSjVNV2NfTXA4?oc=5",
-     "source": "Hypergrid Business",
-     "date": "2026-12-06T02:14:47Z"
+     "title": "Microsoft Copilot Flaws Could Have Exposed Confidential Enterprise Data",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92UnNuZGgtanRpbWRBV0NBZS0xeVNlZkNIRVdxWHF2eENyTFBIcmdlLU0zaEUyTjEzeGl4cHp0bjIyaS1CRFdRakYtWHV3UDdPdmFPSlByU2ZfRWFVdjhrUW9HazFKcWY2anctYk5TRkJtVXJpQkhUYTRn?oc=5",
+     "source": "The 420.in",
+     "date": "2026-12-06T10:21:07Z"
     },
     {
-     "title": "Claude vs ChatGPT on Receipts: 12 Steps, 65 Min",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc2xaZnVoZVJyZnZHVTlBbmtrazg1cy10UnJIY2FfR3VkLWs4WDRJY2RJd1JLRERIUnNzenk3VWk2Z0tTT1hXWFdET3htaVRKZkEtUUtGcnR1bGdUMFppMUVXQVd4OFlVajRnaGJPWGp0ZFBSZWNTVHAzOHotSUt1U3hvQQ?oc=5",
-     "source": "shattered.io",
-     "date": "2026-12-06T01:43:56Z"
+     "title": "Google Pixel 10 to Roll Out Screen Automation in Pixel Drop",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZWxsLTJIRHZZYmI1Y19qRzEwdDc4SHBWM0pWVzFrSFRiMC1UdU92U0dPMXZRUDllZ3pRQ1BLcDJKSVdLbXh2c0dHTEpLYzlsRGRfYkRyT2FfSXZMa0ZrR3NicnBBRkI5Zld5ZUhoejNRSUhBODBHMFNqM0tnZzM4RQ?oc=5",
+     "source": "jetstream.blog",
+     "date": "2026-12-06T09:37:22Z"
     },
     {
-     "title": "Gemini Horoscope Today, December 6, 2026: Will Maintain Communication, Will Act with Caution",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUEl1bWtfbjA4R1NBeVpnYk95RUFnUzJTdnJhQWRIUDFFNGd3am9KNUpqeG1nR2p1dURVZ3NyMThJYUxzbUpPZGdHS0kxaTlISS0tanR0X2JGWWxQckJ6bWFOWEJROExkNUk2UWRCclNpdDd2czRzWjAwbWtwck1mWVgteUIwZkk5UU0wdmhLc0Utd1BkTEttM0dBWi1VVm9XUWczaFFPQmhKZGNhQ3ZfaDJxaTBLdXBCSFFDN0hKWG1tTzVuWGhiU19aajBxV0pCVkp5RDNfYnpoVXRGU25LWktUVm50THpPTDN3VURtZThoZ3R6dDdoR3daVmfSAYICQVVfeXFMT2ViMEd5OUhBN0JuYjJHWUJiZ1NUMzgzeHhLbmdfSF91aUhQZ282Q0I0NEN5TUcwMFVEdnFRVTZFVXhCa3N1bTBTZk1icDVVU1pKZGNrS1Z0clJQdmlDbERJZjVMMVpKNU5FN2VNQVdsdF9VdWIzNEVDTGt0ak1yRlhWUHJpQ1g0RFpHOTl6MEgzbUFhOW5KSkZvZXdic3lFbWl4Z1VmWjk3Y1BTSXdyNERpQWxpRERHWHZRWnNLVE9pRXZaSG0tVm9hdEkzRlhzNFgya09aYmFZcE5kMEhMMUNsUkNMMkJNdkJabFVkRE9BSkpIa3NCY1VHcXcxdEFJZ05n?oc=5",
-     "source": "India Today",
-     "date": "2026-12-06T01:33:00Z"
+     "title": "AI Tool Uncovers Previously Undetected Features of Cancerous Tumors",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjI1QXBXeWtveEU0MXcyR3g3NDNXUmRLaHd1Nlp3X3llUVU1b3Z4eXpHakZaWU1aNFVRYXptN1kxVEpvbFU3YzlzbC0xR1JRRE9oZVo2dGtUS1FPUUV5TklsaDVfQkgxbHFYZjRMeURXdE1zZHRmLTR1WkdWeVBoRnNQXzBKWkV3WmdLQkN3dGgtLVFjYWtKVzlGQk5vVlNxOE9MdzZraTQ?oc=5",
+     "source": "Fana News -",
+     "date": "2026-12-06T09:34:57Z"
     },
     {
-     "title": "Google Antigravity resets Gemini quota & upgrades remote agents, now has 5M users",
-     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zUGFiVTBidUphSlRtOG9LSXY0cUd0bWVPSDRqMUU5dXQ4SnE4bWVvb0pWdjA0WUpFNnlEdGxDYUxhbmhtSnYxSjhabzRZeWZNNWxlZF9tVVhzTjdIMnByUHE4S3EyMVdoeXdENTZvcGZRWk5zbHMxaQ?oc=5",
-     "source": "9to5Google",
-     "date": "2026-12-06T01:32:00Z"
-    },
-    {
-     "title": "Developer says Claude agents wrote 259,000-line Rust OS vibeOS in 4 days",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQmY1VUo3d29zd1JDblNlNDdtYTNpb0xsaFJCTWtlLTgwX2l2ZS1Pazl0R3VjNkU4NngxcUpnWk1uQVhBelkzNGpYTEUwWjBLeDJKZGNrbDUxbjJwZWdkNnNNekJ3NDRNcWM5LXRibnhnTTN0SEROTlgtYkVMbGZ3WjZfRlplM1RGSGNXQ0wtWkVCS3pLRHVr?oc=5",
+     "title": "Google DeepMind posts thousands of Gemini 4 Lean versions of math papers",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZGYyUnZLMkxSdnJOc3BTb0t4SVZKRWRMUi1aRWwzMU9wbVJpWHgyR2xJSjQ5WDZVT2hIeklvOU1KSDJrT0JNTUEtc0NGN1NrZlJtVC1zYldyaXZaTjBSTHVhRHdNMW1janBuY2V1V0U4WDNKUWxLQVI5MGNvc1FkY19ZdTl1VkNzN3ZhQzJId0FqZVNMaVBBYg?oc=5",
      "source": "MLQ.ai",
-     "date": "2026-12-06T01:31:56Z"
+     "date": "2026-12-06T09:27:06Z"
     },
     {
-     "title": "Epic CEO Praises Google Gemini 4 Neon for Advanced Reasoning",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yak00S2RqV2o5YVJCQ0VnaVp3SUdobHFRRlRaWUxoWnp5QkM4aEpDV2llMEI5Q2dKSjFyb1RORVF4SzVpUEt2d3k3eXp6SURMNEg2MGQyVGd3dnI2Wk9CbQ?oc=5",
-     "source": "cwibc.co.id",
-     "date": "2026-12-06T01:04:47Z"
-    },
-    {
-     "title": "An Australian family business used ChatGPT to challenge the seizure of A$80,000 worth of fireworks; the c",
-     "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxNWjV3Ylg5bDNvazctbVdxcWtJRWkzRnRtWDZ1djRfdWJ5MmZtVGU5M1RCajdyM18tQzFRWnZvNXdhR0o0Y1FJN3R1dkVCN0NLSjFRMURtZTBVMlduakZIWkpQQ0RNWDd0RTFDSWgtTG5XclVyTDhhcHVsTF9qTEpVbWc2ZmQxNXEza2ZON1AtYmkzb1cxZEtWSlNmUHhJUHB1SFJCN29mU0lNUmFUSzdZYlU4djlMUjlzQ3RJRHpmV1pEN2V4NFlDSjZSeVl4UjMzS1pkU2lrNi1aRTVBTnQ3dE5GdkF6NTJyODlrbVVyaFVCdmN1ZHh4VERCUjRZUFdQTDA5MGVDcV9pYmhGeFR0c0VabEJiOGp2TlFBS0thdVFQVXV5MWU2Z2gwWWplUHdiYzNqdzBqQWNYYkx3Y3R0RWhIdjYyM19rUk90TGQwN1ZfQkhZbmtvZjZQUmM2NWxmSG94YkNQX0x4ZDVULUpacGVhVWpUZ0cwNW5qeU1XQ3RtdmREQTdjdXQyV3FjZ0xYZ0xfTEI5NTdyZ1JDN2diOEhIRzZHWXI2U2w4dV95Vklid9IBtwNBVV95cUxQcWZ5UzZSN1BqRk5NSUV4cEFnLVBBbG85VWZtSS1sTVhKcVFNd3lhWG5kaTZvWWFCZGpFS0tHM1FJTVBhVG9FZkk3MnA4QTlwSzhxLVUzYnpnUXVmMGd4NTBEY1NhTDBJWEtZclR5WHVxV19tdVp2ZFJpM1ZBbEM5WHZvbFczRGNuMnBfaGtiUGp1R1ZUMmRfNFFOSW91cURwa2d1cm52ZmFodk5nWFV1d2VlQ2VMckVWS181SWVkSEhwVGNJR2ZmTUZUbmJkb2dOZW9xZnlDRHQ2Q212MnBodERHQ3JkWWo4RmRXOWl5TW9yNkZ0bDJhWXlfVmxPZEJDUTBUbWlydkNuX0tCUmQyckdWMS15a2prVXg3Mk55VC0yLUJ2b09VcXJ4VEpnall4dEZrdkNkc2hTUmFLQ29RNmhGRmctbjJsNV8ySzdtWEZjQ2xrWWRDdnVDdVVTYklxQVBMWWlfREpERV9aMnpEX0ZQbDRQSk9IVHR2MWlEOENCenJObGl4WFVjV2NtZnFBQUV6WGtaaXUtcWtFWW1SY29TcDBDdUYxUmQ4WmFTa1dTVzhjNXRR?oc=5",
-     "source": "The Times of India",
-     "date": "2026-12-06T00:28:00Z"
-    },
-    {
-     "title": "Gemini Horoscope Today: December 6, 2026",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hNTZNVzJJMXFVdmNhY0x0cnoyUkk3ZE5odjZhOWZKdEVFQzhXanhtUk9nb3ZwbkVJZFJVLXBZTkJsWnhudGtBX3A5T0FQUVdMTzItTEV6elNSSERLYmx4LWRrRjgxX2FxN3ZOX1c3UUUzVkJwTHc?oc=5",
-     "source": "Vogue India",
-     "date": "2026-12-06T00:20:00Z"
-    },
-    {
-     "title": "I connected Claude with these apps; my Android phone became smarter overnight",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWNVMFFfQVVzVlBzUDc2S0Z1RUpfUV9CdjZkRlB2ZGVzaUdwWGtCSlMxaFZFZFRHSklqRlVvTkp0b3hKb0hRSVV2NjA4VnhzUzhEb2lnT2NfcldNamFUX1ZVXzlhWnJraUhRc0VIa2pCOG14RUs1NUJyTmxrNTVMQlJ3TDJtZ3R2b3NweXBUamxRZEI5RG5TRmJCb05qT014cVBRTi03U1Q?oc=5",
-     "source": "Android Police",
-     "date": "2026-12-06T00:00:00Z"
-    },
-    {
-     "title": "Tumbler Ridge shooter's ChatGPT logs will not be secret after California judge rules against Open AI",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ3h4QUZ1LS1LTVE3QzM5VGJINzJNYlVlMWFUUllpbk1FdVhCcUtyOUs5cEJ3MnNVdmRGRTAtMHpLQ0hrX0VFUmM3bDBRcjQ5eFJlZzc1SFlTbWhiNmlMUi15c3RWTVp4TXFibENHZ19UTTVyYW5jV0tJeHBSWFo4SmhqRmk0RU5DWFI5OF8zWHl1RS1WeEtMZzBVbnhCYzB4TmFJNkN4TE5NUQ?oc=5",
-     "source": "Vancouver Sun",
-     "date": "2026-12-05T23:51:49Z"
-    },
-    {
-     "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
-     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdzlwLU1aSmJqaEdWT0J4b2NtSFBLSWV3cTBNSHB6SEZkcnJrOU5nUlBJVjJKRFkwTWpCUjZ2VkZUWU1PWmY1b2I3OVhWUENxQ0dpVHF3NWxqUE8zMkpaa1lXczN4VkxTYnc5cnBKcXlUVWFsLVlRVzNmdC04TTV1ZlNOeV82QmhvTEw2YlhHTEpYSWJZWDZlX2xnb0ZYUkhKcnAyV1psZ1diYW9EZTVjZVhEZG0wb2cwbHB4MmVn?oc=5",
-     "source": "CBC",
-     "date": "2026-12-05T23:34:40Z"
-    },
-    {
-     "title": "Security researcher reveals unpatched Claude exploits amid Anthropic IPO silence",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQdIBzgFBVV95cUxPVjlqR2NaMVdmSUxuTTRNeElBbFk1Qmd3bndYd0NsNUx4N3JVZ0w3NVBxc28yaFczSW9tSXh4cWx4Wi0wUlJNRWdfUmE1UnlIYXJBUFh0LVU2dkppNlB5WXNMVUs2R256N1BUT1lwd3lBdUUxLXZpTURidUZBbnpBVklkYi1FX09jSk01YnpXMzV3RHlZdXI2REpWM2NBVFhROWJhLVowS3BMNFEzS1VHVEV4Q19ZdDlBYk03dGJlNWtBb25oZ1Qta20xVHNjQQ?oc=5",
-     "source": "TechGig",
-     "date": "2026-12-05T23:25:40Z"
-    },
-    {
-     "title": "Sundar Pichai cheers Antigravity’s Gemini quota reset announcement—with four exclamation marks",
-     "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBrWTVGcGRmNWFGYURpcDlNWkpfanlaN0hMZ3RHM2R4X2g1dHFHMjZUWktTdnUzdEIwd1N4NHVxSDNQdw?oc=5",
-     "source": "Digg",
-     "date": "2026-12-05T23:02:33Z"
-    },
-    {
-     "title": "I send files, check speeds and browse the web on my Android TV now; these 5 apps make it possible",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdkFtVi1TV0tjT1dYVXpoT2xTYnB5UzByZDlSV0F5VDIxeThJTjhfSjFpei1vUk8wcVYweW9TeDFpcDNRQjhhRFB4aEZ6bGVxTmotNDNtdjJUcTBmTXFXQjZuS2MyYkhaREppbVNfN0FZT0NBRGJZLW5hdmxxVnVLR0huRGt6RVE?oc=5",
-     "source": "Android Police",
-     "date": "2026-12-05T23:00:10Z"
-    },
-    {
-     "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-     "source": "The Verge",
-     "date": "2026-12-05T22:46:47Z"
-    },
-    {
-     "title": "Impressionist master Claude Monet remembered 100 years after his death",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QSC1zcERyOGtJU2V5M0o5WGtlN19QY2ZXOGxHR1pXYUZaMlhDbldBZ2lzVWFHRngzMVB1RFVLa0JreE5VeXp4RnR5Y1JfSWI0SDVHdDlXOEFNQlZSMWFnS25HTmFqMnM?oc=5",
-     "source": "Reuters",
-     "date": "2026-12-05T22:18:45Z"
-    },
-    {
-     "title": "Claude Monet: A Giant Who Passed Away 100 Years Ago",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWmYyUGtsdmNOb0tlV2xkVWprTW5leXFwNlZzMUJnZDNkN29QV3F2LU1uOFk3ZEdJRkhYNEs2UUZIUTd5VXprWDFFeFJvdEFoRUp2WnFpNS1tVm1iRF9WVTNheGU4Z3l5NHlIMVZuYXVPaGR0Yl9TbDNuU0JIbHR6ZDZNb0UtV0ZiMkpwQ1JZd3JwV3ZrYl84akpNZmdPQQ?oc=5",
-     "source": "HelloMonaco",
-     "date": "2026-12-05T22:07:30Z"
-    },
-    {
-     "title": "OpenAI faces revived Raw Story suit over articles copied for ChatGPT",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZEY2ckNleVR2UGx3S2lJaHhON0xwbTdUMnhxeWhqVnJOYWR2SnRFMDJaWWVxWFQ2dk1ZNTJVLXVOb0dWY1F2eFBFMXJoTV90M1hmRFRRMTZSQ18tOC1nem9XYzZwNW14UjZnTzlUSU9qRWZhZ1k2QWloOHdPTmVRM2wwV01qNjJubUg5cW93OA?oc=5",
-     "source": "PPC Land",
-     "date": "2026-12-05T22:07:30Z"
-    },
-    {
-     "title": "Copilot Business Without Microsoft 365: US Terms",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUE53YXpoT1c3VkxjSzlxQzVNUzFSNkVkcFh6OVJyV0FVWW0yMUcyaUE5UzdUVjd2bzRobklsaXA2eFRhZ0x2VmhLNFFjZjRHUkZtZGdwNm1OdnBoT09VdTdHbDMyRnFvOXpkLVVfVGdaRjdMZU9fTmQtMlNmM0JENWFucHNPN3l6VFBrVTZmU3E4MUoz?oc=5",
+     "title": "Tumbler Ridge ChatGPT logs ruling and redactions",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPV1NMWXo2c3VodGExc3F2SFVvemxkZ3dxc0Nmc2lvV2xEWWZOTW1HZjNwSFdSZTJwZlhLUVRMSk40N0t5c2pUb0FjdGNyQnFCV2YxYmY1UlhDelRnQlIyZ2oyZDY4N3JQTjVhQUpCYndzNEdjTnFGOG5iaEZXTVhEcnJweVFGcGpJYVVlVnVoZEN2ak9JSlBLZ3Q4MGhWX2lpYmdSblNR?oc=5",
      "source": "NeoTeo",
-     "date": "2026-12-05T22:03:53Z"
+     "date": "2026-12-06T09:14:09Z"
     },
     {
-     "title": "This open source app blocker uses Gemini to make me actually do the task before unlocking TikTok",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Hb0RpZnppVWRPbGtyam5ycGNJd2NaNDdkV2l4eGMyN2R1NnZiWHRGY29Qb2Y3Nm5zdVBuYWFMLTJGWnUzdW9rZUQycHVIbTZtM05WU040S1h2QnBSVzJkelFwQklxQmdDX1ZQdWlfMHZ4WFJBUk1v?oc=5",
-     "source": "Android Police",
-     "date": "2026-12-05T22:00:10Z"
+     "title": "Claude MCP safeguards: Draper Associates’ account",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc2VpUGhYU1JOT1cyV3ZZVVdLd1dMem9SVzREVVUwUWticGVFTmROYXoxRHk1OEZ4TWFXaHBqZmtmX0NZYjdvQll5ZmJETW5Ya29nOG15d0JlTG05ZW5YRXhhZDhGZlRJSjcyMGV3TExiMjloOVRxVk1WaE5EYkkxMGdvOG9FalBGeGJ2V2RtelZWQWRiZkxuN2J2bWRfRGpNRnk0VzZuR3JULU0?oc=5",
+     "source": "NeoTeo",
+     "date": "2026-12-06T09:04:08Z"
+    },
+    {
+     "title": "Gemini 4 Neon ECI 172: Second of 248 Tracked Models",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tcHhiNDlzSGZpczZ1dGpSMW55RXphMkJtTFI1elpWNVhjSzNzcFlzV09PT0ZoRUpaeVgxekNLWUtSZE5WN3pCcnVQaTQtUnBUYk02V1dveFJlV1I0SUNpMTAxQlR6ajlSN3NhT0loeXNEdE1PenVNdA?oc=5",
+     "source": "OrcaRouter",
+     "date": "2026-12-06T08:39:22Z"
+    },
+    {
+     "title": "Employers ranked AI tool skills last of 8 in a Gallup survey of 2,500 hiring managers. Communication came first, at 83%",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPalpSM0NnNzhtNTNEbjcyX3FicUd5ZEdYaUZJWEkzaFZnRU1XOGNlMHNIR21VcENLX2lFOEstMzNySXdBY1EzajZ0eUUtaVVzaHhQV0FFOV90Z3Awdkc2cVVRMTNwcF9YbVBWVk5vMmxwTEZ0N1JOY0QxTVBhUF8tYktvMldQeWxwU1ZVcW1GUG5uRzBU?oc=5",
+     "source": "Fortune",
+     "date": "2026-12-06T08:30:00Z"
+    },
+    {
+     "title": "ChatGPT Plus just got the AI agent that used to need a $100 Pro plan",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOM2Vjejh1Vm5ObEJ0RjZyUzVka0lTbnU1dGR2anBNN3FwQ2phT2hLY29SUEd5WlZVa2UtdUh5eUk1NUxtX0xEbWpXdGhEV2Q5M0JVeDVMTjFFSVBieVRYR3R4SlBFQXFsbXdNdl94Znl6eVJCbmVfM284RjRrSlhJWEtjWFNaRzY3UVE?oc=5",
+     "source": "Yahoo Tech",
+     "date": "2026-12-06T07:54:00Z"
+    },
+    {
+     "title": "Skype Founder Says Keep AI Under Human Control or Face Extinction",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb1JZRTlHQl9nSWZPQThJb3NrUXIxZkxBaHVXRlpybjFyT0Izb3poLXZxbS1qdlE1M3lKXzVtUEg2dTZIT3RxRW9lQ3Zadm9GaExSdjRXcUdETHlZd0Mzb1MxallPanpUaU84YzFlZzl0MVd3M0xrRUpVT19JQ2xYZmRVQTEwajA?oc=5",
+     "source": "UC Today",
+     "date": "2026-12-06T07:46:12Z"
+    },
+    {
+     "title": "The rules of the machines",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YQ0dVd1pXdVItUXRRR1ZWM1pGdWJWREJXZk1WckRhNWRzaHFwM2NLNWtlQkhQUUpCMEt1ZlNWSzQtNmdBeXktem52SlBub3NsQnpzd3Y3T0VRSXZYV1Fn?oc=5",
+     "source": "The Critic",
+     "date": "2026-12-06T07:36:22Z"
+    },
+    {
+     "title": "ChatGPT Sites Vulnerability Exposed User Identifiers Through Public Certificate Logs",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM1dJSUpTRF9lNWJvNnJEWTNoYzlnaGFtWmdJblNUYVVrX2hkUm1YREk2Y2tHNUx6VndQZXRUbjB2dUF5ZEZmN3I5XzA1eHV4Qkc0X1BPalE1NS02OW9udXV3Q3JzbGRfN1NBeE94R1VDOUFaLVl3Q1liUG1HTGZCYUNYTjdwemY0RmtvWExVQWwzaTJSRUxlT19LTnlLQXJDYWR5SG1QLXJrNVVfQlpNSFBTakRYb0lIdXVfRjBJM2tfQQ?oc=5",
+     "source": "Cybersecurity Insiders",
+     "date": "2026-12-06T07:31:22Z"
+    },
+    {
+     "title": "Google says Antigravity has 5 million weekly users and resets Gemini quotas",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOUh0OVhYNGZ5SFVoUk9NeHB3MEFkekh6a3ZjNlNhZ09xVVU2ZXRwNENvSkFLYmJjUFhyQ0Vmb3p2NUpvT0RmTzNrWjBJTnVPT05ZX3ZROHphdlZSa0xDMjFMSGZTNnF6eTNQNjZsS1hVM0R0Ykxnb3EySndvbmViRVZsQ0VmWmU2VTFsUG1mVnNRalB1Z0xaZkRMcU9PVEtfQTlHSDFB?oc=5",
+     "source": "Startup Fortune",
+     "date": "2026-12-06T07:14:47Z"
+    },
+    {
+     "title": "YouTuber Gave ChatGPT £5,000 ($6,500) at a Car Auction—Every Pick Sold Over Its Max Bid",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVnpEX0N0VEotODRwUTVNZkpKUXhydXVFUWRhazlMVXRxeFduMXhhdGdiQU5zTDdCT2Z4cTFaUEV2dUt2WWZsX3ZoNFNpeS1RdzMyWlhLNDZ1TE1Kc0dXNFFxN0duaHpvQzhCU2RxVzVwUTFXbGQtcDdFN3BhTUJ5azRNRjZBVjk3OHo3V0IzU1UzeUxuN0puZ3M5YUJLdEM3?oc=5",
+     "source": "Yahoo Autos",
+     "date": "2026-12-06T07:10:00Z"
+    },
+    {
+     "title": "Claude AI and the Remarkable Evolution of Design",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZ2lxVURteDhKZk5JNFcxVXkyaUJ4WmRJSW9ZQVpfSnZNb1hZZUVmWTUyaGhJM1ZKWlhoTFZyVVd3YXcxRVlWRHFqc2dFQWN3NV9Ic0p6bU9od2tKRmlsQ092N19tUHZBbEpiTXpLOWdIb1dVMkx4MnFNUkRoaVU?oc=5",
+     "source": "Parametric Architecture",
+     "date": "2026-12-06T07:00:00Z"
+    },
+    {
+     "title": "Artex AI Tool: 5 US Agencies Hit, China Link Unproven",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUFBUUHJzaTlDbjlLZzVfWFh0dW1ybnF1THF6U1dQbHhxZmlmcUNyRHo4QXlsRnNOUTRaWU1FMzQxQ1pOVTdYRFk4dEZ6a3JlRk1QZ095dTdJdERaVUQzLUZHTDJCUlhHUXpKRzBZbFZ6VE5TcktpSzh5RkpUYXB6c2dDRkE3T080VlhCOHl2ZFpXelU?oc=5",
+     "source": "shattered.io",
+     "date": "2026-12-06T06:56:15Z"
+    },
+    {
+     "title": "NGK Stanger Engineer Loses Claim After ChatGPT Statement",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbGFUZ1diWXB1X3ZqOEtvQTFJRGt3dnVCYW03WW9vVHc3MGlFTW1iZzRDcW10UlZnbkIwc0JSODdJdkg3eno4SEtzQjFjOTZiaGpKWU5xbjZ3X1NmTjc3bTJJSHZSdnlYNUlyTGpCLTFlcDlhcUNuNzVJbUxaR0YtMTRXSFFGQkFTTFJPaHdHYw?oc=5",
+     "source": "onnotice.com.au",
+     "date": "2026-12-06T06:30:00Z"
+    },
+    {
+     "title": "Your GP is probably using ChatGPT. The NHS needs to clamp down",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd1NVNkdOVTdvS2pUeDNXeFRuMzVfR2dDSXR6RGVzaEUtaGRaQkc2R19YZzVHRlZSSzFKUHV5NTNfaFFyd0toc3dSQm1fV3I5Mk5iSkhNeVRfSjVoc2tSVWp5SXRzN0h4MzhKc1I5RERzenZkbHJGN2FMS2c0ZnRuLU5pWldtUmM4YmFr?oc=5",
+     "source": "www.lbc.co.uk",
+     "date": "2026-12-06T06:00:00Z"
+    },
+    {
+     "title": "I gave ChatGPT Dots 5 things I've been putting off all year — here's what happened",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQmJwV2ExekhZYjdNUDFFTWItTjN1aHlJdTBZbC1KMElNS2Q5QXBPb0hNYUdEVEZEUE53eEFjVnJyUzRISWNPczYyWURWZ1NBY0NOOXYyeERmZlYyM1BFaHM1alNmck1PM2o3bVQ2dXV4SzVod0U4SWp4b0lXelJzYlJFcHpPUVhHU2lhVk1QcXUtY0pLcXUyb080bkkweWJjZWlnV3hHWEVUWHQ1WldV?oc=5",
+     "source": "Tom's Guide",
+     "date": "2026-12-06T05:37:01Z"
+    },
+    {
+     "title": "Chinese AI Labs Turn to Gemini 4: 2 Models Targeted",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRHktTDlUWGhFNmlaUE5NZ2FLX2toQWhDb212SnIycnF5NDNwMzBTeVlhdnlWLVB2dmFmeE5PTjc5WkVoVHM0a3Z4aU9STUNqWXQtblpqdEFzU3Vsenlwd0RYbnlNTHU5WExsa1ZJSEFGU0FDWU1qUG91U2czUVF2V3JXbUFleHEzVlpz?oc=5",
+     "source": "shattered.io",
+     "date": "2026-12-06T05:14:04Z"
     }
    ]
   },
@@ -887,6 +887,18 @@
    "id": "money",
    "title": "Money",
    "items": [
+    {
+     "title": "Ruby Energy pays £1.2 million over unjustified deemed rate prices for new business customers",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOX1B4Z2lCWHBESFdLWWdYQjY3ZHRQYXlGb3haaXZ3Ujl1aEhqRFBjWW5Td002Q1plRnlXQnp4S2Uwa0YxNm5sclZKRTVlb3pONlM1NVBKdC1zRm5yNWZ1aTdNUTROMVZYQlI3Y3hJUDAySldqSzRpSnd1bUtyMEI5R09hdmVET1dWWkJVSGEzSmNqRnN3NkMxbXhRdG8?oc=5",
+     "source": "News Anyway",
+     "date": "2026-12-06T10:48:20Z"
+    },
+    {
+     "title": "Bank of England tells MPs annual remit setting is atypical but defends framework",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPal9qSmRiX1RLZDA2QUNTZGdTeVhSQVc2UnhEdW9PenpPdTlTbGpnVElIUi05azVfdHRudnNLUVJpbC1xLU9OemJMb2hjUVlIMGtULWVKYTE2NDZCaVdvM1laMzNqUWZJbDI5VXlCVmp2YjRjSFlxWURIQ0RoemxRLXZkcWt5dGhrTW5aX1B6Q25lYTlBTndv?oc=5",
+     "source": "Financial-News.co.uk",
+     "date": "2026-12-06T09:31:47Z"
+    },
     {
      "title": "OECD Sees Small Bank Rate Rise then Cuts",
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONnVXaVhSRF9iNzlOYm1hRHpJUDNUSllmekI4d2RmYXFlYm9JWjdLSjBBcTd1R1dxYTQ4X3ozOFVoVnlMZWV2ZHdTMGV0U3E5dnJZcmVyZFMyMGRKLVZCMEdrMFJXa1pUTnJ6aTVjX3RnZnZHMFl4ZUNjNTc0TjlMYm43aVRrb211MEpVSjc1c2toQQ?oc=5",
@@ -906,6 +918,12 @@
      "date": "2026-12-05T14:00:00Z"
     },
     {
+     "title": "us and uk inflation to lead us this week 1284472015",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPanBpMTJjSVJ1Y1MxcWZfQno2Ty03djJCOXMxR0VmdS00d3JSR2M0SGtvMkZvWEhoNnhaY09PVm5xTk95THdLNHc4VjdoWjVRaGgzV2c5bEh0dFNGWnlpZDlBcklDakRlQkFrbFFVVndoeGRRY3JsTnphSG51OE1iOHZiUk5XV29zUEM5S0w2Uzg1UWlkRzVMY3N5WQ?oc=5",
+     "source": "FOREX.com",
+     "date": "2026-12-05T13:19:39Z"
+    },
+    {
      "title": "UK inflation to hit 4.5% next year as energy bills jump, OECD warns",
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByTERKTVhQcDE5U01PejNxZlk4cmJGUlJfY0lpZHRfVThtMDlILUxkY2hJalpHMmlQZ0t0OW5zbXNaQzZFcDBqZVI0M0tsUGdNTUpFVVVscnI3Z2QyamVvWnNvWHlsTHNoalJSTGZkWXh0cXJaS3VJdA?oc=5",
      "source": "GB News",
@@ -918,10 +936,22 @@
      "date": "2026-12-05T10:51:59Z"
     },
     {
+     "title": "UK business energy deemed rates after Ofgem’s Ruby case",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaEdTMHhiby1sa3luOTNGOTc5VFNiUVZiSXE0ekYySjJKVEkzWmVLN3pwMG1SdkN1YWpxd0NtbURvXzc3SW55b1piSzA1ck1KT3VVMUJ3a1g3bzd2Rm1oc0F4VXRGR1FNdm9TS0J2UUg0ZUlnV0tldXF4NW5lbzhzdDFTd0NXQTA5dnVKd2U0ZU1nZnJXVG1F?oc=5",
+     "source": "JournalArta",
+     "date": "2026-12-05T07:22:32Z"
+    },
+    {
      "title": "Ofgem Weighs Curtailing Wind Before Trading to Cut UK Balancing Costs - News and Statistics",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWnBTMjlJR0ZiVWlFSmpkWnluSGJ1bFFha0djRFRrUU9jZGFiT2t4bW9YWnNNeUVfMUVmWUZVUXg1Zi14NFE5Ty1lVVZqNTZNQVFOLTFfZGczdU9YLTdkMXlFWTl0bDJqRTJrTHZEUVlzZVFwTG41X09FQlJYS2hqcGk2OUJhNk5BdkZTMWpEaTJINTZFSS1mU1JRYUtBUQ?oc=5",
      "source": "IndexBox",
      "date": "2026-12-05T04:51:20Z"
+    },
+    {
+     "title": "UK Long Duration Energy Storage: Ofgem Approves 7.65 GW",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PZ0t0LXpVX3R0dmdNUC1abmgyeWEwcGRzd1BMd0VQbjZpQldoWjBlVXR5Y1BQOVRSemtkRDVYWGFUN3I4OVRZZktkNzItNGthbFJ4T29IS0pjb2RnbU1jZ01tbjRQYzI0N3lkVlBWRlc1TVRlallaVGx0U1o?oc=5",
+     "source": "Microgrid Media",
+     "date": "2026-12-05T01:51:46Z"
     },
     {
      "title": "UK firms expect 3.5% inflation and near-flat hiring",
@@ -954,12 +984,6 @@
      "date": "2026-12-04T20:34:41Z"
     },
     {
-     "title": "Bank of England outlines climate risks to UK financial stability",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFNNbXVsX3ZtWlNWOWtna09HVFBkWGp2YWpmYVlKdXRDQ3Z5NG9CN2c1TEo1QThGSnJKSjVxU0Fta3RmVlpIU1pZUWswd2c2LTlybFdPd2dBNExScy1BQ0w0NDNGTjBqa2pRU2ZaaGJlbzlVNjBPeFpibGRNdW05ZlFuWDZPY0hRcDF4cA?oc=5",
-     "source": "Traders Union",
-     "date": "2026-12-04T20:18:41Z"
-    },
-    {
      "title": "Bank of England urged lenders to upgrade quantum security as soon as possible, sources say",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VRkJUanVhQTNTRmNmc3lfQkYyVGMzNU9uYnVpTG4yQkNxSEtXNzYyWmhjTTVwY2E4SkFPbmtCSGpvYU43aW5fWmxiVjJiS1ppbVdJ?oc=5",
      "source": "شبكة تواصل الإخبارية",
@@ -982,30 +1006,6 @@
      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcmJwZkNRYTNfM1VqZWtwMDlmOEMwSTA0c1FHU3J6dnl2QlJhUkREYzZIVmNfMjZIYkJzT0owWWVPaHNrTV96MkZzVExZSE9kOXJqVWcxRWFfNW1fZ3hPa2U0SDltMlh6VFNuNG9GOXE2NnFhRzNPZHpDVTQtVnJaYnZoYWgxYzNENk1xY0FwRmFIZw?oc=5",
      "source": "MLQ.ai",
      "date": "2026-12-04T18:06:59Z"
-    },
-    {
-     "title": "Bank of England Warns Lenders to Prepare for Quantum Computing Threats",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ01iVEM3dzJ2YWI5b2o2LV85b256ZkloTE5SNUlOcXJuTkt4ZG1JX2J1V3YwMzFQOWNfT2czM1NrYmUtZnZiQjhxVjdBUWh4OEJEV19DS2U0UWJrUFlRZ0hJbjR5ZWEwekIxbXQ5cEEyZmozR1hadWVxVG9Ec2lnMWdudW1HNExvRm9aYmlIRFJZX2lLOUhOVEZ4Yno5TTJ3R3NBMmJPZ0dZUDQ2dHc?oc=5",
-     "source": "Modern Diplomacy",
-     "date": "2026-12-04T17:57:49Z"
-    },
-    {
-     "title": "Energy shock puts UK inflation on course for 4.5% peak in 2027, OECD warns",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDFuWVlRcHE2NDNPN3VOSDh5bU1iY1ZGUDZNRVZSMzhwLXVVUHlKZUpfaVNZRjQzLXdkSGJpZjljbTRhdmF0WTZoNXNGRjVkcVhzcURGOF9YVW03YzRRbTdqYWdHRkl3QlJxSGhEd1BxWGNTTUdVeVNRWE9Ic1dmdjlJcUNsUVY2Y2k2RU0zdk9QWG04XzNOZWhmMXZEb3RPQ3c?oc=5",
-     "source": "EasternEye",
-     "date": "2026-12-04T17:34:10Z"
-    },
-    {
-     "title": "Bank of England tells lenders to adopt post-quantum cryptography ASAP - report",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOE4tTjJ4YXVaZzZfcEdvQThkRTBLc18yNzNTVXpSRDJoSUhrWjI1Yy1MbmhQVnh0TUJjT2ViSngwUi14NDRzM0xUZHBGSTJneGZRLXlZOHQyeWNSX244aWxHRWliVWhhLUFJOTIxRTBieDZnTG1nWlVqM09TN1NaWTZxTHZzVVFVMFBIaU9aNE5sRnNnS3pZRG8wRmdpbnBLQnFydUZCUU9TV3BjS3BPNUhBUDlnQW5qbDljS2tubDhubFpOREg3WkJNNS04YUlJamVqeURB?oc=5",
-     "source": "TradingView",
-     "date": "2026-12-04T16:49:26Z"
-    },
-    {
-     "title": "UK mortgage rates and product changes (week ending 4 December 2026)",
-     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMzNOWUd1dGF3WkprMFd5Rmw5bjlhcUNRY3hOR0ZCY0NnY3R4bG92RlVzRGlVajR0SjBJM1dtNEdyV1JNOGJFUUF1ajA4MklwZWFVaDFhX2J0YlMwLS05SDBlT3pJc1F6NGN4RGlmMVcyUU9RdFN1N0RCMlZyeVFjRGh0SmtuWW84NEwtMDNJS3JGMi1vWnZXYlZGM0pWNjVQcU5vS2FNeUhwR01CdjdEZ3JXdm1IaUpaNUtPVExINkI3TFFiS3NZTEZR?oc=5",
-     "source": "Mortgage Professional America",
-     "date": "2026-12-04T16:48:02Z"
     }
    ]
   },
@@ -1013,6 +1013,24 @@
    "id": "local",
    "title": "Local",
    "items": [
+    {
+     "title": "Stories to make you smile from across Yorkshire",
+     "link": "https://www.bbc.co.uk/news/articles/c32l5vw5q592o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Leeds & West Yorkshire",
+     "date": "2026-12-06T07:32:49Z"
+    },
+    {
+     "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
+     "link": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Leeds & West Yorkshire",
+     "date": "2026-12-06T07:30:21Z"
+    },
+    {
+     "title": "A doomed ship, a twist of fate and the birth of a Yorkshire retail dynasty",
+     "link": "https://www.bbc.co.uk/news/articles/cxj05nl7yn48o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Leeds & West Yorkshire",
+     "date": "2026-12-06T07:26:35Z"
+    },
     {
      "title": "Second murder charge over stabbing of 'family man'",
      "link": "https://www.bbc.co.uk/news/articles/ck0ev5q30j0jo?at_medium=RSS&at_campaign=rss",
@@ -1098,28 +1116,10 @@
      "date": "2026-12-04T11:38:06Z"
     },
     {
-     "title": "Rail upgrade works threaten music centre, say owners",
-     "link": "https://www.bbc.co.uk/news/articles/c6vg2jp8nxe0o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Leeds & West Yorkshire",
-     "date": "2026-12-04T06:19:03Z"
-    },
-    {
      "title": "Dog rehomed after six-year search for new owner",
      "link": "https://www.bbc.co.uk/news/articles/cq772k81xkvko?at_medium=RSS&at_campaign=rss",
      "source": "BBC Leeds & West Yorkshire",
      "date": "2026-12-04T06:17:35Z"
-    },
-    {
-     "title": "Government body critical of mayor's tram timeline",
-     "link": "https://www.bbc.co.uk/news/articles/c6m2l1jj7jm3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Leeds & West Yorkshire",
-     "date": "2026-12-03T17:12:53Z"
-    },
-    {
-     "title": "New council housing is a positive development for tenants in Leeds",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFQzMFZIR1lZbFlSX3QzaFhxTzZBOWVOczh2ak15Sk9jQjhTNHpreTlrZkk5aVVTaXBRWng5cmhzSTFsUk5nTU8tLWFfZXp0TnV5NjZtRm82R0xvQnVlWk9WMS04Zk1GamIyUjY5VVdXd0c1MUFST216dTNDZHFibHZOSEQwa1dpcnoxTm45NktZLTUwZlBYS2l0TDJOUQ?oc=5",
-     "source": "Leeds City Council News",
-     "date": "2026-12-03T09:53:25Z"
     },
     {
      "title": "Wakefield kick off Super League season against Leeds",
@@ -1467,30 +1467,22 @@
     1.2988,
     1.2988
    ],
-   "time": "2026-12-06T02:23:12Z"
+   "time": "2026-12-06T02:48:12Z"
   }
  },
  "weather": {
   "place": "Rothwell",
-  "fetched": "2026-12-06T02:23:19.591295Z",
+  "fetched": "2026-12-06T10:56:33.958318Z",
   "current": {
-   "time": "2026-12-06T02:15",
+   "time": "2026-12-06T10:45",
    "interval": 900,
-   "temperature_2m": 8.8,
+   "temperature_2m": 8.5,
    "weather_code": 3,
-   "apparent_temperature": 6.8,
-   "wind_speed_10m": 6.3
+   "apparent_temperature": 7.0,
+   "wind_speed_10m": 3.6
   },
   "hourly": {
    "time": [
-    "2026-12-06T01:00",
-    "2026-12-06T02:00",
-    "2026-12-06T03:00",
-    "2026-12-06T04:00",
-    "2026-12-06T05:00",
-    "2026-12-06T06:00",
-    "2026-12-06T07:00",
-    "2026-12-06T08:00",
     "2026-12-06T09:00",
     "2026-12-06T10:00",
     "2026-12-06T11:00",
@@ -1530,57 +1522,65 @@
     "2026-12-07T21:00",
     "2026-12-07T22:00",
     "2026-12-07T23:00",
-    "2026-12-08T00:00"
+    "2026-12-08T00:00",
+    "2026-12-08T01:00",
+    "2026-12-08T02:00",
+    "2026-12-08T03:00",
+    "2026-12-08T04:00",
+    "2026-12-08T05:00",
+    "2026-12-08T06:00",
+    "2026-12-08T07:00",
+    "2026-12-08T08:00"
    ],
    "temperature_2m": [
-    8.9,
-    8.8,
-    8.8,
+    8.2,
+    8.3,
     8.6,
-    8.6,
-    8.5,
-    8.5,
-    8.4,
-    8.4,
-    8.5,
     8.7,
-    9.0,
+    8.8,
     9.1,
+    9.3,
     9.2,
     9.1,
-    8.7,
+    9.0,
+    8.9,
+    8.9,
     8.8,
-    8.9,
-    8.9,
-    8.9,
-    9.0,
-    9.1,
-    9.0,
-    8.7,
-    8.2,
-    7.2,
-    6.4,
-    6.3,
-    5.5,
-    5.3,
-    5.0,
-    4.8,
-    5.0,
-    5.8,
-    6.3,
-    7.8,
-    8.3,
     8.4,
+    8.3,
+    8.3,
     8.1,
-    7.4,
-    7.4,
-    6.5,
+    7.8,
     6.4,
-    6.6,
-    6.6,
-    6.0,
+    6.5,
+    6.8,
+    6.8,
+    6.3,
     5.8,
-    6.0
+    5.7,
+    6.3,
+    7.2,
+    8.2,
+    8.4,
+    8.3,
+    8.0,
+    7.1,
+    7.6,
+    7.4,
+    7.1,
+    6.8,
+    6.5,
+    6.5,
+    6.2,
+    6.0,
+    6.3,
+    6.7,
+    6.5,
+    6.0,
+    6.4,
+    6.4,
+    5.9,
+    5.4
    ],
    "weather_code": [
     3,
@@ -1592,30 +1592,21 @@
     3,
     3,
     3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    3,
-    53,
+    51,
+    51,
     51,
     3,
     3,
     3,
     3,
-    45,
+    3,
+    2,
+    1,
     3,
     3,
     2,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
+    2,
+    2,
     0,
     0,
     3,
@@ -1628,59 +1619,68 @@
     3,
     3,
     3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3,
     0,
-    0,
-    2
+    0
    ],
    "precipitation_probability": [
-    43,
-    30,
-    22,
-    24,
-    32,
-    39,
-    42,
-    45,
-    47,
-    50,
-    52,
-    53,
-    52,
-    50,
-    45,
+    37,
     36,
+    33,
+    31,
+    32,
+    33,
+    33,
+    30,
     25,
-    16,
-    9,
-    4,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    1,
+    20,
+    14,
+    7,
     2,
-    2
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    8
    ]
   },
   "daily": {
@@ -1694,31 +1694,31 @@
     "2026-12-12"
    ],
    "weather_code": [
-    53,
+    51,
     3,
     51,
+    2,
     51,
     51,
-    51,
-    45
+    53
    ],
    "temperature_2m_max": [
-    9.2,
-    8.7,
-    11.5,
-    11.7,
-    8.5,
-    9.5,
-    7.6
+    9.3,
+    8.4,
+    10.5,
+    10.2,
+    10.7,
+    10.1,
+    9.4
    ],
    "temperature_2m_min": [
-    8.4,
-    4.8,
-    6.5,
-    6.6,
+    8.1,
+    5.7,
+    5.2,
     4.5,
-    7.1,
-    1.5
+    4.1,
+    8.1,
+    7.4
    ],
    "sunrise": [
     "2026-12-06T08:07",
@@ -1739,12 +1739,12 @@
     "2026-12-12T15:44"
    ],
    "precipitation_probability_max": [
-    53,
-    2,
     37,
-    25,
-    61,
-    8,
+    0,
+    49,
+    33,
+    41,
+    6,
     12
    ]
   }
