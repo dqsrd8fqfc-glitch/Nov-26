@@ -1,88 +1,87 @@
 {
- "date": "2026-12-06",
- "generated": "2026-12-06T06:12:10Z",
+ "date": "2026-12-07",
+ "generated": "2026-12-07T06:11:46Z",
  "today3": [
   {
-   "title": "Head into Leeds after 10:45am if you're going today",
-   "why": "The Santa Dash closes The Headrow, Briggate, Boar Lane and other city-centre roads from 8:30am, and several car parks shut from 9:15am. The Christmas market is open until 7pm. Expect overcast skies, about 9°C, and a chance of drizzle around midday.",
+   "title": "Book Middleton Santa Specials now if you want this weekend",
+   "why": "Trains run Sat 12 and Sun 13 Dec (eight departures, 9:45am–3:30pm, adults £14.50). Online booking for each train closes at 2am on the Thursday before, so for this weekend that's early Thursday morning.",
    "agent": "weather"
   },
   {
-   "title": "Make new Office files save to OneDrive",
-   "why": "Microsoft is changing Office for Windows to save new files to the cloud automatically. You can set this up yourself in two minutes and stop losing files that were saved to the desktop.",
-   "agent": "m365"
+   "title": "Put 16 and 17 December in your diary",
+   "why": "November inflation figures come out on Wed 16 Dec and the Bank of England announces its rate decision at noon on Thu 17 Dec. Bank Rate is 4% now. The energy price cap rises 26% on 1 January.",
+   "agent": "money"
   },
   {
-   "title": "Read the week in review and diary the key dates",
-   "why": "This week was dominated by AI's knock-on effects. The CPI figures land on Wed 16 Dec, and the Bank of England's rate decision follows on Thu 17 Dec.",
-   "agent": "review"
+   "title": "Spend five minutes tidying your Power Automate flows",
+   "why": "Old flows that you no longer use can keep running or failing in the background. Turning them off is quick, and you can switch them back on at any time.",
+   "agent": "m365"
   }
  ],
  "lesson": {
-  "topic": "Marketing",
-  "title": "The decoy effect: why the middle option looks like a bargain",
+  "topic": "AI",
+  "title": "Knowledge cut-off: why AI can be confidently out of date",
   "body": [
-   "Ever noticed a medium coffee priced only slightly below the large? That medium is often a decoy. It isn't there to sell. It's there to make the large look like great value.",
-   "Marketers call this the decoy effect, or asymmetric dominance. Add an option that's clearly worse than one choice but close in price, and more people pick the choice it flatters. We judge value by comparison rather than in absolute terms.",
-   "You see it in subscription tiers, phone storage sizes and cinema snacks. Christmas gift sets are a classic example, where a small set sits just below the 'deluxe' one."
+   "Every AI chatbot learns from a huge snapshot of text that stops on a certain date, called its knowledge cut-off. Anything that happened after that date isn't in the model unless it looks it up.",
+   "The catch is that the model doesn't 'feel' out of date. Ask about interest rates, prices or the latest phone software and it may give last year's answer in the same confident tone it uses for things it knows well.",
+   "Many tools now add web search to fill the gap. When they search, they usually show sources or links. No sources usually means the answer came from memory, which could be stale.",
+   "This matters more as people bring AI answers to shops, banks and support desks. Treat anything about dates, prices, rules or 'the latest' as a lead to check, not a final answer."
   ],
-  "takeaway": "When one option suddenly looks like a no-brainer, ask whether you'd still buy it if the option next to it didn't exist.",
-  "link": null
+  "takeaway": "For anything that changes over time, ask the AI where it got the answer, and check the date on the source.",
+  "link": {
+   "title": "When a customer brings ChatGPT's answer to your support desk (e27)",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSE1yX3BSYWNnTE1ERDY2cHgzR0NoRDNpX2lMLWxzN3h2ZFc5T1V6N3Q4RWVyZ1ZQOEEwSWJPTnZpQ216OG82bzF2WTd4UktUb29XSjF0MmtRVV8yUEhKLU90bmUzTDg1ZnRGNTlVOVpycmxVeFkxenlDRktOVkdKT1EtcFdWWm5IS1dwYQ?oc=5"
+  }
  },
  "m365": {
-  "title": "Make new Word, Excel and PowerPoint files save to OneDrive",
-  "what": "Microsoft is changing Office for Windows so new files save to OneDrive automatically, with AutoSave on (opt-in from Version 2610). You can get most of the benefit now through the Save settings, so new work is backed up and opens on any device.",
+  "title": "Turn off Power Automate flows you no longer use",
+  "what": "Microsoft has been adding more monitoring and alerts for flows. A simpler habit anyone can do: switch off flows you don't need, so they stop running, sending emails or failing quietly.",
   "try": [
-   "In Word for Windows, select File > Options > Save.",
-   "Untick 'Save to Computer by default' so OneDrive is offered first when you save.",
-   "Tick 'AutoSave files stored in the Cloud by default in Word', then select OK.",
-   "Repeat in Excel and PowerPoint, because each app has its own Save settings.",
-   "On a work PC, your IT team may control this. If the options are greyed out, that's why."
+   "Go to make.powerautomate.com and sign in with your work account.",
+   "Select My flows in the left-hand menu. Cloud flows you own are listed there.",
+   "Select a flow's name to see its 28-day run history and check whether it's still doing anything useful.",
+   "Back in the list, select the three dots (More commands) next to the flow and choose Turn off.",
+   "If you're sure it's no longer needed, choose Delete instead. Turning it off is the safer first step because you can turn it back on later."
   ],
   "link": {
-   "title": "Microsoft is Modernizing File Access in Office for Windows (Thurrott)",
-   "url": "https://www.thurrott.com/?p=344481"
+   "title": "Act faster: hourly alerts for your critical flows, apps, and agents (Power Platform Blog)",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/11/act-faster-hourly-alerts-for-your-critical-flows-apps-and-agents/"
   }
  },
  "ai": {
-  "summary": "AI's side effects led the week. Discoveries by AI labs prompted a US call to upgrade encryption, and worries about OpenAI's revenue hit Microsoft shares. Meanwhile, AI coding tools are growing fast.",
+  "summary": "The rules around AI are tightening on several fronts: YouTube is cutting AI-made music out of subscription payouts, UK ministers are debating whether new AI laws are needed, and Microsoft is previewing an AI coding tool inside the Copilot app.",
   "items": [
    {
-    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-    "why": "Anthropic says its models found a theoretical new attack method that can't yet be used in practice. Officials say there's no immediate threat. Organisations are urged to move to post-quantum standards, and for the public the advice is simply to keep devices updated.",
-    "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss"
+    "title": "YouTube cracks down on AI-generated music",
+    "why": "Fully AI-made songs can still earn from ads but won't share in the subscription money that pays human artists. YouTube is also adding detection for AI copies of singers' voices and will label songs where AI played a big part. Tidal plans to ban fully AI-made music from 9 Dec.",
+    "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
    },
    {
-    "title": "Microsoft shares slide as OpenAI revenue reportedly misses target",
-    "why": "The Wall Street Journal reported that OpenAI ended November at about $50bn annualised revenue, roughly 20% below its target. That's a reminder that AI's big spending still needs paying customers.",
-    "url": "https://parameter.io/microsoft-msft-stock-dips-as-outlook-outage-and-openai-miss-weigh-on-price/"
+    "title": "UK debate over new AI laws",
+    "why": "The government says existing laws may not always be enough as AI improves, but hasn't committed to new legislation. The Business Secretary warned against being 'hyperbolic', while OpenAI and a parliamentary committee are calling for binding safety rules.",
+    "url": "https://www.cityam.com/?p=2457527"
    },
    {
-    "title": "Google Antigravity hits 5 million weekly users",
-    "why": "Google's AI coding tool is growing fast, and it reset Gemini quotas this week after older models were removed. AI-assisted coding is going mainstream.",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0zUGFiVTBidUphSlRtOG9LSXY0cUd0bWVPSDRqMUU5dXQ4SnE4bWVvb0pWdjA0WUpFNnlEdGxDYUxhbmhtSnYxSjhabzRZeWZNNWxlZF9tVVhzTjdIMnByUHE4S3EyMVdoeXdENTZvcGZRWk5zbHMxaQ?oc=5"
-   },
-   {
-    "title": "Office for Windows will save new files to the cloud by default",
-    "why": "New files save to OneDrive with AutoSave on, which also makes them available to Copilot and other AI features across your devices.",
-    "url": "https://www.thurrott.com/?p=344481"
+    "title": "Copilot Code arrives in preview in the Windows Copilot app",
+    "why": "You describe what you want to build in plain English, and it asks permission before running commands, going online or deleting files. For now it's limited to Windows Insiders in the US and Canada with Microsoft 365 Premium or Pro, so there's nothing to do in the UK yet.",
+    "url": "https://www.thurrott.com/?p=344501"
    }
   ]
  },
  "explainer": {
-  "story": "Microsoft shares slide on OpenAI revenue worries and an Outlook outage",
-  "url": "https://parameter.io/microsoft-msft-stock-dips-as-outlook-outage-and-openai-miss-weigh-on-price/",
+  "story": "Should the UK pass new laws for powerful AI?",
+  "url": "https://www.cityam.com/?p=2457527",
   "bullets": [
-   "Microsoft fell about 2% on Thursday and about 3.7% on Friday, closing at $450. Headlines put the week's loss in market value at around $320bn.",
-   "A Wall Street Journal report said OpenAI, in which Microsoft is a major investor, ended November at about $50bn annualised revenue. That's roughly 20% below its internal target of over $60bn.",
-   "Microsoft also said a near-total Outlook outage in November, lasting about a day, cost close to $500m in revenue."
+   "The UK currently relies on existing laws such as data protection, competition, product safety and online safety to cover AI. The government now says that framework may not always be enough, but it hasn't committed to a new law.",
+   "Business Secretary Jonathan Reynolds said ministers should 'never be complacent' but shouldn't be 'hyperbolic'. He questioned whether a mandatory AI 'kill switch' could work when the most advanced models are built mainly in the US and China.",
+   "Pressure is building the other way. OpenAI says it would back mandatory independent testing and incident reporting for frontier developers, and Parliament's Joint Committee on Human Rights wants an AI Bill and an independent regulator."
   ],
-  "why": "Microsoft is one of the world's largest companies and sits in most pension and index funds. Investors are now testing whether AI spending is paying off, and that tends to move tech shares, and savings, in both directions."
+  "why": "Any rules would shape which AI tools reach UK workplaces and phones, and how quickly. Firms building on AI, including Microsoft 365 Copilot users, will want to watch whether the UK moves towards binding rules or stays with voluntary agreements."
  },
  "term": {
-  "term": "Annualised revenue (run rate)",
-  "meaning": "A company's current revenue scaled up to a full year, for example one month's sales multiplied by 12. It shows the pace of a fast-growing business, but it's a projection, not money already earned.",
-  "example": "OpenAI reportedly ended November with about $50bn in annualised revenue, below its internal target."
+  "term": "Frontier model",
+  "meaning": "The most capable, cutting-edge AI models, built by a handful of big labs. Proposed safety rules usually target these models specifically, not everyday apps that use them.",
+  "example": "OpenAI says it would support mandatory independent testing for frontier developers before their models are released."
  },
  "money": {
   "summary": "Bank Rate is 4% and CPI inflation is 3.6%. The energy price cap rises 26% on 1 January, from £1,723 to £2,166 a year for a typical household. Next dates: CPI on Wed 16 Dec and the rate decision on Thu 17 Dec.",
@@ -124,16 +123,16 @@
    },
    {
     "label": "Next rate decision",
-    "value": "Thu 17 Dec",
+    "value": "Thu 17 Dec, 12 noon",
     "asOf": "MPC announcement",
     "source": "Sovereign Magazine",
     "url": "https://www.sovereignmagazine.com/article/bank-of-england-base-rate-4-percent-november-2026"
    }
   ],
-  "tip": "The price cap limits unit rates and standing charges, not your total bill. Before choosing a fixed deal, compare its unit rates and standing charge with the new cap rates from 1 January. Taking a meter reading on 31 December helps make sure December's use is billed at today's rates."
+  "tip": "December is a heavy month for spending. A simple check is to compare your direct debits and subscriptions against your last bank statement and cancel anything unused before January, when the higher energy price cap starts."
  },
  "releases": {
-  "summary": "Nothing to install on iPhone today. Apple's developer feed shows no new public iOS or iPhone Duo update this week. The last release was HomeView Software 27.2.2 on 2 Dec, and iOS 27.3 beta 3 is for developers only.",
+  "summary": "Nothing to install on iPhone today. Apple's developer feed shows no new public iOS or iPhone Duo update since HomeView Software 27.2.2 on 2 Dec. iOS 27.3 beta 3 is for developers only.",
   "items": [
    {
     "name": "HomeView Software",
@@ -156,52 +155,52 @@
   ]
  },
  "local": {
-  "summary": "Santa Dash closures in Leeds city centre this morning, then a festive week: Santa Specials at Middleton, school gift stalls at Kirkgate and Christingle in Rothwell next Sunday.",
+  "summary": "A quiet, mild week locally, building to a busy festive weekend: Santa Specials at Middleton, makers' markets on Saturday and Christingle in Rothwell on Sunday.",
   "events": [
    {
     "title": "Christingle service",
     "when": "Sun 13 Dec 4pm",
     "where": "Holy Trinity Church, Rothwell",
-    "note": "A family service lasting about an hour. The carol service with Rothwell Temperance Band follows on Sun 20 Dec at 6pm.",
+    "note": "A one-hour family service. The carol service with Rothwell Temperance Band follows on Sun 20 Dec at 6pm (free).",
     "url": "https://www.achurchnearyou.com/church/3283/service-and-events/advent-christmas"
    },
    {
     "title": "Middleton Railway Santa Specials",
-    "when": "Today, then Sat 12 & Sun 13 Dec",
+    "when": "Sat 12 & Sun 13 Dec",
     "where": "Moor Road, Hunslet, to Middleton Park",
-    "note": "30-minute steam trips with Santa, eight departures from 9:45am to 3:30pm. Adults £14.50. Book online. Some trains are sold out.",
+    "note": "Eight steam trips a day from 9:45am to 3:30pm. Adults £14.50. Book online; booking closes at 2am on the Thursday before.",
     "url": "https://middletonrailway.org.uk/?p=32033"
    },
    {
-    "title": "Trinity Leeds Santa Dash: road closures",
-    "when": "Today 8:30–10:45am",
-    "where": "Leeds city centre",
-    "note": "The 5K starts at 9:30am. The Headrow, Briggate, Boar Lane, Park Square and more close, and The Light, St Johns and Merrion car parks shut from 9:15–9:30am.",
-    "url": "https://www.yorkshireeveningpost.co.uk/news/traffic-and-travel/leeds-city-centre-road-closures-santa-dash-9434016"
+    "title": "Christmas markets around the city",
+    "when": "Sat 12 Dec",
+    "where": "Left Bank (Cardigan Road), Corn Exchange and Albion Place",
+    "note": "Makers' market at Left Bank 10am–3pm, a mindful market at the Corn Exchange, and Artsmix crafts on Albion Place. Kirkgate Market has a record fair the same day.",
+    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
    },
    {
-    "title": "School-made Christmas gift stalls",
-    "when": "Mon 7–Fri 11 Dec, 10am–3pm",
+    "title": "Compass House Market",
+    "when": "Mon 7–Fri 11 Dec",
     "where": "Kirkgate Market, Leeds",
-    "note": "Local schools sell handmade gifts. Santa walks the market on Sat 12 Dec (12–3pm), the same day as a record fair.",
-    "url": "https://markets.leeds.gov.uk/whats-kirkgate"
+    "note": "A pop-up market inside Kirkgate through the week.",
+    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
    },
    {
-    "title": "John Bramwell (I Am Kloot)",
-    "when": "Tonight, doors 7pm",
-    "where": "Brudenell Social Club, Hyde Park",
-    "note": "An intimate gig from the Manchester songwriter. Check with the venue for tickets.",
-    "url": "https://www.yorkshireeveningpost.co.uk/whats-on/leeds-weekend-gig-guide-sex-pistols-ibiza-classics-john-bramwell-december-2026-9388181"
+    "title": "Carols in the Abbey",
+    "when": "Sun 13 Dec",
+    "where": "Kirkstall Abbey",
+    "note": "Carols with the Heritage Singers. Home Alone in Concert with Opera North is at Leeds Grand Theatre the same day.",
+    "url": "https://museumsandgalleries.leeds.gov.uk/whats-on/carols-in-the-abbey-7v82"
    },
    {
     "title": "Leeds Christmas Market",
     "when": "Until 23 Dec",
     "where": "City Square, Millennium Square and Victoria Gardens",
-    "note": "Stalls open 10:30am–7pm Sun–Thu and until 8pm Fri–Sat. The Ice Cube rink and big wheel are at Millennium Square.",
-    "url": "https://www.yorkshireeveningpost.co.uk/whats-on/leeds-christmas-markets-2026-dates-opening-times-vendors-city-square-9322840"
+    "note": "City Square stalls open 10:30am–7pm Sun–Thu and until 8pm Fri–Sat.",
+    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
    }
   ],
-  "tip": "Today is grey and mild (about 9°C) with drizzle likely around midday, so a morning Santa Special at Middleton or an afternoon at the Christmas market after the roads reopen both work. Monday looks dry. Next Saturday turns colder and possibly foggy (low around 2°C), so wrap up for Middleton or Kirkgate."
+  "tip": "Today starts foggy but should stay dry (top of about 8°C), and Tuesday and Wednesday are mild and grey. Thursday looks drizzly, so do errands early in the week. The weekend is mild (about 10°C) with only a small chance of drizzle: a morning Santa Special on Saturday, then a makers' market, works well. Christmas bin collection changes in Leeds don't start until Sun 20 Dec."
  },
  "review": {
   "week": "30 November – 6 December",
@@ -222,6 +221,6 @@
   ]
  },
  "trends": {
-  "note": "AI's knock-on effects dominated the week: an encryption warning sparked by AI discoveries, Nvidia's boss in Washington, and Microsoft shares hit by doubts over OpenAI's revenue."
+  "note": "The strongest theme is who sets the rules for AI: YouTube is limiting payouts for AI music while UK ministers, OpenAI and MPs argue over whether new AI laws are needed."
  }
 }
