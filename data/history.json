@@ -15,7 +15,8 @@
   "Conditions: how a Power Automate flow makes yes/no decisions",
   "Why AI struggles to mark its own homework",
   "The decoy effect: why the middle option looks like a bargain",
-  "Knowledge cut-off: why AI can be confidently out of date"
+  "Knowledge cut-off: why AI can be confidently out of date",
+  "Free delivery over £X: why you add one more item"
  ],
  "terms": [
   "Cascading failure",
@@ -33,7 +34,8 @@
   "Post-quantum cryptography",
   "Risk-off",
   "Annualised revenue (run rate)",
-  "Frontier model"
+  "Frontier model",
+  "Zero-day"
  ],
  "m365": [
   "Keep important files on your device with OneDrive",
@@ -51,6 +53,7 @@
   "Clear a sender's emails in one go with Sweep",
   "Find out why a Power Automate flow failed using run history",
   "Make new Word, Excel and PowerPoint files save to OneDrive",
-  "Turn off Power Automate flows you no longer use"
+  "Turn off Power Automate flows you no longer use",
+  "Report a suspicious email with Outlook's Report button"
  ]
 }

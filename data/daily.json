@@ -1,87 +1,83 @@
 {
- "date": "2026-12-07",
- "generated": "2026-12-07T06:11:46Z",
+ "date": "2026-12-08",
+ "generated": "2026-12-08T06:06:18Z",
  "today3": [
   {
-   "title": "Book Middleton Santa Specials now if you want this weekend",
-   "why": "Trains run Sat 12 and Sun 13 Dec (eight departures, 9:45am–3:30pm, adults £14.50). Online booking for each train closes at 2am on the Thursday before, so for this weekend that's early Thursday morning.",
+   "title": "Book a Middleton Railway Santa Special by Thursday",
+   "why": "Online booking for this weekend's trains (Sat 12 and Sun 13 Dec) closes at 2am on Thursday. Saturday looks mostly dry but cold (about 6°C).",
    "agent": "weather"
   },
   {
-   "title": "Put 16 and 17 December in your diary",
-   "why": "November inflation figures come out on Wed 16 Dec and the Bank of England announces its rate decision at noon on Thu 17 Dec. Bank Rate is 4% now. The energy price cap rises 26% on 1 January.",
-   "agent": "money"
+   "title": "Learn the Report button in Outlook",
+   "why": "Microsoft has warned that attackers are exploiting an Exchange flaw. Reporting a suspicious email takes two clicks and helps protect everyone.",
+   "agent": "m365"
   },
   {
-   "title": "Spend five minutes tidying your Power Automate flows",
-   "why": "Old flows that you no longer use can keep running or failing in the background. Turning them off is quick, and you can switch them back on at any time.",
-   "agent": "m365"
+   "title": "Note the next two money dates",
+   "why": "November inflation figures come out Wed 16 Dec and the Bank of England decides on rates Thu 17 Dec. Worth knowing if you're fixing a mortgage or a savings rate.",
+   "agent": "money"
   }
  ],
  "lesson": {
-  "topic": "AI",
-  "title": "Knowledge cut-off: why AI can be confidently out of date",
+  "topic": "Marketing",
+  "title": "Free delivery over £X: why you add one more item",
   "body": [
-   "Every AI chatbot learns from a huge snapshot of text that stops on a certain date, called its knowledge cut-off. Anything that happened after that date isn't in the model unless it looks it up.",
-   "The catch is that the model doesn't 'feel' out of date. Ask about interest rates, prices or the latest phone software and it may give last year's answer in the same confident tone it uses for things it knows well.",
-   "Many tools now add web search to fill the gap. When they search, they usually show sources or links. No sources usually means the answer came from memory, which could be stale.",
-   "This matters more as people bring AI answers to shops, banks and support desks. Treat anything about dates, prices, rules or 'the latest' as a lead to check, not a final answer."
+   "Many online shops offer free delivery once your basket passes a set amount. It sounds like a simple perk, but it's one of the most effective ways to raise the average order value.",
+   "It works because a delivery charge feels like money wasted: you get nothing for it. When you're a few pounds short, adding a small item feels like getting something instead of paying for nothing, even if the item costs more than the delivery would have.",
+   "Shops set the threshold a little above what a typical basket costs, so lots of people end up just short. Some add 'You're only £4.50 away from free delivery' messages and 'add-on' suggestions to make the top-up easy."
   ],
-  "takeaway": "For anything that changes over time, ask the AI where it got the answer, and check the date on the source.",
-  "link": {
-   "title": "When a customer brings ChatGPT's answer to your support desk (e27)",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSE1yX3BSYWNnTE1ERDY2cHgzR0NoRDNpX2lMLWxzN3h2ZFc5T1V6N3Q4RWVyZ1ZQOEEwSWJPTnZpQ216OG82bzF2WTd4UktUb29XSjF0MmtRVV8yUEhKLU90bmUzTDg1ZnRGNTlVOVpycmxVeFkxenlDRktOVkdKT1EtcFdWWm5IS1dwYQ?oc=5"
-  }
+  "takeaway": "Before topping up to reach free delivery, compare the extra spend with the delivery fee. If you wouldn't have bought the item anyway, paying for delivery is often cheaper.",
+  "link": null
  },
  "m365": {
-  "title": "Turn off Power Automate flows you no longer use",
-  "what": "Microsoft has been adding more monitoring and alerts for flows. A simpler habit anyone can do: switch off flows you don't need, so they stop running, sending emails or failing quietly.",
+  "title": "Report a suspicious email with Outlook's Report button",
+  "what": "Outlook has a built-in Report button for phishing and junk. Using it, instead of just deleting the email, flags the message as suspicious. With Microsoft warning about attacks on Exchange this week, it's a good habit to have.",
   "try": [
-   "Go to make.powerautomate.com and sign in with your work account.",
-   "Select My flows in the left-hand menu. Cloud flows you own are listed there.",
-   "Select a flow's name to see its 28-day run history and check whether it's still doing anything useful.",
-   "Back in the list, select the three dots (More commands) next to the flow and choose Turn off.",
-   "If you're sure it's no longer needed, choose Delete instead. Turning it off is the safer first step because you can turn it back on later."
+   "Select the suspicious message in Outlook (classic, new Outlook or Outlook on the web; the steps are the same).",
+   "On the Home tab, select Report.",
+   "Choose Report Phishing for emails trying to get passwords or personal details or install malware.",
+   "Choose Report Junk for ordinary unwanted email.",
+   "On the Outlook phone app, open the email, tap the ⋮ menu, choose Report Junk, then pick Junk, Phishing or Block Sender."
   ],
   "link": {
-   "title": "Act faster: hourly alerts for your critical flows, apps, and agents (Power Platform Blog)",
-   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/11/act-faster-hourly-alerts-for-your-critical-flows-apps-and-agents/"
+   "title": "Microsoft Support: Report suspicious messages",
+   "url": "https://support.microsoft.com/en-us/office/report-suspicious-messages-101871d4-9894-44e0-9e10-591f94f0164c"
   }
  },
  "ai": {
-  "summary": "The rules around AI are tightening on several fronts: YouTube is cutting AI-made music out of subscription payouts, UK ministers are debating whether new AI laws are needed, and Microsoft is previewing an AI coding tool inside the Copilot app.",
+  "summary": "The big theme is AI agents: rival companies are backing a shared way for agents to work together, while questions grow about ads in AI chats and whether AI tools actually raise output.",
   "items": [
    {
-    "title": "YouTube cracks down on AI-generated music",
-    "why": "Fully AI-made songs can still earn from ads but won't share in the subscription money that pays human artists. YouTube is also adding detection for AI copies of singers' voices and will label songs where AI played a big part. Tidal plans to ban fully AI-made music from 9 Dec.",
-    "url": "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections"
+    "title": "Nvidia, Microsoft and OpenAI team up to connect AI agents",
+    "why": "Notion is also backing the initiative. If agents from different companies can hand tasks to each other, you won't be stuck with one vendor's assistant.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
    },
    {
-    "title": "UK debate over new AI laws",
-    "why": "The government says existing laws may not always be enough as AI improves, but hasn't committed to new legislation. The Business Secretary warned against being 'hyperbolic', while OpenAI and a parliamentary committee are calling for binding safety rules.",
-    "url": "https://www.cityam.com/?p=2457527"
+    "title": "Google job listing points to ads in the Gemini app",
+    "why": "A DeepMind listing described ads matched to what people talk about in chats. Google says Gemini chats aren't used for ads by default, but it's worth watching your settings.",
+    "url": "https://www.neoteo.com/en/googles-reported-gemini-ad-plan-would-use-chat-intent"
    },
    {
-    "title": "Copilot Code arrives in preview in the Windows Copilot app",
-    "why": "You describe what you want to build in plain English, and it asks permission before running commands, going online or deleting files. For now it's limited to Windows Insiders in the US and Canada with Microsoft 365 Premium or Pro, so there's nothing to do in the UK yet.",
-    "url": "https://www.thurrott.com/?p=344501"
+    "title": "Raycast can now automate tasks across websites and your Mac",
+    "why": "An example of agent-style automation arriving in everyday desktop tools, not just chatbots.",
+    "url": "https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/"
    }
   ]
  },
  "explainer": {
-  "story": "Should the UK pass new laws for powerful AI?",
-  "url": "https://www.cityam.com/?p=2457527",
+  "story": "UK under-16s social media ban to start on 26 May 2027",
+  "url": "https://www.rte.ie/news/uk/2026/1207/1602074-uk-social-media-ban/",
   "bullets": [
-   "The UK currently relies on existing laws such as data protection, competition, product safety and online safety to cover AI. The government now says that framework may not always be enough, but it hasn't committed to a new law.",
-   "Business Secretary Jonathan Reynolds said ministers should 'never be complacent' but shouldn't be 'hyperbolic'. He questioned whether a mandatory AI 'kill switch' could work when the most advanced models are built mainly in the US and China.",
-   "Pressure is building the other way. OpenAI says it would back mandatory independent testing and incident reporting for frontier developers, and Parliament's Joint Committee on Human Rights wants an AI Bill and an independent regulator."
+   "From 26 May 2027, under-16s will be barred from YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. Ofcom publishes the final list on 7 May.",
+   "Messaging, email, calls, online games and audio streaming are exempt. Platforms must use 'highly effective age checks' or face fines of up to 10% of global turnover.",
+   "The ban was first announced in June. The consultation drew about 116,000 responses, and 91% of parents who responded backed a minimum age of 16."
   ],
-  "why": "Any rules would shape which AI tools reach UK workplaces and phones, and how quickly. Firms building on AI, including Microsoft 365 Copilot users, will want to watch whether the UK moves towards binding rules or stays with voluntary agreements."
+  "why": "Families have about five months to plan, and adults may be asked to prove their age on some apps. Businesses that market to young people on social media will need new channels."
  },
  "term": {
-  "term": "Frontier model",
-  "meaning": "The most capable, cutting-edge AI models, built by a handful of big labs. Proposed safety rules usually target these models specifically, not everyday apps that use them.",
-  "example": "OpenAI says it would support mandatory independent testing for frontier developers before their models are released."
+  "term": "Zero-day",
+  "meaning": "A security flaw that attackers find and use before the software maker has released a fix, so defenders have had 'zero days' to patch it.",
+  "example": "This week Microsoft warned that attackers are actively exploiting an Exchange Server flaw in Outlook Web Access."
  },
  "money": {
   "summary": "Bank Rate is 4% and CPI inflation is 3.6%. The energy price cap rises 26% on 1 January, from £1,723 to £2,166 a year for a typical household. Next dates: CPI on Wed 16 Dec and the rate decision on Thu 17 Dec.",
@@ -123,84 +119,83 @@
    },
    {
     "label": "Next rate decision",
-    "value": "Thu 17 Dec, 12 noon",
+    "value": "Thu 17 Dec",
     "asOf": "MPC announcement",
     "source": "Sovereign Magazine",
     "url": "https://www.sovereignmagazine.com/article/bank-of-england-base-rate-4-percent-november-2026"
    }
   ],
-  "tip": "December is a heavy month for spending. A simple check is to compare your direct debits and subscriptions against your last bank statement and cancel anything unused before January, when the higher energy price cap starts."
+  "tip": "The price cap limits the unit rates and standing charges, not your total bill, so what you pay still depends on how much you use. Taking a meter reading on 31 December or 1 January helps make sure the old rates are billed for energy used before the rise."
  },
  "releases": {
-  "summary": "Nothing to install on iPhone today. Apple's developer feed shows no new public iOS or iPhone Duo update since HomeView Software 27.2.2 on 2 Dec. iOS 27.3 beta 3 is for developers only.",
+  "summary": "Nothing to install on iPhone yet. Apple released the iOS 27.3 release candidate to developers on 7 Dec, which usually means the public update is close. 9to5Mac expects it in the first half of December.",
   "items": [
    {
-    "name": "HomeView Software",
-    "version": "27.2.2 (24V560)",
-    "note": "Released 2 Dec. It installs on the HomeView device itself, so update when it prompts you.",
-    "url": "https://developer.apple.com/news/releases/release-20261202a/"
+    "name": "iOS 27.3 RC",
+    "version": "24C65",
+    "note": "Developer release candidate from 7 Dec. Wait for the public update in Settings > General > Software Update.",
+    "url": "https://developer.apple.com/news/releases/release-20261207g/"
    },
    {
-    "name": "iOS 27.3 beta 3",
-    "version": "24C5058a",
-    "note": "Developer beta from 30 Nov, not for everyday phones.",
-    "url": "https://developer.apple.com/news/releases/release-20261130f/"
+    "name": "iOS 27.3 for iPhone Duo",
+    "version": "27.3",
+    "note": "Brings Reachability for the outer screen, face unlock on the outer display (not for Apple Pay or passwords), a 'lock when closed' option and vertical Safari tabs.",
+    "url": "https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more/"
    },
    {
-    "name": "iPadOS / macOS / watchOS 27.3 beta 3",
-    "version": "30 Nov",
-    "note": "Also developer betas. Nothing to install unless you test software.",
-    "url": "https://developer.apple.com/news/releases/release-20261130d/"
+    "name": "iPadOS 26.7.4",
+    "version": "23H226",
+    "note": "Released 7 Dec for iPads on iPadOS 26. Install it if your iPad offers it.",
+    "url": "https://developer.apple.com/news/releases/release-20261207a/"
+   },
+   {
+    "name": "macOS / watchOS 27.3 RC",
+    "version": "7 Dec",
+    "note": "Developer release candidates only. Nothing to install unless you test software.",
+    "url": "https://developer.apple.com/news/releases/release-20261207e/"
    }
   ]
  },
  "local": {
-  "summary": "A quiet, mild week locally, building to a busy festive weekend: Santa Specials at Middleton, makers' markets on Saturday and Christingle in Rothwell on Sunday.",
+  "summary": "A mild, grey week locally with drizzle midweek, then a busy festive weekend: Santa Specials at Middleton, Saturday makers' markets and Christingle in Rothwell on Sunday.",
   "events": [
    {
     "title": "Christingle service",
     "when": "Sun 13 Dec 4pm",
     "where": "Holy Trinity Church, Rothwell",
-    "note": "A one-hour family service. The carol service with Rothwell Temperance Band follows on Sun 20 Dec at 6pm (free).",
+    "note": "A one-hour family service. The carol service with Rothwell Temperance Band follows on Sun 20 Dec at 6pm.",
     "url": "https://www.achurchnearyou.com/church/3283/service-and-events/advent-christmas"
    },
    {
     "title": "Middleton Railway Santa Specials",
     "when": "Sat 12 & Sun 13 Dec",
     "where": "Moor Road, Hunslet, to Middleton Park",
-    "note": "Eight steam trips a day from 9:45am to 3:30pm. Adults £14.50. Book online; booking closes at 2am on the Thursday before.",
+    "note": "Eight 30-minute steam trips a day, 9:45am to 3:30pm. Book online; booking closes at 2am on the Thursday before. Check prices on the booking site.",
     "url": "https://middletonrailway.org.uk/?p=32033"
    },
    {
-    "title": "Christmas markets around the city",
-    "when": "Sat 12 Dec",
-    "where": "Left Bank (Cardigan Road), Corn Exchange and Albion Place",
-    "note": "Makers' market at Left Bank 10am–3pm, a mindful market at the Corn Exchange, and Artsmix crafts on Albion Place. Kirkgate Market has a record fair the same day.",
-    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
-   },
-   {
     "title": "Compass House Market",
-    "when": "Mon 7–Fri 11 Dec",
+    "when": "Until Fri 11 Dec",
     "where": "Kirkgate Market, Leeds",
     "note": "A pop-up market inside Kirkgate through the week.",
     "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
    },
    {
-    "title": "Carols in the Abbey",
-    "when": "Sun 13 Dec",
-    "where": "Kirkstall Abbey",
-    "note": "Carols with the Heritage Singers. Home Alone in Concert with Opera North is at Leeds Grand Theatre the same day.",
-    "url": "https://museumsandgalleries.leeds.gov.uk/whats-on/carols-in-the-abbey-7v82"
+    "title": "Saturday Christmas markets",
+    "when": "Sat 12 Dec",
+    "where": "Left Bank, Corn Exchange, Albion Place and Kirkgate",
+    "note": "Craft market at Left Bank, a mindful market at the Corn Exchange, Artsmix crafts on Albion Place, and a record fair at Kirkgate.",
+    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
    },
    {
     "title": "Leeds Christmas Market",
     "when": "Until 23 Dec",
-    "where": "City Square, Millennium Square and Victoria Gardens",
-    "note": "City Square stalls open 10:30am–7pm Sun–Thu and until 8pm Fri–Sat.",
+    "where": "City Square, Leeds",
+    "note": "Stalls and street food 10:30am–7pm Sun–Thu, and until 8pm Fri–Sat.",
     "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
    }
   ],
-  "tip": "Today starts foggy but should stay dry (top of about 8°C), and Tuesday and Wednesday are mild and grey. Thursday looks drizzly, so do errands early in the week. The weekend is mild (about 10°C) with only a small chance of drizzle: a morning Santa Special on Saturday, then a makers' market, works well. Christmas bin collection changes in Leeds don't start until Sun 20 Dec."
+  "tip": "Today and Wednesday are mild (up to about 12°C) but grey. Thursday looks wet, so get errands done early. Friday and Saturday turn colder (around 6°C) and mostly dry, which suits a morning Santa Special then a market. Christmas bin collection changes in Leeds don't start until Sun 20 Dec."
  },
  "review": {
   "week": "30 November – 6 December",
@@ -221,6 +216,6 @@
   ]
  },
  "trends": {
-  "note": "The strongest theme is who sets the rules for AI: YouTube is limiting payouts for AI music while UK ministers, OpenAI and MPs argue over whether new AI laws are needed."
+  "note": "The strongest theme is AI agents: tech giants are teaming up to connect them while Microsoft's AI chief warns they could pose a threat to the global economy."
  }
 }
