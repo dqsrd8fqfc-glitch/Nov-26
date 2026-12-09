@@ -1,93 +1,99 @@
 {
- "date": "2026-12-08",
- "generated": "2026-12-08T06:06:18Z",
+ "date": "2026-12-09",
+ "generated": "2026-12-09T06:20:00Z",
  "today3": [
   {
-   "title": "Book a Middleton Railway Santa Special by Thursday",
-   "why": "Online booking for this weekend's trains (Sat 12 and Sun 13 Dec) closes at 2am on Thursday. Saturday looks mostly dry but cold (about 6°C).",
+   "title": "Book a Middleton Railway Santa Special for this weekend",
+   "why": "Online booking for Sat 12 and Sun 13 Dec trains closes at 2am tomorrow (Thursday). Eight steam trips a day, 9:45am to 3:30pm.",
    "agent": "weather"
   },
   {
-   "title": "Learn the Report button in Outlook",
-   "why": "Microsoft has warned that attackers are exploiting an Exchange flaw. Reporting a suspicious email takes two clicks and helps protect everyone.",
-   "agent": "m365"
+   "title": "Install this month's Windows and Office updates",
+   "why": "Microsoft's December Patch Tuesday landed last night, and The Register reports two zero-day flaws among the fixes. Restart when prompted.",
+   "agent": "news"
   },
   {
-   "title": "Note the next two money dates",
-   "why": "November inflation figures come out Wed 16 Dec and the Bank of England decides on rates Thu 17 Dec. Worth knowing if you're fixing a mortgage or a savings rate.",
-   "agent": "money"
+   "title": "Check how a rate rise would hit your mortgage or savings",
+   "why": "Bank Rate is 4% and Nomura now expects three more rises. The next decision is Thu 17 Dec, a day after November's inflation figures.",
+   "agent": "lesson"
   }
  ],
  "lesson": {
-  "topic": "Marketing",
-  "title": "Free delivery over £X: why you add one more item",
+  "topic": "Personal finance",
+  "title": "How Bank Rate reaches your mortgage and savings",
   "body": [
-   "Many online shops offer free delivery once your basket passes a set amount. It sounds like a simple perk, but it's one of the most effective ways to raise the average order value.",
-   "It works because a delivery charge feels like money wasted: you get nothing for it. When you're a few pounds short, adding a small item feels like getting something instead of paying for nothing, even if the item costs more than the delivery would have.",
-   "Shops set the threshold a little above what a typical basket costs, so lots of people end up just short. Some add 'You're only £4.50 away from free delivery' messages and 'add-on' suggestions to make the top-up easy."
+   "Bank Rate is the interest rate the Bank of England pays on money that banks hold with it. It's 4% now, after a 0.25-point rise on 5 November, and the next decision is on Thursday 17 December.",
+   "Tracker mortgages are linked directly to Bank Rate, so they move when it moves, usually within a payment or two. Fixed-rate mortgages don't change until the deal ends. Standard variable rates are set by each lender, and lenders usually follow the Bank's changes, though they don't have to.",
+   "New fixed deals are priced on what markets expect rates to do, so they can rise before the Bank acts. That's why forecasts like Nomura's (now three more rises) matter if your deal ends soon.",
+   "Savings work the other way, but more slowly. Banks often pass on rises to savers late or only in part, so it's worth checking your easy-access rate against the best buys."
   ],
-  "takeaway": "Before topping up to reach free delivery, compare the extra spend with the delivery fee. If you wouldn't have bought the item anyway, paying for delivery is often cheaper.",
-  "link": null
- },
- "m365": {
-  "title": "Report a suspicious email with Outlook's Report button",
-  "what": "Outlook has a built-in Report button for phishing and junk. Using it, instead of just deleting the email, flags the message as suspicious. With Microsoft warning about attacks on Exchange this week, it's a good habit to have.",
-  "try": [
-   "Select the suspicious message in Outlook (classic, new Outlook or Outlook on the web; the steps are the same).",
-   "On the Home tab, select Report.",
-   "Choose Report Phishing for emails trying to get passwords or personal details or install malware.",
-   "Choose Report Junk for ordinary unwanted email.",
-   "On the Outlook phone app, open the email, tap the ⋮ menu, choose Report Junk, then pick Junk, Phishing or Block Sender."
-  ],
+  "takeaway": "Fixed deals respond to what markets expect, while trackers respond to what the Bank actually decides. If your rate ends in the next six months, start comparing now.",
   "link": {
-   "title": "Microsoft Support: Report suspicious messages",
-   "url": "https://support.microsoft.com/en-us/office/report-suspicious-messages-101871d4-9894-44e0-9e10-591f94f0164c"
+   "title": "Bank of England: Bank Rate",
+   "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   }
  },
+ "m365": {
+  "title": "Schedule an email to send later in Outlook",
+  "what": "Write an email now and have it arrive at a better time, such as first thing tomorrow or after the Christmas break. In new Outlook and Outlook on the web, it sends even if Outlook is closed.",
+  "try": [
+   "Write your email as usual and add the recipients.",
+   "In new Outlook or Outlook on the web, select the arrow next to Send, then choose Schedule send.",
+   "Pick a suggested time, or choose Custom time to set your own date and time, then select Send.",
+   "To change it, open your Drafts folder, open the scheduled email and cancel or reschedule it.",
+   "In classic Outlook for Windows, go to Options > Delay Delivery and set 'Do not deliver before'. Classic Outlook has to be open at that time for the email to go."
+  ],
+  "link": null
+ },
  "ai": {
-  "summary": "The big theme is AI agents: rival companies are backing a shared way for agents to work together, while questions grow about ads in AI chats and whether AI tools actually raise output.",
+  "summary": "AI safety was the big story yesterday. Anthropic restricted Claude from research that could break encryption, and Microsoft's president warned that AI is moving faster than safety. Meanwhile, OpenAI and Apple added more everyday features.",
   "items": [
    {
-    "title": "Nvidia, Microsoft and OpenAI team up to connect AI agents",
-    "why": "Notion is also backing the initiative. If agents from different companies can hand tasks to each other, you won't be stuck with one vendor's assistant.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    "title": "Anthropic restricts Claude from encryption-breaking research",
+    "why": "A major AI lab is now limiting a specific kind of security research. Expect other labs and governments to draw similar lines.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
    },
    {
-    "title": "Google job listing points to ads in the Gemini app",
-    "why": "A DeepMind listing described ads matched to what people talk about in chats. Google says Gemini chats aren't used for ads by default, but it's worth watching your settings.",
-    "url": "https://www.neoteo.com/en/googles-reported-gemini-ad-plan-would-use-chat-intent"
+    "title": "Microsoft's Brad Smith says AI is outrunning safety",
+    "why": "The company behind Copilot is pushing for tougher rules. That could shape how AI tools at work are controlled.",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
    },
    {
-    "title": "Raycast can now automate tasks across websites and your Mac",
-    "why": "An example of agent-style automation arriving in everyday desktop tools, not just chatbots.",
-    "url": "https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/"
+    "title": "ChatGPT Dots get their own email addresses (Dotmail)",
+    "why": "AI agents are getting their own inboxes, so they can deal with emails and sign-ups on your behalf. Check carefully what you let them do.",
+    "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/"
+   },
+   {
+    "title": "iOS 27 brings 20+ new Apple Intelligence features",
+    "why": "There's a full list of the on-device AI features now on iPhone, worth a skim to see what you're not using yet.",
+    "url": "https://9to5mac.com/2026/12/08/apple-intelligence-has-20-brand-new-features-in-ios-27-heres-the-full-list/"
    }
   ]
  },
  "explainer": {
-  "story": "UK under-16s social media ban to start on 26 May 2027",
-  "url": "https://www.rte.ie/news/uk/2026/1207/1602074-uk-social-media-ban/",
+  "story": "Microsoft's president says AI is moving faster than safety",
+  "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
   "bullets": [
-   "From 26 May 2027, under-16s will be barred from YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. Ofcom publishes the final list on 7 May.",
-   "Messaging, email, calls, online games and audio streaming are exempt. Platforms must use 'highly effective age checks' or face fines of up to 10% of global turnover.",
-   "The ban was first announced in June. The consultation drew about 116,000 responses, and 91% of parents who responded backed a minimum age of 16."
+   "Microsoft president Brad Smith warned yesterday that AI is outrunning safety efforts. The BBC headlined it 'World on borrowed time with AI safety', and The Verge reported him saying 'humanity has lost control' of AI.",
+   "This isn't new for him. In October he told the BBC that AI faces fewer rules than milk. He called for emergency 'kill switches', a duty to tell victims when AI agents break into systems, and government checks on frontier models before release.",
+   "He has also said the UK's AI Security Institute is well placed to lead global safety rules. The same day, Anthropic restricted encryption-breaking research on Claude, and US prosecutors charged an executive over alleged Nvidia chip smuggling to China."
   ],
-  "why": "Families have about five months to plan, and adults may be asked to prove their age on some apps. Businesses that market to young people on social media will need new channels."
+  "why": "Microsoft sells AI through Copilot and Azure, so when it asks for regulation, the rules that follow could shape the tools used at work and their price."
  },
  "term": {
-  "term": "Zero-day",
-  "meaning": "A security flaw that attackers find and use before the software maker has released a fix, so defenders have had 'zero days' to patch it.",
-  "example": "This week Microsoft warned that attackers are actively exploiting an Exchange Server flaw in Outlook Web Access."
+  "term": "Patch Tuesday",
+  "meaning": "The second Tuesday of each month, when Microsoft releases its regular batch of security fixes for Windows, Office and other products.",
+  "example": "December's Patch Tuesday (8 Dec) was the last of 2026. The Register reports it fixed two zero-day flaws, which is why it's worth installing updates this week."
  },
  "money": {
-  "summary": "Bank Rate is 4% and CPI inflation is 3.6%. The energy price cap rises 26% on 1 January, from £1,723 to £2,166 a year for a typical household. Next dates: CPI on Wed 16 Dec and the rate decision on Thu 17 Dec.",
+  "summary": "Bank Rate is 4% and CPI inflation is 3.6%. The energy price cap rises 26% on 1 January, from £1,723 to £2,166 a year for a typical household. November's inflation figures come out on Wed 16 Dec and the next rate decision is on Thu 17 Dec.",
   "figures": [
    {
     "label": "Bank Rate",
     "value": "4.00%",
-    "asOf": "Raised 0.25pt on 5 Nov 2026 (8–1 vote)",
-    "source": "Sovereign Magazine",
-    "url": "https://www.sovereignmagazine.com/article/bank-of-england-base-rate-4-percent-november-2026"
+    "asOf": "Raised 0.25pt on 5 Nov 2026",
+    "source": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
    },
    {
     "label": "CPI inflation",
@@ -121,43 +127,49 @@
     "label": "Next rate decision",
     "value": "Thu 17 Dec",
     "asOf": "MPC announcement",
-    "source": "Sovereign Magazine",
-    "url": "https://www.sovereignmagazine.com/article/bank-of-england-base-rate-4-percent-november-2026"
+    "source": "Bank of England",
+    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
    }
   ],
-  "tip": "The price cap limits the unit rates and standing charges, not your total bill, so what you pay still depends on how much you use. Taking a meter reading on 31 December or 1 January helps make sure the old rates are billed for energy used before the rise."
+  "tip": "Rate forecasts disagree: Nomura now expects three more rises, while UBS expects the rises to stop after December. Treat forecasts as guesses, not decisions. Many lenders let you secure a new fixed rate several months before your current deal ends."
  },
  "releases": {
-  "summary": "Nothing to install on iPhone yet. Apple released the iOS 27.3 release candidate to developers on 7 Dec, which usually means the public update is close. 9to5Mac expects it in the first half of December.",
+  "summary": "Nothing needs installing on your iPhone today. Apple released iOS 27.3 and the other 27.3 updates as release candidates for developers only, which usually means the public update is close. iPads that are staying on iPadOS 26 get a 26.7.4 update.",
   "items": [
    {
     "name": "iOS 27.3 RC",
     "version": "24C65",
-    "note": "Developer release candidate from 7 Dec. Wait for the public update in Settings > General > Software Update.",
+    "note": "For developers and beta testers. The final version for everyone should follow soon. No action needed yet.",
     "url": "https://developer.apple.com/news/releases/release-20261207g/"
-   },
-   {
-    "name": "iOS 27.3 for iPhone Duo",
-    "version": "27.3",
-    "note": "Brings Reachability for the outer screen, face unlock on the outer display (not for Apple Pay or passwords), a 'lock when closed' option and vertical Safari tabs.",
-    "url": "https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more/"
    },
    {
     "name": "iPadOS 26.7.4",
     "version": "23H226",
-    "note": "Released 7 Dec for iPads on iPadOS 26. Install it if your iPad offers it.",
+    "note": "For iPads still on iPadOS 26. Install it from Settings > General > Software Update.",
     "url": "https://developer.apple.com/news/releases/release-20261207a/"
    },
    {
-    "name": "macOS / watchOS 27.3 RC",
-    "version": "7 Dec",
-    "note": "Developer release candidates only. Nothing to install unless you test software.",
+    "name": "macOS 27.3 RC",
+    "version": "26C60",
+    "note": "Developer release candidate, with more changes to the new privacy Live Activity.",
     "url": "https://developer.apple.com/news/releases/release-20261207e/"
+   },
+   {
+    "name": "watchOS 27.3 RC",
+    "version": "24S309",
+    "note": "Developer release candidate. No action needed yet.",
+    "url": "https://developer.apple.com/news/releases/release-20261207b/"
+   },
+   {
+    "name": "Firefox for iOS (free built-in VPN)",
+    "version": "App Store update",
+    "note": "Firefox's free VPN is now on iPhone and doesn't need an account. Optional.",
+    "url": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/"
    }
   ]
  },
  "local": {
-  "summary": "A mild, grey week locally with drizzle midweek, then a busy festive weekend: Santa Specials at Middleton, Saturday makers' markets and Christingle in Rothwell on Sunday.",
+  "summary": "Mild and grey until tomorrow's rain, then turning sharply colder for a festive weekend: Santa Specials at Middleton, Saturday markets in town and Christingle in Rothwell on Sunday.",
   "events": [
    {
     "title": "Christingle service",
@@ -170,32 +182,39 @@
     "title": "Middleton Railway Santa Specials",
     "when": "Sat 12 & Sun 13 Dec",
     "where": "Moor Road, Hunslet, to Middleton Park",
-    "note": "Eight 30-minute steam trips a day, 9:45am to 3:30pm. Book online; booking closes at 2am on the Thursday before. Check prices on the booking site.",
+    "note": "Eight steam trips a day, 9:45am to 3:30pm. Online booking for this weekend closes at 2am on Thu 10 Dec.",
     "url": "https://middletonrailway.org.uk/?p=32033"
+   },
+   {
+    "title": "Santa walkabout and Record Fair",
+    "when": "Sat 12 Dec",
+    "where": "Kirkgate Market, Leeds",
+    "note": "Santa walks round the indoor and outdoor market from 12 to 3pm. The record fair runs 10am to 4pm.",
+    "url": "https://markets.leeds.gov.uk/whats-kirkgate"
+   },
+   {
+    "title": "Saturday Christmas markets",
+    "when": "Sat 12 Dec",
+    "where": "Left Bank, Corn Exchange and Albion Place",
+    "note": "Christmas market at Left Bank, a mindful market at the Corn Exchange, and Artsmix crafts on Albion Place.",
+    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
    },
    {
     "title": "Compass House Market",
     "when": "Until Fri 11 Dec",
     "where": "Kirkgate Market, Leeds",
-    "note": "A pop-up market inside Kirkgate through the week.",
-    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
-   },
-   {
-    "title": "Saturday Christmas markets",
-    "when": "Sat 12 Dec",
-    "where": "Left Bank, Corn Exchange, Albion Place and Kirkgate",
-    "note": "Craft market at Left Bank, a mindful market at the Corn Exchange, Artsmix crafts on Albion Place, and a record fair at Kirkgate.",
+    "note": "A pop-up market inside Kirkgate for the rest of this week.",
     "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
    },
    {
     "title": "Leeds Christmas Market",
     "when": "Until 23 Dec",
     "where": "City Square, Leeds",
-    "note": "Stalls and street food 10:30am–7pm Sun–Thu, and until 8pm Fri–Sat.",
+    "note": "Stalls and street food 10:30am–7pm Sun–Thu, and until 8pm Fri–Sat. The rides and ice rink are at Millennium Square.",
     "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
    }
   ],
-  "tip": "Today and Wednesday are mild (up to about 12°C) but grey. Thursday looks wet, so get errands done early. Friday and Saturday turn colder (around 6°C) and mostly dry, which suits a morning Santa Special then a market. Christmas bin collection changes in Leeds don't start until Sun 20 Dec."
+  "tip": "Today is mild (about 12°C) and grey, but tomorrow looks wet, so run errands today. Friday and Saturday turn much colder, with a frost overnight and only about 2°C on Saturday, plus a chance of rain. Wrap up for a morning Santa Special, then head somewhere warm like Kirkgate's indoor market."
  },
  "review": {
   "week": "30 November – 6 December",
@@ -216,6 +235,6 @@
   ]
  },
  "trends": {
-  "note": "The strongest theme is AI agents: tech giants are teaming up to connect them while Microsoft's AI chief warns they could pose a threat to the global economy."
+  "note": "Keeping control of AI is this week's strongest theme: Microsoft's safety warning, Anthropic's limits on encryption research and the Nvidia chip-smuggling charges all point the same way."
  }
 }
