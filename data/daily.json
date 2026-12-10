@@ -1,92 +1,92 @@
 {
- "date": "2026-12-09",
- "generated": "2026-12-09T06:20:00Z",
+ "date": "2026-12-10",
+ "generated": "2026-12-10T06:11:59Z",
  "today3": [
   {
-   "title": "Book a Middleton Railway Santa Special for this weekend",
-   "why": "Online booking for Sat 12 and Sun 13 Dec trains closes at 2am tomorrow (Thursday). Eight steam trips a day, 9:45am to 3:30pm.",
-   "agent": "weather"
+   "title": "Let Windows install December's .NET update, then restart",
+   "why": "A critical .NET Framework flaw called NemesIIS is being actively exploited, and the NCSC wants organisations to act now. It mainly targets web servers, but home PCs get the same fix through Windows Update.",
+   "agent": "explainer"
   },
   {
-   "title": "Install this month's Windows and Office updates",
-   "why": "Microsoft's December Patch Tuesday landed last night, and The Register reports two zero-day flaws among the fixes. Restart when prompted.",
+   "title": "Be wary of unexpected calls or emails about your investments",
+   "why": "Hargreaves Lansdown says hackers took names, dates of birth, NI numbers and holding balances. Passwords and money weren't affected, but stolen details like these are often used to make scam calls sound convincing.",
    "agent": "news"
   },
   {
-   "title": "Check how a rate rise would hit your mortgage or savings",
-   "why": "Bank Rate is 4% and Nomura now expects three more rises. The next decision is Thu 17 Dec, a day after November's inflation figures.",
-   "agent": "lesson"
+   "title": "Plan the weekend around Friday's frost",
+   "why": "It's wet today, Friday is dry but only about 5°C, and Saturday starts below freezing. There's Leeds v Liverpool at Elland Road and Shed Seven at the O2 Academy on Saturday, then Christingle in Rothwell on Sunday at 4pm.",
+   "agent": "weather"
   }
  ],
  "lesson": {
-  "topic": "Personal finance",
-  "title": "How Bank Rate reaches your mortgage and savings",
+  "topic": "Tech",
+  "title": "Attack surface: why a 'critical' flaw may not reach your laptop",
   "body": [
-   "Bank Rate is the interest rate the Bank of England pays on money that banks hold with it. It's 4% now, after a 0.25-point rise on 5 November, and the next decision is on Thursday 17 December.",
-   "Tracker mortgages are linked directly to Bank Rate, so they move when it moves, usually within a payment or two. Fixed-rate mortgages don't change until the deal ends. Standard variable rates are set by each lender, and lenders usually follow the Bank's changes, though they don't have to.",
-   "New fixed deals are priced on what markets expect rates to do, so they can rise before the Bank acts. That's why forecasts like Nomura's (now three more rises) matter if your deal ends soon.",
-   "Savings work the other way, but more slowly. Banks often pass on rises to savers late or only in part, so it's worth checking your easy-access rate against the best buys."
+   "Security warnings rate how bad a flaw is, but how exposed you are depends on your attack surface: the parts of a system that an outsider can actually reach.",
+   "NemesIIS is a good example. The bug is in ASP.NET, which is part of the .NET Framework and is used by IIS, Microsoft's web server. A server that runs IIS takes requests from the internet all day, so anyone can try the flaw on it. An ordinary laptop doesn't run IIS unless someone has turned it on, so the flaw has no open door to come in through.",
+   "That's why the NCSC is telling organisations to act immediately, while home users mainly need to let Windows Update do its job. The update is still worth installing, because features and apps can quietly add new ways in.",
+   "The same idea is a good habit for everything else: switch off features you don't use, remove apps you've stopped using, and don't make devices reachable from the internet unless you need to."
   ],
-  "takeaway": "Fixed deals respond to what markets expect, while trackers respond to what the Bank actually decides. If your rate ends in the next six months, start comparing now.",
+  "takeaway": "How dangerous a flaw is depends on whether attackers can reach it. Keep your attack surface small, and keep updating whatever's left.",
   "link": {
-   "title": "Bank of England: Bank Rate",
-   "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+   "title": "BBC: Businesses told to patch systems over Microsoft vulnerability",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
   }
  },
  "m365": {
-  "title": "Schedule an email to send later in Outlook",
-  "what": "Write an email now and have it arrive at a better time, such as first thing tomorrow or after the Christmas break. In new Outlook and Outlook on the web, it sends even if Outlook is closed.",
+  "title": "Summarise a long email thread with Copilot in Outlook",
+  "what": "If you come back to a long reply-all chain, Copilot can sum up the main points and decisions so you don't have to scroll through it. It's in new Outlook, Outlook on the web and the mobile apps. You need a Microsoft 365 plan that includes Copilot.",
   "try": [
-   "Write your email as usual and add the recipients.",
-   "In new Outlook or Outlook on the web, select the arrow next to Send, then choose Schedule send.",
-   "Pick a suggested time, or choose Custom time to set your own date and time, then select Send.",
-   "To change it, open your Drafts folder, open the scheduled email and cancel or reschedule it.",
-   "In classic Outlook for Windows, go to Options > Delay Delivery and set 'Do not deliver before'. Classic Outlook has to be open at that time for the email to go."
+   "Open the first or latest email in the conversation.",
+   "At the top of the message, select Summarize (it may be labelled Summary by Copilot).",
+   "Read the summary. The numbered references link back to the emails it came from.",
+   "Check anything important against the original emails before you act on it, especially dates and figures.",
+   "If you don't see the button, your account may not have Copilot yet, or you may be in classic Outlook."
   ],
   "link": null
  },
  "ai": {
-  "summary": "AI safety was the big story yesterday. Anthropic restricted Claude from research that could break encryption, and Microsoft's president warned that AI is moving faster than safety. Meanwhile, OpenAI and Apple added more everyday features.",
+  "summary": "AI safety rules and AI agents were the main stories. Anthropic and OpenAI both tightened what their chatbots can be used for, while Google rolled out its Gemini agent to businesses worldwide.",
   "items": [
    {
-    "title": "Anthropic restricts Claude from encryption-breaking research",
-    "why": "A major AI lab is now limiting a specific kind of security research. Expect other labs and governments to draw similar lines.",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+    "title": "Anthropic bans use of Claude to break cryptography",
+    "why": "A clear line on a sensitive kind of security research. Expect other labs and regulators to set similar limits.",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWTNRa01Cdmo4YzdGSU1Lcm9FeGl1RzJ1ckVlRkFyUE90WWk0V203WVQ5ZlJid0FqY0xaTVhKQV9XdVRrcEVDS0NJUzNvUWJiV3lqbVY0WU5xc2Q0ekVEV1A3X2VoV3ZkaV9JUE5xVXpKVUJzOFJTUngtUWVfOWlyelh0b3A3YlA4WThqaXhaZllsSU9MYlJrckxrYmk?oc=5"
    },
    {
-    "title": "Microsoft's Brad Smith says AI is outrunning safety",
-    "why": "The company behind Copilot is pushing for tougher rules. That could shape how AI tools at work are controlled.",
-    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+    "title": "OpenAI adds violence warnings and 24-hour pauses to ChatGPT",
+    "why": "ChatGPT can now warn people, end chats and pause accounts during worrying conversations, which shows how chatbots are now being moderated.",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QeTV1dC1fcDMwN1VHYW8wbnJaMUIzRVNlZXRVMlUwdUtkZk5JdG53R0xZdWJZNW4zeEpDakhtdlFmNjQtcHVUbmd3eFZaUnkwLW01ZUVlUGV3Zy05NXIwYzRQVEVuVkNSMThvZVJicl9maWpKRnBVRg?oc=5"
    },
    {
-    "title": "ChatGPT Dots get their own email addresses (Dotmail)",
-    "why": "AI agents are getting their own inboxes, so they can deal with emails and sign-ups on your behalf. Check carefully what you let them do.",
-    "url": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/"
+    "title": "Gemini Agent for Business goes global",
+    "why": "Google's office-work agent now competes directly with Microsoft Copilot for the same jobs.",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCb3U5SDhFc0o1QnUzVjZoWWVCRzI4ajJOQThEODBHTkZFMFBSSWJXOGFsVEV3TGFHUzRtcUhGbWdkT3BiY3REV0tycnZMb2lCNnpwS2xlSGlyQ3Y5TUgyV19VVjZuSTd5X25YX2FWZTBlQnNKZ21ySFJSaw?oc=5"
    },
    {
-    "title": "iOS 27 brings 20+ new Apple Intelligence features",
-    "why": "There's a full list of the on-device AI features now on iPhone, worth a skim to see what you're not using yet.",
-    "url": "https://9to5mac.com/2026/12/08/apple-intelligence-has-20-brand-new-features-in-ios-27-heres-the-full-list/"
+    "title": "iOS 27.3 code hints at ChatGPT and Claude on Apple HomeView",
+    "why": "This is still a leak, not a launch, but it suggests Apple will let other companies' AI into the home as well as the iPhone.",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOU9vSWtGMWFFTDlqRzkxUHJDMm94X1pQUDQxbGRvZV9KLXliWmRPeW5CRkV5Y19FMFBTY2hSZTNYWVNPdklxTXNzQU1qMDBua0xjZW1rdVU3MVV0VTZlQUFMZzVQUWxBREVTRzVDT2dqUGt1UWdzbDNNR1poWkF2NU4tRWkwa0NaMzVtZmZyRDQ?oc=5"
    }
   ]
  },
  "explainer": {
-  "story": "Microsoft's president says AI is moving faster than safety",
-  "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+  "story": "NemesIIS: UK told to act immediately over a critical Microsoft flaw",
+  "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
   "bullets": [
-   "Microsoft president Brad Smith warned yesterday that AI is outrunning safety efforts. The BBC headlined it 'World on borrowed time with AI safety', and The Verge reported him saying 'humanity has lost control' of AI.",
-   "This isn't new for him. In October he told the BBC that AI faces fewer rules than milk. He called for emergency 'kill switches', a duty to tell victims when AI agents break into systems, and government checks on frontier models before release.",
-   "He has also said the UK's AI Security Institute is well placed to lead global safety rules. The same day, Anthropic restricted encryption-breaking research on Claude, and US prosecutors charged an executive over alleged Nvidia chip smuggling to China."
+   "NemesIIS (CVE-2026-142748) is a flaw in ASP.NET in Microsoft's .NET Framework (versions 3.5 and 4.6.2 to 4.8.1). Attackers can use it against IIS web servers and against business apps built on it. ASP.NET Core and .NET 5 and later aren't affected.",
+   "The NCSC confirmed on 9 December that the flaw is being actively exploited and told UK organisations to take immediate action. The Register reports widespread attacks within hours of it being disclosed.",
+   "The fix is Microsoft's December .NET Framework security update, followed by a restart. The NCSC also says to ask software suppliers whether their products are affected, isolate any servers that can't be patched, and check for signs of compromise."
   ],
-  "why": "Microsoft sells AI through Copilot and Azure, so when it asks for regulation, the rules that follow could shape the tools used at work and their price."
+  "why": "Lots of websites and business systems run on IIS, including ones from suppliers you might not think of. For most people at home, installing Windows updates and restarting is enough."
  },
  "term": {
-  "term": "Patch Tuesday",
-  "meaning": "The second Tuesday of each month, when Microsoft releases its regular batch of security fixes for Windows, Office and other products.",
-  "example": "December's Patch Tuesday (8 Dec) was the last of 2026. The Register reports it fixed two zero-day flaws, which is why it's worth installing updates this week."
+  "term": "Dot plot",
+  "meaning": "A chart the US Federal Reserve publishes four times a year. Each dot shows where one policymaker expects interest rates to be at the end of each year.",
+  "example": "Yesterday the Fed raised rates to 4–4.25%, and its dot plot suggests rates end 2027 at about 4.6%. That would mean more rises next year."
  },
  "money": {
-  "summary": "Bank Rate is 4% and CPI inflation is 3.6%. The energy price cap rises 26% on 1 January, from £1,723 to £2,166 a year for a typical household. November's inflation figures come out on Wed 16 Dec and the next rate decision is on Thu 17 Dec.",
+  "summary": "Bank Rate is 4% and CPI inflation is 3.6%. The energy price cap rises 26% to £2,166 a year on 1 January. Yesterday the US Fed raised its rate to 4–4.25% and signalled more rises in 2027. November's inflation figures come out on Wed 16 Dec and the Bank of England's next decision is on Thu 17 Dec.",
   "figures": [
    {
     "label": "Bank Rate",
@@ -100,7 +100,7 @@
     "value": "3.6%",
     "asOf": "Year to October 2026 (up from 3.5%)",
     "source": "ONS",
-    "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026"
+    "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/latest"
    },
    {
     "label": "Energy price cap now",
@@ -117,11 +117,18 @@
     "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"
    },
    {
+    "label": "US Fed funds rate",
+    "value": "4.00–4.25%",
+    "asOf": "Raised 0.25pt on 9 Dec 2026",
+    "source": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
+   },
+   {
     "label": "Next CPI release",
     "value": "Wed 16 Dec",
     "asOf": "November figures",
     "source": "ONS",
-    "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/october2026"
+    "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/latest"
    },
    {
     "label": "Next rate decision",
@@ -131,15 +138,15 @@
     "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
    }
   ],
-  "tip": "Rate forecasts disagree: Nomura now expects three more rises, while UBS expects the rises to stop after December. Treat forecasts as guesses, not decisions. Many lenders let you secure a new fixed rate several months before your current deal ends."
+  "tip": "After a data breach, scammers often call or email using the real details they've stolen. A genuine firm won't ask you to move money or give your full password. If you're unsure, hang up and call back on the number on the firm's website or your statement."
  },
  "releases": {
-  "summary": "Nothing needs installing on your iPhone today. Apple released iOS 27.3 and the other 27.3 updates as release candidates for developers only, which usually means the public update is close. iPads that are staying on iPadOS 26 get a 26.7.4 update.",
+  "summary": "Nothing new needs installing on your iPhone today. iOS 27.3 is still a release candidate for developers, which usually means the public update is days away. iPads that are staying on iPadOS 26 can get 26.7.4 now.",
   "items": [
    {
     "name": "iOS 27.3 RC",
     "version": "24C65",
-    "note": "For developers and beta testers. The final version for everyone should follow soon. No action needed yet.",
+    "note": "For developers and beta testers only. The public release should follow soon. No action needed yet.",
     "url": "https://developer.apple.com/news/releases/release-20261207g/"
    },
    {
@@ -151,70 +158,70 @@
    {
     "name": "macOS 27.3 RC",
     "version": "26C60",
-    "note": "Developer release candidate, with more changes to the new privacy Live Activity.",
+    "note": "Developer release candidate. No action needed yet.",
     "url": "https://developer.apple.com/news/releases/release-20261207e/"
    },
    {
-    "name": "watchOS 27.3 RC",
-    "version": "24S309",
-    "note": "Developer release candidate. No action needed yet.",
-    "url": "https://developer.apple.com/news/releases/release-20261207b/"
+    "name": "HomeView Software",
+    "version": "27.2.2 (24V560)",
+    "note": "Released 2 Dec. HomeView updates itself automatically.",
+    "url": "https://developer.apple.com/news/releases/release-20261202a/"
    },
    {
-    "name": "Firefox for iOS (free built-in VPN)",
-    "version": "App Store update",
-    "note": "Firefox's free VPN is now on iPhone and doesn't need an account. Optional.",
-    "url": "https://9to5mac.com/2026/12/08/firefox-expands-its-free-built-in-vpn-to-ios-no-account-required/"
+    "name": "New Apple wallpaper",
+    "version": "Download",
+    "note": "An optional free wallpaper for iPhone and Mac.",
+    "url": "https://9to5mac.com/2026/12/09/apple-releases-beautiful-new-wallpaper-for-iphone-and-mac-download-here/"
    }
   ]
  },
  "local": {
-  "summary": "Mild and grey until tomorrow's rain, then turning sharply colder for a festive weekend: Santa Specials at Middleton, Saturday markets in town and Christingle in Rothwell on Sunday.",
+  "summary": "A wet Thursday, then a frosty, dry Friday. The weekend brings Leeds v Liverpool, Shed Seven, carols across the city and Christingle in Rothwell.",
   "events": [
    {
-    "title": "Christingle service",
+    "title": "Christingle",
     "when": "Sun 13 Dec 4pm",
     "where": "Holy Trinity Church, Rothwell",
-    "note": "A one-hour family service. The carol service with Rothwell Temperance Band follows on Sun 20 Dec at 6pm.",
-    "url": "https://www.achurchnearyou.com/church/3283/service-and-events/advent-christmas"
+    "note": "A one-hour family service with carols. The carol service with Rothwell Temperance Band follows on Sun 20 Dec at 6pm and is free.",
+    "url": "https://www.achurchnearyou.com/church/3283/service-and-events/events/1371808/"
    },
    {
-    "title": "Middleton Railway Santa Specials",
-    "when": "Sat 12 & Sun 13 Dec",
-    "where": "Moor Road, Hunslet, to Middleton Park",
-    "note": "Eight steam trips a day, 9:45am to 3:30pm. Online booking for this weekend closes at 2am on Thu 10 Dec.",
-    "url": "https://middletonrailway.org.uk/?p=32033"
-   },
-   {
-    "title": "Santa walkabout and Record Fair",
+    "title": "Leeds United v Liverpool",
     "when": "Sat 12 Dec",
-    "where": "Kirkgate Market, Leeds",
-    "note": "Santa walks round the indoor and outdoor market from 12 to 3pm. The record fair runs 10am to 4pm.",
-    "url": "https://markets.leeds.gov.uk/whats-kirkgate"
+    "where": "Elland Road",
+    "note": "A Premier League home game. Check the kick-off time before you go, and expect busy roads around the ground.",
+    "url": "https://www.espn.com/soccer/team/fixtures/_/id/357/leeds-united"
    },
    {
-    "title": "Saturday Christmas markets",
-    "when": "Sat 12 Dec",
-    "where": "Left Bank, Corn Exchange and Albion Place",
-    "note": "Christmas market at Left Bank, a mindful market at the Corn Exchange, and Artsmix crafts on Albion Place.",
-    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
+    "title": "Shed Seven",
+    "when": "Sat 12 & Sun 13 Dec 7pm",
+    "where": "O2 Academy Leeds",
+    "note": "The York band plays two nights in a row.",
+    "url": "https://www.visitleeds.co.uk/christmas/whats-on/"
    },
    {
-    "title": "Compass House Market",
-    "when": "Until Fri 11 Dec",
-    "where": "Kirkgate Market, Leeds",
-    "note": "A pop-up market inside Kirkgate for the rest of this week.",
-    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
+    "title": "Sunday carols",
+    "when": "Sun 13 Dec",
+    "where": "Kirkstall Abbey, Leeds Cathedral and Leeds Minster",
+    "note": "Carols in the Abbey, the Cathedral carol service and Nine Lessons and Carols at the Minster.",
+    "url": "https://www.visitleeds.co.uk/christmas/whats-on/"
+   },
+   {
+    "title": "Boar Lane Carols",
+    "when": "Mon 14–Fri 18 Dec",
+    "where": "Holy Trinity Church, Boar Lane",
+    "note": "Five evenings of interactive carols, with food and drink stalls.",
+    "url": "https://www.visitleeds.co.uk/christmas/whats-on/"
    },
    {
     "title": "Leeds Christmas Market",
     "when": "Until 23 Dec",
     "where": "City Square, Leeds",
-    "note": "Stalls and street food 10:30am–7pm Sun–Thu, and until 8pm Fri–Sat. The rides and ice rink are at Millennium Square.",
+    "note": "Open 10:30am–7pm Sun–Thu and until 8pm Fri–Sat. On Sat 12 Dec there are also markets at Albion Place, the Corn Exchange and Left Bank.",
     "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
    }
   ],
-  "tip": "Today is mild (about 12°C) and grey, but tomorrow looks wet, so run errands today. Friday and Saturday turn much colder, with a frost overnight and only about 2°C on Saturday, plus a chance of rain. Wrap up for a morning Santa Special, then head somewhere warm like Kirkgate's indoor market."
+  "tip": "Rain is likely for most of today (about 11°C), so stay in or run errands under cover. Friday is the best day to be outside: dry but grey, and only about 5°C after a frost. Saturday starts at around −1°C with a chance of drizzle later, so for a day in town wrap up and do the market in the morning. Christmas bin collection changes start on Sun 20 Dec, so check your new dates at leeds.gov.uk/xmasbins."
  },
  "review": {
   "week": "30 November – 6 December",
@@ -235,6 +242,6 @@
   ]
  },
  "trends": {
-  "note": "Keeping control of AI is this week's strongest theme: Microsoft's safety warning, Anthropic's limits on encryption research and the Nvidia chip-smuggling charges all point the same way."
+  "note": "Security is this week's strongest theme: Patch Tuesday, the exploited NemesIIS flaw and the Hargreaves Lansdown breach all landed within two days, alongside the Fed's rate rise."
  }
 }
