@@ -18,7 +18,8 @@
   "Knowledge cut-off: why AI can be confidently out of date",
   "Free delivery over £X: why you add one more item",
   "How Bank Rate reaches your mortgage and savings",
-  "Attack surface: why a 'critical' flaw may not reach your laptop"
+  "Attack surface: why a 'critical' flaw may not reach your laptop",
+  "Triggers: the three ways a Power Automate flow starts"
  ],
  "terms": [
   "Cascading failure",
@@ -39,7 +40,8 @@
   "Frontier model",
   "Zero-day",
   "Patch Tuesday",
-  "Dot plot"
+  "Dot plot",
+  "Remote code execution (RCE)"
  ],
  "m365": [
   "Keep important files on your device with OneDrive",
@@ -60,6 +62,7 @@
   "Turn off Power Automate flows you no longer use",
   "Report a suspicious email with Outlook's Report button",
   "Schedule an email to send later in Outlook",
-  "Summarise a long email thread with Copilot in Outlook"
+  "Summarise a long email thread with Copilot in Outlook",
+  "Add a trigger condition so a flow only runs when it should"
  ]
 }

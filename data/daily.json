@@ -1,99 +1,102 @@
 {
- "date": "2026-12-10",
- "generated": "2026-12-10T06:11:59Z",
+ "date": "2026-12-11",
+ "generated": "2026-12-11T06:26:26Z",
  "today3": [
   {
-   "title": "Let Windows install December's .NET update, then restart",
-   "why": "A critical .NET Framework flaw called NemesIIS is being actively exploited, and the NCSC wants organisations to act now. It mainly targets web servers, but home PCs get the same fix through Windows Update.",
-   "agent": "explainer"
-  },
-  {
-   "title": "Be wary of unexpected calls or emails about your investments",
-   "why": "Hargreaves Lansdown says hackers took names, dates of birth, NI numbers and holding balances. Passwords and money weren't affected, but stolen details like these are often used to make scam calls sound convincing.",
-   "agent": "news"
-  },
-  {
-   "title": "Plan the weekend around Friday's frost",
-   "why": "It's wet today, Friday is dry but only about 5°C, and Saturday starts below freezing. There's Leeds v Liverpool at Elland Road and Shed Seven at the O2 Academy on Saturday, then Christingle in Rothwell on Sunday at 4pm.",
+   "title": "Get outside today: it's the driest day for a while",
+   "why": "Today stays dry after a frosty start, peaking around 5°C. Saturday starts at about −1°C, with drizzle possible from mid-afternoon and likely in the evening. Do outdoor errands, or the Leeds Christmas Market, today or on Saturday morning.",
    "agent": "weather"
+  },
+  {
+   "title": "Stop a noisy Power Automate flow from running for nothing",
+   "why": "Add a trigger condition so the flow only starts when it matters, such as an email with a particular subject. Runs that don't match aren't counted and don't fill your run history.",
+   "agent": "m365"
+  },
+  {
+   "title": "Note next week's two money dates",
+   "why": "November inflation figures come out on Wed 16 Dec, and the Bank of England decides on rates on Thu 17 Dec. A Reuters poll found a narrow majority of economists expect Bank Rate to stay at 4%, but some banks forecast a rise. If you're choosing a mortgage or savings deal, it's worth knowing when the decision lands.",
+   "agent": "money"
   }
  ],
  "lesson": {
-  "topic": "Tech",
-  "title": "Attack surface: why a 'critical' flaw may not reach your laptop",
+  "topic": "Microsoft 365 / Power Automate",
+  "title": "Triggers: the three ways a Power Automate flow starts",
   "body": [
-   "Security warnings rate how bad a flaw is, but how exposed you are depends on your attack surface: the parts of a system that an outsider can actually reach.",
-   "NemesIIS is a good example. The bug is in ASP.NET, which is part of the .NET Framework and is used by IIS, Microsoft's web server. A server that runs IIS takes requests from the internet all day, so anyone can try the flaw on it. An ordinary laptop doesn't run IIS unless someone has turned it on, so the flaw has no open door to come in through.",
-   "That's why the NCSC is telling organisations to act immediately, while home users mainly need to let Windows Update do its job. The update is still worth installing, because features and apps can quietly add new ways in.",
-   "The same idea is a good habit for everything else: switch off features you don't use, remove apps you've stopped using, and don't make devices reachable from the internet unless you need to."
+   "Every Power Automate cloud flow begins with exactly one trigger, the event that tells it to run. Everything after the trigger is an action.",
+   "There are three kinds of trigger. Automated triggers fire when something happens, such as 'When a new email arrives (V3)' in Outlook. Instant triggers run when you press a button, using 'Manually trigger a flow'. Scheduled triggers use 'Recurrence' to run at set times, such as every weekday at 8am.",
+   "Picking the right type saves effort. If a job depends on an event, use an automated trigger instead of a schedule that checks every hour. If you only need it now and then, a button keeps you in control.",
+   "Automated triggers can fire more often than you'd like. Trigger conditions, in the trigger's Settings, let you filter out the runs you don't need. Today's Microsoft 365 tip shows how."
   ],
-  "takeaway": "How dangerous a flaw is depends on whether attackers can reach it. Keep your attack surface small, and keep updating whatever's left.",
+  "takeaway": "Choose the trigger first: event (automated), button (instant) or clock (scheduled). Then filter it so it fires only when it matters.",
   "link": {
-   "title": "BBC: Businesses told to patch systems over Microsoft vulnerability",
-   "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss"
+   "title": "Microsoft Learn: Get started with triggers",
+   "url": "https://learn.microsoft.com/en-us/power-automate/triggers-introduction"
   }
  },
  "m365": {
-  "title": "Summarise a long email thread with Copilot in Outlook",
-  "what": "If you come back to a long reply-all chain, Copilot can sum up the main points and decisions so you don't have to scroll through it. It's in new Outlook, Outlook on the web and the mobile apps. You need a Microsoft 365 plan that includes Copilot.",
+  "title": "Add a trigger condition so a flow only runs when it should",
+  "what": "A trigger condition is a rule on the trigger itself. If the condition isn't met, the flow doesn't run, nothing is added to the run history, and no API request is used. That's tidier than putting a Condition step after the trigger.",
   "try": [
-   "Open the first or latest email in the conversation.",
-   "At the top of the message, select Summarize (it may be labelled Summary by Copilot).",
-   "Read the summary. The numbered references link back to the emails it came from.",
-   "Check anything important against the original emails before you act on it, especially dates and figures.",
-   "If you don't see the button, your account may not have Copilot yet, or you may be in classic Outlook."
+   "In Power Automate, go to My flows, select the flow and choose Edit.",
+   "Select the trigger card (for example 'When a new email arrives (V3)'), then open Settings.",
+   "Next to Trigger conditions, select + Add and enter an expression that starts with @. For example: @contains(triggerOutputs()?['body/subject'], 'Invoice')",
+   "Add more conditions with + Add. All of them must be true. To accept any one of them, use @or(…, …) instead.",
+   "Save the flow, send yourself a matching and a non-matching test email, and check that only the matching one shows up in the run history."
   ],
-  "link": null
+  "link": {
+   "title": "Microsoft Learn: Customize your triggers with conditions",
+   "url": "https://learn.microsoft.com/en-us/power-automate/customize-triggers"
+  }
  },
  "ai": {
-  "summary": "AI safety rules and AI agents were the main stories. Anthropic and OpenAI both tightened what their chatbots can be used for, while Google rolled out its Gemini agent to businesses worldwide.",
+  "summary": "AI assistants are spreading into more places. Anthropic opened Claude Duet in more than 150 countries, and Apple's HomeView now runs ChatGPT, Claude and Gemini apps. Meanwhile, the critical NemesIIS flaw is a reminder that AI is finding security bugs faster than ever.",
   "items": [
    {
-    "title": "Anthropic bans use of Claude to break cryptography",
-    "why": "A clear line on a sensitive kind of security research. Expect other labs and regulators to set similar limits.",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWTNRa01Cdmo4YzdGSU1Lcm9FeGl1RzJ1ckVlRkFyUE90WWk0V203WVQ5ZlJid0FqY0xaTVhKQV9XdVRrcEVDS0NJUzNvUWJiV3lqbVY0WU5xc2Q0ekVEV1A3X2VoV3ZkaV9JUE5xVXpKVUJzOFJTUngtUWVfOWlyelh0b3A3YlA4WThqaXhaZllsSU9MYlJrckxrYmk?oc=5"
+    "title": "Claude Duet drops its waitlist and expands to more than 150 countries",
+    "why": "Anthropic's autonomous work agent is now open to many more people. That puts it head to head with Google's and OpenAI's agents for everyday office tasks.",
+    "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/"
    },
    {
-    "title": "OpenAI adds violence warnings and 24-hour pauses to ChatGPT",
-    "why": "ChatGPT can now warn people, end chats and pause accounts during worrying conversations, which shows how chatbots are now being moderated.",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QeTV1dC1fcDMwN1VHYW8wbnJaMUIzRVNlZXRVMlUwdUtkZk5JdG53R0xZdWJZNW4zeEpDakhtdlFmNjQtcHVUbmd3eFZaUnkwLW01ZUVlUGV3Zy05NXIwYzRQVEVuVkNSMThvZVJicl9maWpKRnBVRg?oc=5"
+    "title": "HomeView 27.3 adds ChatGPT, Claude and Gemini apps",
+    "why": "Apple is letting other companies' AI assistants into the home, not just onto the iPhone. You can now choose which chatbot you talk to on the device.",
+    "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/"
    },
    {
-    "title": "Gemini Agent for Business goes global",
-    "why": "Google's office-work agent now competes directly with Microsoft Copilot for the same jobs.",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCb3U5SDhFc0o1QnUzVjZoWWVCRzI4ajJOQThEODBHTkZFMFBSSWJXOGFsVEV3TGFHUzRtcUhGbWdkT3BiY3REV0tycnZMb2lCNnpwS2xlSGlyQ3Y5TUgyV19VVjZuSTd5X25YX2FWZTBlQnNKZ21ySFJSaw?oc=5"
+    "title": "Google adds on-screen visual answers to Search Live",
+    "why": "Search is turning into a live conversation about what your camera sees, rather than a list of links.",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CMW54T3ZJclpXWFZRcWdUMFpwS3VJYlBsN2U5b0pMbUtSOHI1X0NoVjYzYUdPbzMyNXRKWW0zWmphd0lnQmlqOHR6aURaNUtZemdEMmJaWXZFOXpUUF9PRzNZWGFiX0M4ek45bGpoVzFTV3NPZ3c?oc=5"
    },
    {
-    "title": "iOS 27.3 code hints at ChatGPT and Claude on Apple HomeView",
-    "why": "This is still a leak, not a launch, but it suggests Apple will let other companies' AI into the home as well as the iPhone.",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOU9vSWtGMWFFTDlqRzkxUHJDMm94X1pQUDQxbGRvZV9KLXliWmRPeW5CRkV5Y19FMFBTY2hSZTNYWVNPdklxTXNzQU1qMDBua0xjZW1rdVU3MVV0VTZlQUFMZzVQUWxBREVTRzVDT2dqUGt1UWdzbDNNR1poWkF2NU4tRWkwa0NaMzVtZmZyRDQ?oc=5"
+    "title": "NemesIIS was found with help from OpenAI's models",
+    "why": "Searchlight Cyber used Codex and OpenAI's Daybreak models to find the critical .NET flaw, and attackers exploited it within hours of the patch. AI is speeding up both finding and fixing bugs, so install updates promptly.",
+    "url": "https://securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure"
    }
   ]
  },
  "explainer": {
-  "story": "NemesIIS: UK told to act immediately over a critical Microsoft flaw",
-  "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+  "story": "Nvidia says it will change how it sells AI chips to stop them being smuggled",
+  "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
   "bullets": [
-   "NemesIIS (CVE-2026-142748) is a flaw in ASP.NET in Microsoft's .NET Framework (versions 3.5 and 4.6.2 to 4.8.1). Attackers can use it against IIS web servers and against business apps built on it. ASP.NET Core and .NET 5 and later aren't affected.",
-   "The NCSC confirmed on 9 December that the flaw is being actively exploited and told UK organisations to take immediate action. The Register reports widespread attacks within hours of it being disclosed.",
-   "The fix is Microsoft's December .NET Framework security update, followed by a restart. The NCSC also says to ask software suppliers whether their products are affected, isolate any servers that can't be patched, and check for signs of compromise."
+   "The US bans exports of Nvidia's most advanced AI chips to China. At a Senate Banking Committee hearing on 3 Dec, Jensen Huang said he believes computers containing Nvidia chips are being smuggled there, though he said the company didn't knowingly sell to anyone diverting them.",
+   "Nvidia has already set up a board committee on export compliance. Since 30 Nov, non-US cloud providers have had to use a tool called Fleet Intelligence, which checks each chip's identity and location.",
+   "Huang has now gone further, telling a House hearing that Nvidia will 'retain ownership' of AI cloud systems instead of simply selling them. That would make it much harder for the hardware to end up somewhere it shouldn't."
   ],
-  "why": "Lots of websites and business systems run on IIS, including ones from suppliers you might not think of. For most people at home, installing Windows updates and restarting is enough."
+  "why": "If Nvidia keeps ownership and rents out capacity, its business starts to look more like a cloud provider than a chip seller. Investors are already nervous about AI spending: the Nasdaq 100 fell 3.2% on Thursday and Microsoft fell 3.6%."
  },
  "term": {
-  "term": "Dot plot",
-  "meaning": "A chart the US Federal Reserve publishes four times a year. Each dot shows where one policymaker expects interest rates to be at the end of each year.",
-  "example": "Yesterday the Fed raised rates to 4–4.25%, and its dot plot suggests rates end 2027 at about 4.6%. That would mean more rises next year."
+  "term": "Remote code execution (RCE)",
+  "meaning": "A security flaw that lets an attacker run their own commands on someone else's computer or server over a network, without touching it. It's usually rated the most serious kind of bug.",
+  "example": "NemesIIS is an RCE flaw in Microsoft's .NET Framework. One crafted web request can be enough to take over an unpatched server, which is why Microsoft urged admins to patch straight away."
  },
  "money": {
-  "summary": "Bank Rate is 4% and CPI inflation is 3.6%. The energy price cap rises 26% to £2,166 a year on 1 January. Yesterday the US Fed raised its rate to 4–4.25% and signalled more rises in 2027. November's inflation figures come out on Wed 16 Dec and the Bank of England's next decision is on Thu 17 Dec.",
+  "summary": "Bank Rate is 4% and CPI inflation is 3.6%. The energy price cap rises 26% to £2,166 a year on 1 January. November's inflation figures come out on Wed 16 Dec and the Bank of England decides on Thu 17 Dec. A Reuters poll found a narrow majority of economists expect a hold.",
   "figures": [
    {
     "label": "Bank Rate",
     "value": "4.00%",
     "asOf": "Raised 0.25pt on 5 Nov 2026",
     "source": "Bank of England",
-    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    "url": "https://forexfundamentals.com/economic-calendar/boe/2026-12-17"
    },
    {
     "label": "CPI inflation",
@@ -117,13 +120,6 @@
     "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"
    },
    {
-    "label": "US Fed funds rate",
-    "value": "4.00–4.25%",
-    "asOf": "Raised 0.25pt on 9 Dec 2026",
-    "source": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss"
-   },
-   {
     "label": "Next CPI release",
     "value": "Wed 16 Dec",
     "asOf": "November figures",
@@ -132,21 +128,27 @@
    },
    {
     "label": "Next rate decision",
-    "value": "Thu 17 Dec",
-    "asOf": "MPC announcement",
-    "source": "Bank of England",
-    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+    "value": "Thu 17 Dec, 12pm",
+    "asOf": "Reuters poll: narrow majority expect a hold at 4%",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWFcxS2VNNUhkNTVnNG0tcDUwaExGYll6ZjJCWkR6S0JXUDhJc19HX2FJOG9wNV9XbGpWOGVnOTFHS1BucGtGcVdhMkpPcGluTkNHTlg3bVR4TENQa3p1NXdoeXdfRVBxTlFsaUNoZVR6TGZsYkRBRFBDVm40LXNwdmFQRQ?oc=5"
    }
   ],
-  "tip": "After a data breach, scammers often call or email using the real details they've stolen. A genuine firm won't ask you to move money or give your full password. If you're unsure, hang up and call back on the number on the firm's website or your statement."
+  "tip": "The energy price cap limits the unit rates and standing charges suppliers can charge. It doesn't cap your total bill, so the more you use, the more you pay. Sending a meter reading in late December makes sure the units you've already used are billed at the lower 2026 rates."
  },
  "releases": {
-  "summary": "Nothing new needs installing on your iPhone today. iOS 27.3 is still a release candidate for developers, which usually means the public update is days away. iPads that are staying on iPadOS 26 can get 26.7.4 now.",
+  "summary": "Nothing needs installing on your iPhone today. iOS 27.3 is still a release candidate for developers. HomeView 27.3 came out on Thursday with ChatGPT, Claude and Gemini apps and a new Soundscapes app.",
   "items": [
+   {
+    "name": "HomeView Software",
+    "version": "27.3 (24V669)",
+    "note": "Released 10 Dec. It adds AI assistant apps, Soundscapes and more languages. HomeView updates itself.",
+    "url": "https://developer.apple.com/news/releases/release-20261210a/"
+   },
    {
     "name": "iOS 27.3 RC",
     "version": "24C65",
-    "note": "For developers and beta testers only. The public release should follow soon. No action needed yet.",
+    "note": "For developers and beta testers only. The public release usually follows soon. No action needed yet.",
     "url": "https://developer.apple.com/news/releases/release-20261207g/"
    },
    {
@@ -160,68 +162,56 @@
     "version": "26C60",
     "note": "Developer release candidate. No action needed yet.",
     "url": "https://developer.apple.com/news/releases/release-20261207e/"
-   },
-   {
-    "name": "HomeView Software",
-    "version": "27.2.2 (24V560)",
-    "note": "Released 2 Dec. HomeView updates itself automatically.",
-    "url": "https://developer.apple.com/news/releases/release-20261202a/"
-   },
-   {
-    "name": "New Apple wallpaper",
-    "version": "Download",
-    "note": "An optional free wallpaper for iPhone and Mac.",
-    "url": "https://9to5mac.com/2026/12/09/apple-releases-beautiful-new-wallpaper-for-iphone-and-mac-download-here/"
    }
   ]
  },
  "local": {
-  "summary": "A wet Thursday, then a frosty, dry Friday. The weekend brings Leeds v Liverpool, Shed Seven, carols across the city and Christingle in Rothwell.",
+  "summary": "A dry, frosty Friday, then drizzle on Saturday afternoon and a mild Sunday. Correction: Leeds United play Liverpool at Anfield on Saturday, not at Elland Road.",
   "events": [
+   {
+    "title": "Santa Specials, Middleton Railway",
+    "when": "Sat 12 & Sun 13 Dec",
+    "where": "Moor Road, Hunslet (Middleton)",
+    "note": "Trains run every 45 minutes or so, from 9:45am to 3:30pm, and take about 30 minutes each way. Adults pay £14.50. Online booking for this weekend has probably closed (it closes at 2am on the Thursday before), so call the Santa Hotline to check.",
+    "url": "https://middletonrailway.org.uk/?p=32033"
+   },
    {
     "title": "Christingle",
     "when": "Sun 13 Dec 4pm",
     "where": "Holy Trinity Church, Rothwell",
-    "note": "A one-hour family service with carols. The carol service with Rothwell Temperance Band follows on Sun 20 Dec at 6pm and is free.",
-    "url": "https://www.achurchnearyou.com/church/3283/service-and-events/events/1371808/"
-   },
-   {
-    "title": "Leeds United v Liverpool",
-    "when": "Sat 12 Dec",
-    "where": "Elland Road",
-    "note": "A Premier League home game. Check the kick-off time before you go, and expect busy roads around the ground.",
-    "url": "https://www.espn.com/soccer/team/fixtures/_/id/357/leeds-united"
-   },
-   {
-    "title": "Shed Seven",
-    "when": "Sat 12 & Sun 13 Dec 7pm",
-    "where": "O2 Academy Leeds",
-    "note": "The York band plays two nights in a row.",
-    "url": "https://www.visitleeds.co.uk/christmas/whats-on/"
-   },
-   {
-    "title": "Sunday carols",
-    "when": "Sun 13 Dec",
-    "where": "Kirkstall Abbey, Leeds Cathedral and Leeds Minster",
-    "note": "Carols in the Abbey, the Cathedral carol service and Nine Lessons and Carols at the Minster.",
-    "url": "https://www.visitleeds.co.uk/christmas/whats-on/"
-   },
-   {
-    "title": "Boar Lane Carols",
-    "when": "Mon 14–Fri 18 Dec",
-    "where": "Holy Trinity Church, Boar Lane",
-    "note": "Five evenings of interactive carols, with food and drink stalls.",
-    "url": "https://www.visitleeds.co.uk/christmas/whats-on/"
+    "note": "A one-hour family service. The carol service with Rothwell Temperance Band follows on Sun 20 Dec at 6pm.",
+    "url": "https://www.achurchnearyou.com/church/3283/service-and-events/advent-christmas"
    },
    {
     "title": "Leeds Christmas Market",
     "when": "Until 23 Dec",
     "where": "City Square, Leeds",
-    "note": "Open 10:30am–7pm Sun–Thu and until 8pm Fri–Sat. On Sat 12 Dec there are also markets at Albion Place, the Corn Exchange and Left Bank.",
+    "note": "Open 10:30am–7pm Sun–Thu and until 8pm Fri–Sat, with stalls, rides and a rink at Millennium Square and Victoria Gardens too.",
     "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
+   },
+   {
+    "title": "Christmas makers' markets and Record Fair",
+    "when": "Sat 12 Dec",
+    "where": "Corn Exchange, Left Bank and Kirkgate Market, Leeds",
+    "note": "A Mindful Market at the Corn Exchange, independent makers at Left Bank and a record fair at Kirkgate.",
+    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
+   },
+   {
+    "title": "Liverpool v Leeds United",
+    "when": "Sat 12 Dec 3pm",
+    "where": "Anfield (away)",
+    "note": "Leeds are away this week, so the roads around Elland Road will be quiet on Saturday.",
+    "url": "https://www.liverpoolfc.com/tickets/tickets-availability/liverpool-fc-v-leeds-united-12-dec-2026-0300pm-566"
+   },
+   {
+    "title": "Christmas bin collection changes",
+    "when": "From Sun 20 Dec",
+    "where": "All of Leeds",
+    "note": "Collections change from 20 Dec until 10 Jan. Check your dates at leeds.gov.uk/xmasbins or in the Leeds Bins app.",
+    "url": "https://www.yorkshireeveningpost.co.uk/news/politics/council/christmas-bin-collection-dates-for-leeds-households-confirmed-for-2026-9377142"
    }
   ],
-  "tip": "Rain is likely for most of today (about 11°C), so stay in or run errands under cover. Friday is the best day to be outside: dry but grey, and only about 5°C after a frost. Saturday starts at around −1°C with a chance of drizzle later, so for a day in town wrap up and do the market in the morning. Christmas bin collection changes start on Sun 20 Dec, so check your new dates at leeds.gov.uk/xmasbins."
+  "tip": "Today is the best day to be outside: dry and mostly clear, though only about 5°C after a frost. On Saturday, do the Christmas Market or a Santa train in the morning, while it's dry and around 0–2°C. Drizzle is possible from about 2pm and likely in the evening. Sunday is mild (around 8–9°C) and mostly dry for Christingle. Leave room for gritters on icy mornings, and check LNER before any train journey after this week's damaged-wire disruption."
  },
  "review": {
   "week": "30 November – 6 December",
@@ -242,6 +232,6 @@
   ]
  },
  "trends": {
-  "note": "Security is this week's strongest theme: Patch Tuesday, the exploited NemesIIS flaw and the Hargreaves Lansdown breach all landed within two days, alongside the Fed's rate rise."
+  "note": "Worry about AI chips is this week's strongest theme. Nvidia faced questions in Washington over smuggling and promised to change how it sells, and US tech shares fell sharply again on Thursday."
  }
 }
