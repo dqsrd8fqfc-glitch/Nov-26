@@ -1,107 +1,121 @@
 {
- "date": "2026-12-11",
- "generated": "2026-12-11T06:26:26Z",
+ "date": "2026-12-12",
+ "generated": "2026-12-12T06:16:09Z",
  "today3": [
   {
-   "title": "Get outside today: it's the driest day for a while",
-   "why": "Today stays dry after a frosty start, peaking around 5°C. Saturday starts at about −1°C, with drizzle possible from mid-afternoon and likely in the evening. Do outdoor errands, or the Leeds Christmas Market, today or on Saturday morning.",
+   "title": "Get out this morning, before the rain",
+   "why": "A frosty start (about 0°C at 9am) warms to around 3°C by noon and stays dry. Drizzle is possible from 1pm and likely from about 5pm. Sunday is mild, around 9°C, and mostly dry, which suits Christingle in Rothwell at 4pm.",
    "agent": "weather"
   },
   {
-   "title": "Stop a noisy Power Automate flow from running for nothing",
-   "why": "Add a trigger condition so the flow only starts when it matters, such as an email with a particular subject. Runs that don't match aren't counted and don't fill your run history.",
-   "agent": "m365"
+   "title": "Plan for a likely rate rise on Thursday",
+   "why": "Bank Rate is 4%. A Reuters poll now finds most economists expect a rise to 4.25% on Thu 17 Dec, a day after November's inflation figures. On a variable or tracker mortgage, 0.25pt adds about £14–15 a month per £100,000 borrowed over 25 years.",
+   "agent": "money"
   },
   {
-   "title": "Note next week's two money dates",
-   "why": "November inflation figures come out on Wed 16 Dec, and the Bank of England decides on rates on Thu 17 Dec. A Reuters poll found a narrow majority of economists expect Bank Rate to stay at 4%, but some banks forecast a rise. If you're choosing a mortgage or savings deal, it's worth knowing when the decision lands.",
-   "agent": "money"
+   "title": "Get an email when a Power Automate flow fails",
+   "why": "Ten minutes' setup means a broken flow tells you straight away instead of failing quietly for days.",
+   "agent": "m365"
   }
  ],
  "lesson": {
-  "topic": "Microsoft 365 / Power Automate",
-  "title": "Triggers: the three ways a Power Automate flow starts",
+  "topic": "AI",
+  "title": "Multimodal AI: when a model can watch and listen as well as read",
   "body": [
-   "Every Power Automate cloud flow begins with exactly one trigger, the event that tells it to run. Everything after the trigger is an action.",
-   "There are three kinds of trigger. Automated triggers fire when something happens, such as 'When a new email arrives (V3)' in Outlook. Instant triggers run when you press a button, using 'Manually trigger a flow'. Scheduled triggers use 'Recurrence' to run at set times, such as every weekday at 8am.",
-   "Picking the right type saves effort. If a job depends on an event, use an automated trigger instead of a schedule that checks every hour. If you only need it now and then, a button keeps you in control.",
-   "Automated triggers can fire more often than you'd like. Trigger conditions, in the trigger's Settings, let you filter out the runs you don't need. Today's Microsoft 365 tip shows how."
+   "Early chatbots only handled text. A 'multimodal' model takes in more than one kind of input, such as text, images, audio and video, and can reason across them together.",
+   "There are two ways to do this. Older systems bolt tools together: speech is turned into text, a video into a few still frames, and the text model only sees those summaries. A 'natively' multimodal model is trained on the raw sound and pictures, so it can pick up tone of voice, timing and movement that a transcript loses.",
+   "That's why this week's headlines matter. OpenAI says GPT-6.3 Astra, launched on Friday for paid ChatGPT plans, natively understands video and audio. In practice that means asking about a recorded meeting, a how-to video or a voice note directly, without transcribing it first.",
+   "The usual cautions still apply. Models can mishear or misread what they see, and video and audio often include other people, so think about privacy before uploading a recording."
   ],
-  "takeaway": "Choose the trigger first: event (automated), button (instant) or clock (scheduled). Then filter it so it fires only when it matters.",
+  "takeaway": "Multimodal means one model handles text, pictures, sound and video together. 'Native' means it learned from the raw media rather than from a transcript.",
   "link": {
-   "title": "Microsoft Learn: Get started with triggers",
-   "url": "https://learn.microsoft.com/en-us/power-automate/triggers-introduction"
+   "title": "The Verge: OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
   }
  },
  "m365": {
-  "title": "Add a trigger condition so a flow only runs when it should",
-  "what": "A trigger condition is a rule on the trigger itself. If the condition isn't met, the flow doesn't run, nothing is added to the run history, and no API request is used. That's tidier than putting a Condition step after the trigger.",
+  "title": "Get an email when a Power Automate flow fails",
+  "what": "By default a failed flow only shows up in its run history. Wrapping the main steps in a Scope and adding an email that runs only on failure means you hear about problems straight away. (Admins can also set up the new hourly alerts for critical flows in the Power Platform admin centre.)",
   "try": [
-   "In Power Automate, go to My flows, select the flow and choose Edit.",
-   "Select the trigger card (for example 'When a new email arrives (V3)'), then open Settings.",
-   "Next to Trigger conditions, select + Add and enter an expression that starts with @. For example: @contains(triggerOutputs()?['body/subject'], 'Invoice')",
-   "Add more conditions with + Add. All of them must be true. To accept any one of them, use @or(…, …) instead.",
-   "Save the flow, send yourself a matching and a non-matching test email, and check that only the matching one shows up in the run history."
+   "Open the flow in Power Automate and choose Edit.",
+   "Add a Scope action under the trigger, then drag your existing actions inside it.",
+   "Below the Scope (outside it), add Office 365 Outlook › Send an email (V2) to yourself. Include the flow name and a link to the run in the body.",
+   "Select the email action, open Settings › Run after, and tick only 'has failed' and 'has timed out' for the Scope.",
+   "Save, then test it by temporarily breaking a step (for example, a wrong file path) and check the email arrives."
   ],
   "link": {
-   "title": "Microsoft Learn: Customize your triggers with conditions",
-   "url": "https://learn.microsoft.com/en-us/power-automate/customize-triggers"
+   "title": "Power Platform Blog: hourly alerts for your critical flows, apps and agents",
+   "url": "https://www.microsoft.com/en-us/power-platform/blog/2026/11/11/act-faster-hourly-alerts-for-your-critical-flows-apps-and-agents/"
   }
  },
  "ai": {
-  "summary": "AI assistants are spreading into more places. Anthropic opened Claude Duet in more than 150 countries, and Apple's HomeView now runs ChatGPT, Claude and Gemini apps. Meanwhile, the critical NemesIIS flaw is a reminder that AI is finding security bugs faster than ever.",
+  "summary": "OpenAI's new flagship, GPT-6.3 Astra, can watch video and listen to audio directly. Google is pushing Gemini further into everyday tasks with small agents and reusable 'skills' in Chrome. A European test raises questions about whether AI shopping answers disclose sponsored results.",
   "items": [
    {
-    "title": "Claude Duet drops its waitlist and expands to more than 150 countries",
-    "why": "Anthropic's autonomous work agent is now open to many more people. That puts it head to head with Google's and OpenAI's agents for everyday office tasks.",
-    "url": "https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/"
+    "title": "OpenAI launches GPT-6.3 Astra with native video and audio",
+    "why": "It's now the flagship model in paid ChatGPT plans. Reports also mention a 24-hour 'Persistent mode' for long-running tasks. You can ask about recordings directly instead of pasting in transcripts.",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
    },
    {
-    "title": "HomeView 27.3 adds ChatGPT, Claude and Gemini apps",
-    "why": "Apple is letting other companies' AI assistants into the home, not just onto the iPhone. You can now choose which chatbot you talk to on the device.",
-    "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/"
+    "title": "Google unveils Gemini 'mini' agents for personal and team tasks",
+    "why": "Small agents that handle one routine job are becoming a standard feature of office suites, competing with Copilot agents in Microsoft 365.",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc0w1bUlHQ0ctMVREeGpkaU5mXzE2MklGZ1NyR0syMzluRzIxMTJNRDUxRG1CbVpwVkJuM09kd3gzVmFYVWFpeG5ERGp2MmI5dzBJd3N1TnBISXJYLWl5MDRIYm5yWTk3N2JVWjdYRVQzSXZUSU5hM3NZMVFGcXcxZXlKZC1BYlFZWUVZTTQxRHlMZVVrSGhPb1JUWjc5Zy00SkxCR1ctdm9vQmUxMkFDaHBB?oc=5"
    },
    {
-    "title": "Google adds on-screen visual answers to Search Live",
-    "why": "Search is turning into a live conversation about what your camera sees, rather than a list of links.",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CMW54T3ZJclpXWFZRcWdUMFpwS3VJYlBsN2U5b0pMbUtSOHI1X0NoVjYzYUdPbzMyNXRKWW0zWmphd0lnQmlqOHR6aURaNUtZemdEMmJaWXZFOXpUUF9PRzNZWGFiX0M4ek45bGpoVzFTV3NPZ3c?oc=5"
+    "title": "Gemini in Chrome can now build 'skills' with you and reuse them",
+    "why": "The browser can learn a task once, such as filling in a form or comparing prices, and repeat it automatically.",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRU9oZlU0RDZwUDZfVDBUR2hIS2JUaXEzVzdoRWZBcS1GMktyYnpIOGxMeUU5b2tEUXFQY3IwOHlGS2xfQ0RFc1I3THFGemcwd19jekl3bWhYUXIzS1dOOUZQTWMtNmlmWWdUekVVQXZuWk5Uc2VYUkxHS2E4VUZLUEtsWXAyTTBtcHNnbXVNc2VKWVVmOUZBU2VISGJtTUdZTjl5NmQyc2ljYWFYeVhPWjR5b9IBrwFBVV95cUxPcGRjQTdQUjNYZ3UtQXNMUXhucmpsRGhYYnl4ajN4MExDTWtvMzdKbUJ6SGFudjlnQnRhZlZVX3pSbHJnRG5LRjhOc1VZaXV0RmxiRnFqOUZsZ1RlTFZLRXh6eG5oeVcybzd6ajBreTB0R0FfREY1SkZhMkJHcnF4am1IUzBBTGZ6Z2dFR25zSzgwQ3FnblROUFczYmZjS3pOdnJUN05UUEdNcFBYOEpr?oc=5"
    },
    {
-    "title": "NemesIIS was found with help from OpenAI's models",
-    "why": "Searchlight Cyber used Codex and OpenAI's Daybreak models to find the critical .NET flaw, and attackers exploited it within hours of the patch. AI is speeding up both finding and fixing bugs, so install updates promptly.",
-    "url": "https://securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure"
+    "title": "EU test: Gemini 3.8 Flash didn't disclose sponsors 95.8% of the time",
+    "why": "As people shop through chatbots, it matters whether the answers flag paid placements. Treat AI product recommendations like adverts until that's clear.",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdEpSZ09PWVR2WWpjX0FsMm5renZVQVNEU285QzVzQlJ3R1pEa3BweGJzb3JVcEMyeGdybU90elJZRkdEWHlLeGt4V29YMnllSEdUUlZhTHlxcFNCR3d2OEdUZ2E0ZFI4VWVtV3VTTVZCUllCTm1WNU4zb2tsYTdTMGp1QmZ3bTJwbnI4VGVSd1QwSlV2S3Bz?oc=5"
    }
   ]
  },
  "explainer": {
-  "story": "Nvidia says it will change how it sells AI chips to stop them being smuggled",
-  "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+  "story": "Economists now expect the Bank of England to raise rates to 4.25% on Thursday",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0kzVE8yY1BjS05ub0FWSWNyN2t5dTNJclFaTlhSb3JRSWYyM1hQWlBLVUdLWHNENVBTRnVZMWFDRk95dWtiUGllLXJudHFvN3pwd2RRSWxvbFZMNW5QUE1kSWhfSm1Bd19oN1dnXzI5dHUwWmZROEE1Y21DM2xrV19JLXRZekdCYUlpTk1wMWlMLUJEOXhpZGRCWnlZQQ?oc=5",
   "bullets": [
-   "The US bans exports of Nvidia's most advanced AI chips to China. At a Senate Banking Committee hearing on 3 Dec, Jensen Huang said he believes computers containing Nvidia chips are being smuggled there, though he said the company didn't knowingly sell to anyone diverting them.",
-   "Nvidia has already set up a board committee on export compliance. Since 30 Nov, non-US cloud providers have had to use a tool called Fleet Intelligence, which checks each chip's identity and location.",
-   "Huang has now gone further, telling a House hearing that Nvidia will 'retain ownership' of AI cloud systems instead of simply selling them. That would make it much harder for the hardware to end up somewhere it shouldn't."
+   "Bank Rate has been 4% since a 0.25pt rise on 5 Nov. A Reuters poll published on Friday found most economists now expect another rise to 4.25% on Thu 17 Dec. Earlier in the week, a narrow majority had expected a hold.",
+   "Inflation is the reason. CPI rose to 3.6% in the year to October, up from 3.5%, and the energy price cap goes up 26% on 1 January. November's CPI figures come out on Wed 16 Dec, the day before the decision.",
+   "Growth makes it a closer call. Official figures on Friday showed the economy stalled in October, though it grew 0.6% over three months. Capital Economics expects December's rise to be the last, with cuts from late 2027."
   ],
-  "why": "If Nvidia keeps ownership and rents out capacity, its business starts to look more like a cloud provider than a chip seller. Investors are already nervous about AI spending: the Nasdaq 100 fell 3.2% on Thursday and Microsoft fell 3.6%."
+  "why": "A rise would push up tracker and variable mortgage payments almost at once, and new fixed deals could get dearer. Savings rates usually follow too. If you're choosing a deal, Thursday at 12pm is the moment to watch."
  },
  "term": {
-  "term": "Remote code execution (RCE)",
-  "meaning": "A security flaw that lets an attacker run their own commands on someone else's computer or server over a network, without touching it. It's usually rated the most serious kind of bug.",
-  "example": "NemesIIS is an RCE flaw in Microsoft's .NET Framework. One crafted web request can be enough to take over an unpatched server, which is why Microsoft urged admins to patch straight away."
+  "term": "Priced in",
+  "meaning": "When markets already expect something to happen, its effect is built into today's prices, such as mortgage rates and the pound. So the actual announcement often moves prices only a little. Surprises move them most.",
+  "example": "With most economists and the market consensus expecting a rise to 4.25% on 17 Dec, much of it is already priced into new fixed-rate mortgage deals. A surprise hold would move prices more than the expected rise."
  },
  "money": {
-  "summary": "Bank Rate is 4% and CPI inflation is 3.6%. The energy price cap rises 26% to £2,166 a year on 1 January. November's inflation figures come out on Wed 16 Dec and the Bank of England decides on Thu 17 Dec. A Reuters poll found a narrow majority of economists expect a hold.",
+  "summary": "Bank Rate is 4% and CPI inflation is 3.6%. Most economists now expect a rise to 4.25% on Thu 17 Dec. The energy price cap rises 26% to £2,166 a year on 1 January. November's inflation figures come out on Wed 16 Dec.",
   "figures": [
    {
     "label": "Bank Rate",
     "value": "4.00%",
     "asOf": "Raised 0.25pt on 5 Nov 2026",
-    "source": "Bank of England",
+    "source": "Bank of England (via ForexFundamentals)",
     "url": "https://forexfundamentals.com/economic-calendar/boe/2026-12-17"
+   },
+   {
+    "label": "Next rate decision",
+    "value": "Thu 17 Dec, 12pm",
+    "asOf": "Consensus: rise to 4.25% (Reuters poll, 11 Dec)",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0kzVE8yY1BjS05ub0FWSWNyN2t5dTNJclFaTlhSb3JRSWYyM1hQWlBLVUdLWHNENVBTRnVZMWFDRk95dWtiUGllLXJudHFvN3pwd2RRSWxvbFZMNW5QUE1kSWhfSm1Bd19oN1dnXzI5dHUwWmZROEE1Y21DM2xrV19JLXRZekdCYUlpTk1wMWlMLUJEOXhpZGRCWnlZQQ?oc=5"
    },
    {
     "label": "CPI inflation",
     "value": "3.6%",
     "asOf": "Year to October 2026 (up from 3.5%)",
+    "source": "ONS",
+    "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/latest"
+   },
+   {
+    "label": "Next CPI release",
+    "value": "Wed 16 Dec",
+    "asOf": "November figures",
     "source": "ONS",
     "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/latest"
    },
@@ -118,63 +132,36 @@
     "asOf": "Typical household, 1 Jan–31 Mar 2027",
     "source": "Ofgem",
     "url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027"
-   },
-   {
-    "label": "Next CPI release",
-    "value": "Wed 16 Dec",
-    "asOf": "November figures",
-    "source": "ONS",
-    "url": "https://ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/latest"
-   },
-   {
-    "label": "Next rate decision",
-    "value": "Thu 17 Dec, 12pm",
-    "asOf": "Reuters poll: narrow majority expect a hold at 4%",
-    "source": "Reuters",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWFcxS2VNNUhkNTVnNG0tcDUwaExGYll6ZjJCWkR6S0JXUDhJc19HX2FJOG9wNV9XbGpWOGVnOTFHS1BucGtGcVdhMkpPcGluTkNHTlg3bVR4TENQa3p1NXdoeXdfRVBxTlFsaUNoZVR6TGZsYkRBRFBDVm40LXNwdmFQRQ?oc=5"
    }
   ],
-  "tip": "The energy price cap limits the unit rates and standing charges suppliers can charge. It doesn't cap your total bill, so the more you use, the more you pay. Sending a meter reading in late December makes sure the units you've already used are billed at the lower 2026 rates."
+  "tip": "Rate rises reach tracker and standard variable mortgages quickly, often from the next payment, while fixed deals don't change until they end. If a fixed deal ends in the next six months, many lenders let you lock in a new rate early. Check what your lender allows."
  },
  "releases": {
-  "summary": "Nothing needs installing on your iPhone today. iOS 27.3 is still a release candidate for developers. HomeView 27.3 came out on Thursday with ChatGPT, Claude and Gemini apps and a new Soundscapes app.",
+  "summary": "Nothing needs installing today. iOS 27.3 is expected next week. When it arrives, install it from Settings › General › Software Update. HomeView 27.3 came out on Thursday and updates itself.",
   "items": [
+   {
+    "name": "iOS 27.3",
+    "version": "RC 24C65 (public release expected next week)",
+    "note": "9to5Mac reports it launches next week, including new Apple Fitness+ gym and strength features. No action needed until then.",
+    "url": "https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/"
+   },
    {
     "name": "HomeView Software",
     "version": "27.3 (24V669)",
-    "note": "Released 10 Dec. It adds AI assistant apps, Soundscapes and more languages. HomeView updates itself.",
+    "note": "Released 10 Dec with ChatGPT, Claude and Gemini apps. HomeView installs it itself.",
     "url": "https://developer.apple.com/news/releases/release-20261210a/"
    },
    {
     "name": "iOS 27.3 RC",
     "version": "24C65",
-    "note": "For developers and beta testers only. The public release usually follows soon. No action needed yet.",
+    "note": "Developer and beta-tester build from 7 Dec.",
     "url": "https://developer.apple.com/news/releases/release-20261207g/"
-   },
-   {
-    "name": "iPadOS 26.7.4",
-    "version": "23H226",
-    "note": "For iPads still on iPadOS 26. Install it from Settings > General > Software Update.",
-    "url": "https://developer.apple.com/news/releases/release-20261207a/"
-   },
-   {
-    "name": "macOS 27.3 RC",
-    "version": "26C60",
-    "note": "Developer release candidate. No action needed yet.",
-    "url": "https://developer.apple.com/news/releases/release-20261207e/"
    }
   ]
  },
  "local": {
-  "summary": "A dry, frosty Friday, then drizzle on Saturday afternoon and a mild Sunday. Correction: Leeds United play Liverpool at Anfield on Saturday, not at Elland Road.",
+  "summary": "A Santa weekend: Middleton Railway's Santa trains, Santa at Kirkgate today and Christingle in Rothwell on Sunday. Today is dry this morning and wet later. Sunday is mild and mostly dry.",
   "events": [
-   {
-    "title": "Santa Specials, Middleton Railway",
-    "when": "Sat 12 & Sun 13 Dec",
-    "where": "Moor Road, Hunslet (Middleton)",
-    "note": "Trains run every 45 minutes or so, from 9:45am to 3:30pm, and take about 30 minutes each way. Adults pay £14.50. Online booking for this weekend has probably closed (it closes at 2am on the Thursday before), so call the Santa Hotline to check.",
-    "url": "https://middletonrailway.org.uk/?p=32033"
-   },
    {
     "title": "Christingle",
     "when": "Sun 13 Dec 4pm",
@@ -183,35 +170,42 @@
     "url": "https://www.achurchnearyou.com/church/3283/service-and-events/advent-christmas"
    },
    {
+    "title": "Santa Specials, Middleton Railway",
+    "when": "Sat 12 & Sun 13 Dec",
+    "where": "Moor Road, Hunslet",
+    "note": "Trains from 9:45am to 3:30pm. Online booking for this weekend has closed, so call the Santa Hotline (07376 744 799) to check for space. Next dates are 19–20 Dec, with online booking until 2am Thu 17 Dec. Adults pay £14.50.",
+    "url": "https://middletonrailway.org.uk/?p=32033"
+   },
+   {
+    "title": "Santa, Record Fair and Playhouse pop-up at Kirkgate",
+    "when": "Today",
+    "where": "Kirkgate Market, Leeds",
+    "note": "Record Fair 10am–4pm, Santa walkabout 12–3pm and a Leeds Playhouse pop-up 2–3pm. There's also a free Liver Bus health check on Fri 18 Dec, 10am–2pm, with no appointment needed.",
+    "url": "https://markets.leeds.gov.uk/whats-kirkgate"
+   },
+   {
+    "title": "Christmas makers' markets",
+    "when": "Today",
+    "where": "Corn Exchange, Left Bank and Albion Place, Leeds",
+    "note": "A Mindful Market at the Corn Exchange, independent makers at Left Bank and Artsmix crafts on Albion Place.",
+    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
+   },
+   {
     "title": "Leeds Christmas Market",
     "when": "Until 23 Dec",
-    "where": "City Square, Leeds",
-    "note": "Open 10:30am–7pm Sun–Thu and until 8pm Fri–Sat, with stalls, rides and a rink at Millennium Square and Victoria Gardens too.",
+    "where": "City Square, Millennium Square and Victoria Gardens",
+    "note": "Stalls and street food 10:30am–8pm Fri–Sat and until 7pm Sun–Thu, plus rides and an ice rink.",
     "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
    },
    {
-    "title": "Christmas makers' markets and Record Fair",
-    "when": "Sat 12 Dec",
-    "where": "Corn Exchange, Left Bank and Kirkgate Market, Leeds",
-    "note": "A Mindful Market at the Corn Exchange, independent makers at Left Bank and a record fair at Kirkgate.",
-    "url": "https://www.visitleeds.co.uk/christmas/christmas-markets/"
-   },
-   {
-    "title": "Liverpool v Leeds United",
-    "when": "Sat 12 Dec 3pm",
-    "where": "Anfield (away)",
-    "note": "Leeds are away this week, so the roads around Elland Road will be quiet on Saturday.",
-    "url": "https://www.liverpoolfc.com/tickets/tickets-availability/liverpool-fc-v-leeds-united-12-dec-2026-0300pm-566"
-   },
-   {
-    "title": "Christmas bin collection changes",
-    "when": "From Sun 20 Dec",
-    "where": "All of Leeds",
-    "note": "Collections change from 20 Dec until 10 Jan. Check your dates at leeds.gov.uk/xmasbins or in the Leeds Bins app.",
-    "url": "https://www.yorkshireeveningpost.co.uk/news/politics/council/christmas-bin-collection-dates-for-leeds-households-confirmed-for-2026-9377142"
+    "title": "Leeds United v Fulham",
+    "when": "Sat 19 Dec 3pm",
+    "where": "Elland Road",
+    "note": "A home game next weekend. Expect busy roads around Beeston and the M621 that afternoon.",
+    "url": "https://www.leedsunited.com/en/news/ticket-information-for-fulham-home-fixture"
    }
   ],
-  "tip": "Today is the best day to be outside: dry and mostly clear, though only about 5°C after a frost. On Saturday, do the Christmas Market or a Santa train in the morning, while it's dry and around 0–2°C. Drizzle is possible from about 2pm and likely in the evening. Sunday is mild (around 8–9°C) and mostly dry for Christingle. Leave room for gritters on icy mornings, and check LNER before any train journey after this week's damaged-wire disruption."
+  "tip": "Do the city centre or Kirkgate this morning while it's dry (around 2–3°C), and head home by mid-afternoon: rain is likely from about 5pm. Sunday is the better day for a walk, at about 9°C and mostly dry, with Christingle at 4pm. Sunset is about 3:45pm."
  },
  "review": {
   "week": "30 November – 6 December",
@@ -232,6 +226,6 @@
   ]
  },
  "trends": {
-  "note": "Worry about AI chips is this week's strongest theme. Nvidia faced questions in Washington over smuggling and promised to change how it sells, and US tech shares fell sharply again on Thursday."
+  "note": "Security is this week's strongest theme: Microsoft patched a second actively exploited IIS zero-day in days, and breaches hit Ryanair passengers and leaked high-profile passport details."
  }
 }

@@ -19,7 +19,8 @@
   "Free delivery over £X: why you add one more item",
   "How Bank Rate reaches your mortgage and savings",
   "Attack surface: why a 'critical' flaw may not reach your laptop",
-  "Triggers: the three ways a Power Automate flow starts"
+  "Triggers: the three ways a Power Automate flow starts",
+  "Multimodal AI: when a model can watch and listen as well as read"
  ],
  "terms": [
   "Cascading failure",
@@ -41,7 +42,8 @@
   "Zero-day",
   "Patch Tuesday",
   "Dot plot",
-  "Remote code execution (RCE)"
+  "Remote code execution (RCE)",
+  "Priced in"
  ],
  "m365": [
   "Keep important files on your device with OneDrive",
@@ -63,6 +65,7 @@
   "Report a suspicious email with Outlook's Report button",
   "Schedule an email to send later in Outlook",
   "Summarise a long email thread with Copilot in Outlook",
-  "Add a trigger condition so a flow only runs when it should"
+  "Add a trigger condition so a flow only runs when it should",
+  "Get an email when a Power Automate flow fails"
  ]
 }
